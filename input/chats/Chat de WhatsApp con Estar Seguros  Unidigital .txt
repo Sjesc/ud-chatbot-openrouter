@@ -1,0 +1,548 @@
+23/2/2023, 8:06 a. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+14/2/2023, 3:07 p. m. - ‎Stephany Camacho Unidigital creó el grupo "Estar Seguros / Unidigital ".
+23/2/2023, 5:18 a. m. - ‎Carlos Salazar CLSI te añadió
+23/2/2023, 8:55 a. m. - Yorman Rodríguez: buenos dias a todos, sra.  Mariaeugenia le escribo para efectuar un recorrido en el portal de produccion y verificar si todo esta correcto, favor aviseme para llamarla.
+23/2/2023, 8:58 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días
+23/2/2023, 8:59 a. m. - Rafael Rodríguez Estar Seguros: estamos atentos a los avances sobre los puntos pendientes, agradecemos su máximo apoyo, espero tengan un buen día.
+23/2/2023, 9:00 a. m. - Carlos Salazar CLSI: Ayer la revisión que nos comento la Sra @⁨Ma Eugenia EstarSeguroa⁩  fue sobre el portal de desarrollo, necesitamos que haga el recorrido por el portal de producción, esa es la razón por la cual @⁨Yorman Rodríguez⁩ esta tratando de comunicarse con ella.
+23/2/2023, 9:01 a. m. - Carlos Salazar CLSI: Hoy estaremos trabajando en la plantilla para que los correos salgan y tambien trabajaremos con la conexión sin password, usando llaves con @⁨Deybi Díaz Luisi⁩
+23/2/2023, 9:45 a. m. - Ma Eugenia EstarSeguroa: Buen día converse con Yorman. Me enviara clave y usuario para entrar en producción y validar información les informo una vez revise. Saludos
+23/2/2023, 9:54 a. m. - Rafael Rodríguez Estar Seguros: vale de acuerdo, gracias a todos por el apoyo 💪
+23/2/2023, 1:45 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+23/2/2023, 1:50 p. m. - Carlos Salazar CLSI: @⁨Yorman Rodríguez⁩ por favor indica por aca el nombre del archivo y cantidad de documentos que fueron procesados de ultimo en el sistema viejo, y tambien el nombre del archivo que fue procesado en el sistema nueva.
+
+Por otro lado creo que la persona que nos puede responder si faltan documentos es la sra Maria de Tecnologia
+23/2/2023, 2:00 p. m. - Yorman Rodríguez: Buenas tardes,
+Ultimo archivo procesado en el sistema viejo: 
+ESTARSEGUROS010220230924931.txt   con    930 facturas
+Archivo procesado en el portal nuevo:
+ESTARSEGUROS1302202304441042.txt   con  1042 facturas
+23/2/2023, 4:24 p. m. - Ma Eugenia EstarSeguroa: En el archivo nuevo se puede evidenciar hasta que fecha se proceso desde el 01/02 hasta que día? Grácias
+23/2/2023, 7:28 p. m. - Carlos Salazar CLSI: Vamos a revisar y le comento
+23/2/2023, 7:33 p. m. - Rafael Rodríguez Estar Seguros: De acuerdo con lo indicado el archivo se envió con fecha de corte 13-02 y desde el 01-02
+23/2/2023, 7:34 p. m. - Carlos Salazar CLSI: Es decir, que el archivo del 13 tiene las facturas del 02 al 13 incluido?
+23/2/2023, 7:35 p. m. - Rafael Rodríguez Estar Seguros: @Maria Marchena podrías validar lo indicado por @Maria Eugenia referente a qué no visualiza en el archivo los datos para la emisión de un factura de un recibo pagado el 10-02
+23/2/2023, 7:35 p. m. - Rafael Rodríguez Estar Seguros: Es correcto
+23/2/2023, 9:19 p. m. - Carlos Salazar CLSI: El archivo del 13 de Febrero tiene el siguiente contenido
+
+Factura	
+desde 1057147	
+hasta 1058188	
+total 1042
+
+467 documentos del 07-02-2023
+575 documentos del 10-02-2023
+23/2/2023, 9:20 p. m. - Carlos Salazar CLSI: Seria bueno que Maria Marchena confirme si ese es el contenido correcto.
+23/2/2023, 9:58 p. m. - Rafael Rodríguez Estar Seguros: Buenas noches claro mañana aclaramos este punto con María.
+23/2/2023, 10:02 p. m. - Carlos Salazar CLSI: No esta en el grupo, perdi el contacto si me lo pasas la agregamos
+23/2/2023, 10:08 p. m. - Ma Eugenia EstarSeguroa: ‎Maria Marchena.vcf (archivo adjunto)
+24/2/2023, 7:04 a. m. - ‎Carlos Salazar CLSI añadió a +58 412-9752663.
+24/2/2023, 8:55 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días
+24/2/2023, 8:57 a. m. - Rafael Rodríguez Estar Seguros: @⁨+58 412-9752663⁩ requerimos de tu apoyo para que nos aclares el detalle del periodo y contenido de la data enviada a Unidigital para la emisión de las facturas el archivo procesado en el sistema nuevo es el ESTARSEGUROS1302202304441042.txt
+24/2/2023, 8:57 a. m. - Rafael Rodríguez Estar Seguros: quedamos atentos a tus comenatrios
+24/2/2023, 8:58 a. m. - +58 412-9752663: Buenos días.
+24/2/2023, 8:59 a. m. - +58 412-9752663: Se procesó todo el mes de enero y hasta el 10 de febrero
+24/2/2023, 9:03 a. m. - Rafael Rodríguez Estar Seguros: de acuerdo @⁨+58 412-9752663⁩ podrias validar esto que indica Carlos
+24/2/2023, 9:03 a. m. - +58 412-9752663: Por favor reenviar el mensaje
+24/2/2023, 9:03 a. m. - Rafael Rodríguez Estar Seguros: El archivo del 13 de Febrero tiene el siguiente contenido
+
+Factura	
+desde 1057147	
+hasta 1058188	
+total 1042
+
+467 documentos del 07-02-2023
+575 documentos del 10-02-2023
+24/2/2023, 9:25 a. m. - +58 412-9752663: <Multimedia omitido>
+24/2/2023, 9:25 a. m. - +58 412-9752663: Es correcto
+24/2/2023, 9:27 a. m. - Yorman Rodríguez: Buenos días a todos, revisando el procesamiento de las facturas se evidencia que en el sistema anterior (viejo) el ultimo archivo procesado termino en el numero de factura 1053812  con fecha 27/01/2023 y en el archivo procesado en el sistema nuevo comienza con la factura 1057147 con fecha 07/02/2023, esto indica que hay un faltante de facturas por procesar o hay un archivo que no fue transmitido,  ya que en la verificación se cumplía el correlativo de números de facturas. Favor validar
+24/2/2023, 9:47 a. m. - +58 412-9752663: Voy a conversarlo  con @⁨Ma Eugenia EstarSeguroa⁩ porque desde el 27 de enero a la fecha que se procesó el archivo con la Nueva estructura se hizo un reverso para enviar todo lo pendiente al 10 de febrero. Eso debe ser el salto. Les comento.
+24/2/2023, 10:01 a. m. - +58 412-9752663: Ya aclarado el punto con María Eugenia. Voy a re procesar con la últimao # de  factura. Les aviso.
+24/2/2023, 11:01 a. m. - +58 412-9752663: Buenos días. Enviado un nuevo archivo vía correo.
+24/2/2023, 11:06 a. m. - Yorman Rodríguez: buenos dias, a que correo fue enviado???
+24/2/2023, 11:09 a. m. - +58 412-9752663: Copiado  Carlos, Silvino, Yorman
+24/2/2023, 11:39 a. m. - Rafael Rodríguez Estar Seguros: @⁨Carlos Salazar CLSI⁩ favor coméntame si ya le enviaron a @⁨Jhan Palma Estarseguros⁩ los parámetros para que el usuario de conexión no solicitara password para realizar la conexión automáticamente para la transferencia de los archivos
+24/2/2023, 11:39 a. m. - Carlos Salazar CLSI: @⁨Deybi Díaz Luisi⁩ ayudanos con esto
+24/2/2023, 11:51 a. m. - Deybi Díaz Luisi: Buenas tardes, las llaves SSH que tenían anteriormente no las tienen?
+
+Consulto para en ese caso enviarles unas nuevas
+24/2/2023, 11:55 a. m. - Deybi Díaz Luisi: O si desean mayor seguridad, uds pueden generar las llaves públicas y privadas y nos envían solo las publicas
+24/2/2023, 11:55 a. m. - Deybi Díaz Luisi: Como uds deseen
+24/2/2023, 12:21 p. m. - Jhan Palma Estarseguros: Buen día no tenemos las llaves ash disponibles
+24/2/2023, 12:24 p. m. - Rafael Rodríguez Estar Seguros: Se eliminó este mensaje.
+24/2/2023, 12:34 p. m. - Jhan Palma Estarseguros: Nosotros crearemos las llaves publicas y privadas y se las estaremos enviando
+24/2/2023, 3:22 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+24/2/2023, 3:37 p. m. - +58 412-9752663: Hola buenas tardes. En el  archivo solo esta relacionado ese recibo con la factura #1055333 linea 1521. También en la BD Por # de factura  y # de recibo solo un registro.
+24/2/2023, 3:39 p. m. - +58 412-9752663: ¿ Puede ser que la otra  factura donde ve ese recibo es de los procesos anteriores tratandose que es el ambiente demo?
+24/2/2023, 3:41 p. m. - Carlos Salazar CLSI: Vamos a limpiar de nuestro lado todo el ambiente DEMO y reprocesar el archivo nuevamente, para descartar eso que comentas.
+24/2/2023, 3:53 p. m. - Carlos Salazar CLSI: @⁨Ma Eugenia EstarSeguroa⁩ ya puede revisar nuevamente en nuestro portal DEMO las facturas para ver si todo resulta correcto
+24/2/2023, 4:00 p. m. - Ma Eugenia EstarSeguroa: Ok le digo al compañero que está revisando debe salir y volver a entrar? Cierto
+24/2/2023, 4:01 p. m. - Carlos Salazar CLSI: No, solo que le de al boton "Buscar" segun el criterio que esta usando
+24/2/2023, 4:03 p. m. - Ma Eugenia EstarSeguroa: Ok déjame decirle
+24/2/2023, 4:12 p. m. - Ma Eugenia EstarSeguroa: Listo ya las reviso y solo se refleja una sola el está revisando cualquier cosa extraña les escribo muchas gracias
+24/2/2023, 4:13 p. m. - +58 414-2774518: Gracias!!
+27/2/2023, 9:01 a. m. - Ma Eugenia EstarSeguroa: Buenos días a todos. Después de realizar la revisión de varios ingresos junto con la factura puedo decir que no vimos nada más que nos pareciera extraño. Pienso que si podemos colocarlo en producción y cualquier otra cosa que surja la informo por esta vía. Saludos y seguimos conversando x aqui. Gracias
+27/2/2023, 9:05 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días, gusto saludarles feliz inicio se semana.
+27/2/2023, 9:05 a. m. - Rafael Rodríguez Estar Seguros: @⁨Ma Eugenia EstarSeguroa⁩ gracias por el apoyo y gestión.
+27/2/2023, 9:08 a. m. - Rafael Rodríguez Estar Seguros: solo quedan los puntos pendientes:
+1. Credenciales de Conexión (en proceso por Estar Seguros) para la Transferencia del archivo de forma automática
+2. Envió de Correo bajo la plantilla de Estar Seguros (Unidigital)
+27/2/2023, 9:09 a. m. - Rafael Rodríguez Estar Seguros: y posteriormente retomar el proceso para la consulta y descarga de la Factura desde el Portal Web de Estar Seguros.
+27/2/2023, 9:23 a. m. - Yorman Rodríguez: Buenos dias a todos, gracias por la informacion Sra. @⁨Ma Eugenia EstarSeguroa⁩, ya el archivo fue procesado en produccion y estan disponible las facturas para su revision.
+27/2/2023, 9:43 a. m. - Ma Eugenia EstarSeguroa: Buenos días vamos a revisar nuevamente en producción solo indiquen cuál es el link para entrar por favor gracias
+27/2/2023, 9:45 a. m. - Yorman Rodríguez: <Multimedia omitido>
+27/2/2023, 10:08 a. m. - Ma Eugenia EstarSeguroa: Ok gracias cualquier cosa les comento
+27/2/2023, 10:47 a. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+28/2/2023, 8:17 a. m. - Jhan Palma Estarseguros: Buenos Días Carlos, el dia de ayer te envie un correo con la informacion de la llave publica, por favor nos puedes indicar si recibiste el mismo
+28/2/2023, 8:18 a. m. - Carlos Salazar CLSI: Buenos dias, si recibimos ya @⁨Deybi Díaz Luisi⁩ esta atendiendo el caso
+28/2/2023, 8:18 a. m. - Jhan Palma Estarseguros: Ok perfecto, gracias
+28/2/2023, 8:50 a. m. - Deybi Díaz Luisi: Buenos dias, pueden probar son las llaves key.pub y ssh_host_rsa, son las compatibles con nuestro server
+28/2/2023, 8:58 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días
+28/2/2023, 8:59 a. m. - Jhan Palma Estarseguros: Buenos dias Deibis, ya realizamos las pruebas y te comentamos
+28/2/2023, 10:34 a. m. - Jhan Palma Estarseguros: Hola Deibis podemos agendar una llamada para lo del sftp, sigue solicitando el password
+28/2/2023, 2:17 p. m. - Ma Eugenia EstarSeguroa: Carlos feliz tarde. Necesito xfa que le agregués 3% a la factura xq sale con 0 y no debe ser gracias
+28/2/2023, 2:47 p. m. - Rafael Rodríguez Estar Seguros: @⁨Ma Eugenia EstarSeguroa⁩ es un caso puntual? O todas las facturas?
+28/2/2023, 2:55 p. m. - Carlos Salazar CLSI: @⁨Silvino Escalona Unidigital⁩ en la estructura viene el 3%?
+28/2/2023, 3:27 p. m. - Ma Eugenia EstarSeguroa: Olvídalo Carlos ya lo ví es algo puntual disculpas
+28/2/2023, 3:30 p. m. - Carlos Salazar CLSI: Ah ok, @⁨Silvino Escalona Unidigital⁩ atento, falsa alarma
+2/3/2023, 3:57 p. m. - Yorman Rodríguez: Buenas tardes hoy se recibieron 2 archivos para ser procesado, pero para dar continuidad a los números de factura el primer archivo a procesar dio error por unos caracteres que no debería de ir 
+Archivo 1
+ESTARSEGUROS020320231221487.txt
+
+Este es el error en las últimas líneas, no debe de llevar GIONES
+ 
+Archivo 2 
+ESTARSEGUROS020320231124466.txt  
+este archivo si esta correcto
+
+
+favor corregir e enviar nuevamente
+2/3/2023, 3:57 p. m. - Yorman Rodríguez: <Multimedia omitido>
+2/3/2023, 4:00 p. m. - +58 412-9752663: Hola buenas tardes , verifico y les comento.
+2/3/2023, 4:02 p. m. - Yorman Rodríguez: nosotros tambien estamos revisando por si existe otro problema
+2/3/2023, 5:02 p. m. - Silvino Escalona Unidigital: Buenas tardes, el problema parece ser que los montos de las notas de crédito los mandan en negativo, es posible que los manden como valores positivos?
+2/3/2023, 5:06 p. m. - +58 412-9752663: Hola Silvino, efectivamente son notas.  El proceso imprime guión antes de los montos negativos. Viene así desde siempre.  Entiendo que esta estructura los recibe como numéricos. Voy hacer el ajuste y reenvío de nuevo.
+2/3/2023, 5:07 p. m. - Carlos Salazar CLSI: Los documentos tipo de nota de credito que manejamos con el resto de los clientes siempre tienen los montos en positivos
+2/3/2023, 5:08 p. m. - Carlos Salazar CLSI: positivo* lo que queremos es mantener ese estandar y no mostar montos en negativo
+3/3/2023, 10:44 a. m. - Jhan Palma Estarseguros: Buen Dia Carlos, estimado que ha pasado con la reunion solicitada para solucionar lo del SFTP
+3/3/2023, 10:55 a. m. - Carlos Salazar CLSI: Buenos dias Jhan, @⁨Deybi Díaz Luisi⁩ se estara comunicando contigo
+3/3/2023, 11:17 a. m. - Jhan Palma Estarseguros: Ok
+6/3/2023, 4:35 p. m. - Stephany Camacho Unidigital: Buenas tardes.
+
+Le comunicamos que estaremos realizando mantenimiento preventivo de nuestra plataforma tecnológica, el de hoy 06 de Marzo desde las 7pm hasta las 9pm.
+
+Es por ello, que los Servicios Web presentaran interrupción temporal durante este periodo de tiempo, incluyendo: Factura Digital, API, consulta de saldo y servicios de IVR. En beneficio de mejorar la calidad, tiempo y disponibilidad de nuestros servicios. 
+
+De antemano disculpas por las molestias causadas.
+
+Saludos.
+6/3/2023, 7:13 p. m. - Ma Eugenia EstarSeguroa: Muchas gracias
+7/3/2023, 11:16 a. m. - Carlos Salazar CLSI: Hola
+7/3/2023, 11:17 a. m. - Carlos Salazar CLSI: Estamos a la orden cualquier informacion sobre la integracion del portal de estarseguros hacia el API de Facturacion
+7/3/2023, 11:33 a. m. - +58 414-2774518: Gracias Carlos! Estamos contactando al equipo de desarrollo del portal para coordinar una sesion para estos temas
+7/3/2023, 2:04 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 1:29 p. m. - Yorman Rodríguez: Buenas tardes a todos, por favor revisar el envio de los archivos automatico a unidigital ya que en el vienen facturas que ya se han procesado, a pesar de que el archivo tiene un nombre diferente.
+9/3/2023, 1:32 p. m. - Rafael Rodríguez Estar Seguros: @⁨+58 412-9752663⁩  nos apoyas con esta indicación
+9/3/2023, 1:33 p. m. - +58 412-9752663: Hola buenas tardes. Por favor indícanos la fecha o el nombre del archivo para verificar
+9/3/2023, 1:40 p. m. - Yorman Rodríguez: <Multimedia omitido>
+9/3/2023, 1:45 p. m. - +58 414-2774518: Gracias Yorman, estamos en la revision de la causa de esta situacion, para corregirla y evitat esta situacion
+9/3/2023, 1:49 p. m. - +58 412-9752663: Entiendo. Ya verifico. Emtiwndo que De esa lista ninguno ha sido procesado en su servidor?
+9/3/2023, 2:10 p. m. - +58 412-9752663: Buenas tardes. Envié vía correo un nuevo archivo por favor validar. Gracias,quedo atenta
+9/3/2023, 2:45 p. m. - Yorman Rodríguez: <Multimedia omitido>
+9/3/2023, 2:50 p. m. - +58 412-9752663: Gracias.
+9/3/2023, 2:53 p. m. - +58 412-9752663: Debido a la incidencia , envié un archivo vía correo con 579 registros para que sea aplicado en Unigital. A partir de esta noche no debería presentarse esta situación. Quedo atenta.
+9/3/2023, 3:02 p. m. - Yorman Rodríguez: <Multimedia omitido>
+9/3/2023, 3:04 p. m. - +58 412-9752663: Gracias
+9/3/2023, 3:27 p. m. - Rafael Rodríguez Estar Seguros: Agradecido con el apoyo, favor mañana monitorear el archivo que se enviara esta noche para corroborar que todo este correcto.
+9/3/2023, 3:36 p. m. - Ma Eugenia EstarSeguroa: Buenas tardes por lo que entiendo el proceso vuelve a la normalidad está noche. Procesa las facturas que consiga las cajas cerradas??? Mañana revisamos en el visor a ver qué se emite saludos
+9/3/2023, 3:37 p. m. - Ma Eugenia EstarSeguroa: Muchas gracias a todos por toda la colaboración
+9/3/2023, 3:56 p. m. - Carlos Salazar CLSI: Hola @⁨Ma Eugenia EstarSeguroa⁩ y @⁨Rafael Rodríguez Estar Seguros⁩ ya tenemos configurado todo el tema de envio de correos.
+9/3/2023, 3:56 p. m. - Stephany Camacho Unidigital: Buenas tardes Sra. María Eugenia.
+9/3/2023, 3:56 p. m. - Stephany Camacho Unidigital: Saludos
+9/3/2023, 3:57 p. m. - Rafael Rodríguez Estar Seguros: @⁨Carlos Salazar CLSI⁩ excelente carlos
+9/3/2023, 3:57 p. m. - Carlos Salazar CLSI: Tenemos alli los siguientes ciclos (archivos)
+9/3/2023, 3:57 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 3:57 p. m. - Carlos Salazar CLSI: Desean que todos esos archivos sean enviados por correo?
+9/3/2023, 3:59 p. m. - Rafael Rodríguez Estar Seguros: si, pero antes hagamos una prueba para certificar la implementación de la plantilla
+9/3/2023, 3:59 p. m. - Carlos Salazar CLSI: perfecto, para certificar la plantilla deben hacer lo siguiente..
+9/3/2023, 3:59 p. m. - Carlos Salazar CLSI: ingresar al portal 
+ubicar un documento..
+9/3/2023, 4:00 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: y escribir en "Utilizar otro correo" la direccion donde desean recibir la factura
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: le dan clic al boton enviar
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: y en minutos recibiran el correo
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: El correo debera llegar asi
+9/3/2023, 4:01 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 4:02 p. m. - Carlos Salazar CLSI: Presionan el boton "Descargar Factura"
+9/3/2023, 4:02 p. m. - Carlos Salazar CLSI: Por favor validen, si certifican entonces procedemos a enviar todos los correos.
+9/3/2023, 4:10 p. m. - Rafael Rodríguez Estar Seguros: vale iniciamos las pruebas
+9/3/2023, 4:13 p. m. - Carlos Salazar CLSI: Cerrando el tema de los correos solo faltaria la integracion con su portal web y cerrariamos ya toda la migracion
+9/3/2023, 4:21 p. m. - Ma Eugenia EstarSeguroa: Carlos ya estoy en el portal x donde visualizo esa pantalla
+9/3/2023, 4:22 p. m. - Carlos Salazar CLSI: ubique un documento
+9/3/2023, 4:22 p. m. - Ma Eugenia EstarSeguroa: Voy
+9/3/2023, 4:22 p. m. - Carlos Salazar CLSI: cuando lo consiga busque del lado derecho los siguientes botones
+9/3/2023, 4:22 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+9/3/2023, 4:32 p. m. - Ma Eugenia EstarSeguroa: Le coloque mi correo
+9/3/2023, 4:33 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+9/3/2023, 4:34 p. m. - Carlos Salazar CLSI: Pruebe descargando la factura
+9/3/2023, 4:34 p. m. - Ma Eugenia EstarSeguroa: Ya la descargue
+9/3/2023, 4:34 p. m. - Carlos Salazar CLSI: Que le parece?
+9/3/2023, 4:34 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+9/3/2023, 4:35 p. m. - Ma Eugenia EstarSeguroa: Más fino 🤣👌🤣
+9/3/2023, 4:35 p. m. - Carlos Salazar CLSI: Entonces solo necesitariamos un correo aprobando y empezamos a enviar los correos
+9/3/2023, 4:36 p. m. - Rafael Rodríguez Estar Seguros: es correcto @⁨Carlos Salazar CLSI⁩ , estamos configurando el wallet de seguridad para continuar con la conexión
+9/3/2023, 4:41 p. m. - Ma Eugenia EstarSeguroa: Carlos pero necesita la respuesta de un intermediario activo a ver si le llega el correo
+9/3/2023, 5:00 p. m. - Rafael Rodríguez Estar Seguros: Maria a que te refieres con este punto?, esos correos no se envían a los clientes? quedo atento
+9/3/2023, 5:01 p. m. - Rafael Rodríguez Estar Seguros: favor envia una factura a esta dirección keyrafaelrodriguez@gmail.com y rafael.rodriguez@estarseguros.com
+9/3/2023, 5:02 p. m. - Ma Eugenia EstarSeguroa: En estos momentos es el corretaje o intermediario quien la solicita
+9/3/2023, 5:03 p. m. - Ma Eugenia EstarSeguroa: X ello puedo hacer mañana con unos de los corretaje más frecuente a ver si le llega el correo y si las visualiza
+9/3/2023, 5:03 p. m. - Ma Eugenia EstarSeguroa: Ya lo paso
+9/3/2023, 5:05 p. m. - Ma Eugenia EstarSeguroa: Listo revisa y descarga a ver
+9/3/2023, 5:10 p. m. - Rafael Rodríguez Estar Seguros: recibido al correo corporativo y el botón de descarga funciona correctamente
+9/3/2023, 5:10 p. m. - Rafael Rodríguez Estar Seguros: <Multimedia omitido>
+9/3/2023, 5:11 p. m. - Rafael Rodríguez Estar Seguros: solo que no se visualiza la imagen anexa a la plantilla
+9/3/2023, 5:11 p. m. - Rafael Rodríguez Estar Seguros: en el gmail se recibe y visualiza toda la plantilla de forma satisfactoria
+9/3/2023, 5:12 p. m. - Rafael Rodríguez Estar Seguros: <Multimedia omitido>
+9/3/2023, 5:12 p. m. - Carlos Salazar CLSI: Tienes algun bloqueo en tu outlook que evita que se descargue la imagen
+9/3/2023, 5:12 p. m. - Carlos Salazar CLSI: Checa el mensaje que te dice el outlook
+9/3/2023, 5:12 p. m. - Rafael Rodríguez Estar Seguros: exacto ya vamos a validar.
+9/3/2023, 5:13 p. m. - Rafael Rodríguez Estar Seguros: @⁨Ma Eugenia EstarSeguroa⁩ favor envía una factura a esta direcciónJhan.Palma@estarseguros.com y a nixon.marquez@estarseguros.com
+9/3/2023, 5:16 p. m. - Ma Eugenia EstarSeguroa: Listo enviado
+9/3/2023, 5:16 p. m. - Rafael Rodríguez Estar Seguros: muchas gracias
+10/3/2023, 8:32 a. m. - Yorman Rodríguez: buenos dias Sra. Maria Eugenia, efectivamente recibimos archivos en nuestros servidores, no estan duplicados pero aun asi nuestro programa de procesamiento del archivo genero error al tomar los mismos... le indico lo que recibimos.
+10/3/2023, 8:36 a. m. - Yorman Rodríguez: <Multimedia omitido>
+10/3/2023, 8:39 a. m. - Yorman Rodríguez: <Multimedia omitido>
+10/3/2023, 8:51 a. m. - +58 412-9752663: Hola buenos días.  Colocaré una validación para no crear txt en cero.  Ayer como lo ejecuté internamente hasta la fecha 09-03 el proceso automático no debió encontrar registros. Igual verificaré la hora del cierre de las cajas ayer.
+10/3/2023, 9:53 a. m. - Yorman Rodríguez: buenos dias a todos, Sra. @⁨Ma Eugenia EstarSeguroa⁩  , ya podemos activar el envio masivo de correo...???
+10/3/2023, 10:05 a. m. - Ma Eugenia EstarSeguroa: Feliz día estamos en una reunión si tienes la información pienso que si pero Nixon toma la decisión pero todos estamos en la misma reunión te podemos dar respuesta en la tarde y disculpas
+10/3/2023, 10:07 a. m. - Yorman Rodríguez: ok estaremos atento a su respuesta
+10/3/2023, 10:07 a. m. - Ma Eugenia EstarSeguroa: Gracias
+10/3/2023, 3:35 p. m. - Ma Eugenia EstarSeguroa: Hola feliz tarde Unidigital necesita xfa una respuesta estamos listos o hay algún otro punto a tratar si pueden por favor contestarle a Yorman gracias
+10/3/2023, 4:09 p. m. - +58 412-9752663: Buenas tardes. El día de hoy  deberían viajar 186 facturas aproximadamente, depende de si cierran más cajas hoy . No he podido finiquitar con las pruebas de la validación para que evitar creación de el txt vacío. Para el próximo lunes debo estarla liberando a producción.
+10/3/2023, 4:10 p. m. - Yorman Rodríguez: ok gracias por la informacion... estare pendiente en el procesamiento...de este lado
+10/3/2023, 4:13 p. m. - +58 412-9752663: Gracias
+10/3/2023, 4:19 p. m. - Rafael Rodríguez Estar Seguros: Gracias a todos por el apoyó y gestión
+10/3/2023, 4:22 p. m. - Ma Eugenia EstarSeguroa: Ramón / Nixon  será que si se puede activar el envío masivo de los correos si pueden autorizar o informar por esta vía gracias y disculpas por la insistencia
+10/3/2023, 4:43 p. m. - +58 414-2774518: Autorizado
+10/3/2023, 5:04 p. m. - +58 414-2774518: Disculpen la demora en mi respuesta, por favor activen el envio masivo de los mails
+10/3/2023, 5:35 p. m. - Yorman Rodríguez: fueron activados... gracias a todos
+14/3/2023, 8:46 a. m. - Yorman Rodríguez: <Multimedia omitido>
+14/3/2023, 8:47 a. m. - Yorman Rodríguez: lo indico para tomar los correctivos en conjunto y que el proceso sea fluido, estaré atento
+14/3/2023, 8:51 a. m. - Ma Eugenia EstarSeguroa: Buen día. Muchas gracias Yorman por la información. Mari cuando puedas x fa revisa xq se genera este correo y muchas gracias
+14/3/2023, 8:55 a. m. - Ma Eugenia EstarSeguroa: Yorman una pregunta aunque por logica debería ser así. El aviso a los asegurados que tienen una factura es apartir del día viernes no va a tomar las anteriores a la fecha cierto? Gracias de antemano por la atención
+14/3/2023, 8:56 a. m. - Ma Eugenia EstarSeguroa: Rafa se les enviará un comunicado a los interesados de este avance avísame y gracias
+14/3/2023, 8:59 a. m. - Yorman Rodríguez: Buenos dias Sra Maria Eugenia, realizamos esta pregunta cuando se estaba validando el envio de correo
+14/3/2023, 9:00 a. m. - Yorman Rodríguez: y el Sr. Rafael indico esto..
+14/3/2023, 9:42 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días para todos
+14/3/2023, 9:48 a. m. - Rafael Rodríguez Estar Seguros: @⁨Yorman Rodríguez⁩ una vez certificado el proceso podemos activar el envío de correo para estos últimos archivos y de ahora en adelante con cada archivo procesado se debe enviar la factura
+14/3/2023, 9:48 a. m. - Rafael Rodríguez Estar Seguros: Vamos a construirlo con Maite de mercadeo te llamo en un rato
+14/3/2023, 9:49 a. m. - Rafael Rodríguez Estar Seguros: @⁨+58 412-9752663⁩  Hola María favor apoyanos en validar cómo vas con este ajuste de acuerdo con lo que indicaste el viernes
+14/3/2023, 10:23 a. m. - +58 412-9752663: Hola buenos días.  Aún en desarrollo. En el transcurso de la tarde de hoy estaré finalizando este cambio.
+14/3/2023, 11:30 a. m. - Rafael Rodríguez Estar Seguros: @⁨+58 412-9752663⁩ vale gracias por el apoyo.
+15/3/2023, 11:22 a. m. - +58 412-9752663: Buenos días. A partir de hoy no deberían crearse ni enviarse  archivos txt vacíos. Se aplicó un cambio que evita esta situación. Quedo atenta a cualquier detalle o sugerencia.  Saludos.
+15/3/2023, 11:49 a. m. - Yorman Rodríguez: <Multimedia omitido>
+15/3/2023, 11:53 a. m. - +58 412-9752663: A partir de la madrugada de hoy
+15/3/2023, 11:58 a. m. - Yorman Rodríguez: ok 👍🏻
+22/3/2023, 3:05 p. m. - Ma Eugenia EstarSeguroa: Hola cómo están una pregunta cuando los intermediarios van a poder descargar las facturas??? Gracias
+22/3/2023, 3:08 p. m. - Yorman Rodríguez: Buenas tardes @⁨Ma Eugenia EstarSeguroa⁩ , cuando terminen esta configuracion
+22/3/2023, 3:37 p. m. - Rafael Rodríguez Estar Seguros: Buenas tardes el proceso de integración de los portales está en desarrollo, ayer estuvimos en reunión validando parámetros de conexión entre Estar Seguros y Unidigital
+29/3/2023, 2:23 p. m. - Rafael Rodríguez Estar Seguros: Hola buenas tardes, gusto saludarles,
+29/3/2023, 2:24 p. m. - Rafael Rodríguez Estar Seguros: les informo que ya estamos conectados vía web Estar Seguros vs Unidigital, estamos iniciando con la batería de pruebas para certificar el correcto funcionamiento.
+29/3/2023, 2:24 p. m. - Rafael Rodríguez Estar Seguros: agradecido con todo el equipo por el apoyo y seguimiento de este proyecto.
+29/3/2023, 3:04 p. m. - Carlos Salazar CLSI: Que bueno Rafael, nuevo diseño, envio por correo, y conexión via API contra el Portal de EstarSeguros
+29/3/2023, 3:04 p. m. - Carlos Salazar CLSI: Ya se puede decir que estan usando todos los servicios
+29/3/2023, 3:04 p. m. - Carlos Salazar CLSI: Pronto tendremos una nueva versión del portal mas moderna.
+29/3/2023, 3:05 p. m. - Ma Eugenia EstarSeguroa: Buenas tardes a todos muchas gracias a todos por la valiosa colaboración y atención en el proceso de la emisión de la facturación  un gran avance  para todos en especial para MI 😊☺️🙂
+29/3/2023, 3:05 p. m. - Ma Eugenia EstarSeguroa: Mil gracias de verdad
+9/5/2023, 4:37 p. m. - Ma Eugenia EstarSeguroa: Buenas tardes a todos
+24/5/2023, 4:26 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+24/5/2023, 4:27 p. m. - Ma Eugenia EstarSeguroa: Feliz tarde. Está factura no se refleja en el portal el ingreso se emitió el día 29/05 como saber si se está ejecutando el proceso o se están quedando las facturas en el aire gracias de antemano
+24/5/2023, 4:28 p. m. - Carlos Salazar CLSI: Buenas tardes sra Maria Eugenia
+24/5/2023, 4:28 p. m. - Ma Eugenia EstarSeguroa: Hola Carlos
+24/5/2023, 4:28 p. m. - Ma Eugenia EstarSeguroa: Perdón es 19/05
+30/8/2023, 9:41 a. m. - Yorman Rodríguez: <Multimedia omitido>
+30/8/2023, 10:00 a. m. - Jhan Palma Estarseguros: Buenos Dias Carlos, por favor podrias incorporar al Sr. Ramon Arguellez al grupo, anexo su contacto
+30/8/2023, 10:00 a. m. - Jhan Palma Estarseguros: ‎Ramon Arguellez.vcf (archivo adjunto)
+30/8/2023, 10:42 a. m. - Ahora eres admin. del grupo.
+30/8/2023, 11:14 a. m. - ‎+58 416-6137340 se unió mediante tu invitación.
+30/8/2023, 11:16 a. m. - Yorman Rodríguez: Buenos días Sr. @⁨Jhan Palma Estarseguros⁩  ya fue añadido, nos encontramos en la espera de alguna indicación en referente al proceso
+30/8/2023, 11:51 a. m. - Jhan Palma Estarseguros: Gracias Yorman, estamos verificando aqui nuestro proceso y les avisamos
+28/11/2023, 5:31 a. m. - ‎+58 416-6137340 salió del grupo.
+25/12/2023, 11:35 a. m. - ‎Rafael Rodríguez Estar Seguros salió del grupo.
+2/4/2024, 8:51 a. m. - Yorman Rodríguez: Buenos días @⁨Ma Eugenia EstarSeguroa⁩  como esta, veo con preocupación que desde el día 22-03-2024 no han enviado facturas al procesamiento ... Será que tienen algún problema con la conexión o es factible que tengan tantos días sin transmitir... quedo atento
+2/4/2024, 8:58 a. m. - Ma Eugenia EstarSeguroa: Hola feliz día déjame revisar y te comento xq debió pasar el archivo hasta el miércoles que hubo transacciones
+2/4/2024, 10:13 a. m. - Jhan Palma Estarseguros: Buenos Dias estamos presentando fallas con la comunicación con Uds, por favor nos podrían informar si existe una falla
+2/4/2024, 10:17 a. m. - Carlos Salazar CLSI: Hola buenos dias!
+2/4/2024, 10:17 a. m. - Carlos Salazar CLSI: Para enviar archivos? para Abrir el Portal de Facturación?
+2/4/2024, 10:20 a. m. - Jhan Palma Estarseguros: Para enviar los archivos
+2/4/2024, 10:22 a. m. - Carlos Salazar CLSI: Puedes enviarnos que tipo de error te esta mostrando el servicio? algun log?
+2/4/2024, 10:23 a. m. - Jhan Palma Estarseguros: <Multimedia omitido>
+2/4/2024, 10:24 a. m. - Carlos Salazar CLSI: @⁨Deybi Díaz Luisi⁩ echanos una mano
+2/4/2024, 11:03 a. m. - Deybi Díaz Luisi: Buenos dias pueden apoyarse con telecomunicaciones e indicarme cual es la ip que esta detras de ese nat
+2/4/2024, 11:04 a. m. - Deybi Díaz Luisi: la ip destino de nuestro server es 192.168.254.52 pero observo q uds natean con la 10.141.31.253
+2/4/2024, 11:04 a. m. - Deybi Díaz Luisi: El servicio esta operativo
+2/4/2024, 11:19 a. m. - Deybi Díaz Luisi: La vpn observamos que esta operativa y el servicio sftp tambien esta funcionando sin problemas
+2/4/2024, 1:40 p. m. - Jhan Palma Estarseguros: Deibis hemos revisado todo el entorno de comunicación internamente y esta funcionando correctamente, el proceso de envió de los archivos nos da un error de parte de uds, que no hay respuesta
+2/4/2024, 1:59 p. m. - Jhan Palma Estarseguros: <Multimedia omitido>
+2/4/2024, 2:09 p. m. - Deybi Díaz Luisi: Podemos hacer un meet. Ya q no se observa intento de conexión d nuestro lado
+
+Y en el log q envías no veo la conexión hacia nosotros
+2/4/2024, 2:31 p. m. - Deybi Díaz Luisi: https://meet.google.com/yns-rphy-rzt
+2/4/2024, 3:21 p. m. - Yorman Rodríguez: Sr. @⁨Jhan Palma Estarseguros⁩  ya me indicaron que lograron la conexión, recuerden enviar los archivos acumulados para que no le falten facturas por procesar...  Estaré atento
+2/4/2024, 3:33 p. m. - Jhan Palma Estarseguros: Hola Yorman ya estamos en eso
+2/4/2024, 3:59 p. m. - Ma Eugenia EstarSeguroa: Hola Yorman si Tom ya monto los archivos ustedes deben procesar para poder visualizar las facturas. Ya pudieron tener conexión o aún no avísame porfa para revisar xq en este momento no vemos ningún archivo para la fecha de hoy solo está el del día 22/03 avísame gracias
+2/4/2024, 4:11 p. m. - Jhan Palma Estarseguros: Yorman ya se cargaron dos archivo por favor pudieran verificar
+2/4/2024, 4:13 p. m. - Yorman Rodríguez: Dame un minuto que corra la tarea...y lea aviso
+2/4/2024, 4:21 p. m. - Ma Eugenia EstarSeguroa: Gracias
+2/4/2024, 6:04 p. m. - Yorman Rodríguez: <Multimedia omitido>
+3/4/2024, 9:07 a. m. - +58 412-9752663: Hola Yorman, buenos días.  Hace minutos se enviaron 4 archivos de fecha 25, 26 ,27 y 28 de marzo. Por favor validar y procesarlos. Quedo atenta. Saludos.
+3/4/2024, 9:08 a. m. - Yorman Rodríguez: Buenos días... ya reviso y le informo
+3/4/2024, 9:20 a. m. - Yorman Rodríguez: Buenos días Sra. @⁨Ma Eugenia EstarSeguroa⁩  efectivamente recibimos 4 archivos más el del día de hoy en la madrugada... ya se procesaron exitosamente
+3/4/2024, 9:24 a. m. - Ma Eugenia EstarSeguroa: Ok. Le acabo de pasar un correo no sé si es interno o de conexión. Pero yo como asegurado que pague una póliza me llega el correo que tengo una factura pero me da un error para la descarga. Lo mismo le debe ocurrir a nuestros asegurados. Como saber si el problema es del visor y la respuesta o es interno que no permite la descarga.
+3/4/2024, 9:26 a. m. - +58 412-9752663: Gracias
+3/4/2024, 9:27 a. m. - Yorman Rodríguez: Si Sra. @⁨Ma Eugenia EstarSeguroa⁩ , tenemos una incidencia que estamos revisando, le mantengo al tanto...
+3/4/2024, 9:36 a. m. - Yorman Rodríguez: Puede intentar nuevamente  la consulta de la factura
+3/4/2024, 10:02 a. m. - Ma Eugenia EstarSeguroa: Déjame ver y te informo
+3/4/2024, 10:08 a. m. - Ma Eugenia EstarSeguroa: Listo ya veo una factura que había pedido y salió con la fecha de marzo 27 la que corresponde gracias a todos. Mari creo que debemos revisar la rutina cuando el último día del mes no está comprendido entre lunes y viernes porque es la segunda vez que ocurre en diciembre y ahora en marzo.
+28/6/2024, 9:31 a. m. - Yorman Rodríguez: Buenos días Sra. @⁨Ma Eugenia EstarSeguroa⁩  como esta... la contacto porque me llama la atención que desde el día 21-06-2024 no han enviado archivo a procesar en Unidigital... tienen alguna incidencia para la transmisión???
+28/6/2024, 9:36 a. m. - Ma Eugenia EstarSeguroa: Hola Yorman como estás un gusto en saludarte
+28/6/2024, 9:36 a. m. - Ma Eugenia EstarSeguroa: En estos momentos me estoy dando cuenta estoy buscando una factura y no la veo. Ya pasó la novedad a IT y te informo
+28/6/2024, 9:48 a. m. - Ma Eugenia EstarSeguroa: Ya envié el correo vamos a ver qué hacen. Gracias
+28/6/2024, 11:17 a. m. - Jhan Palma Estarseguros: Buenos Dias Yorman, estimado uds pueden revisar si están llegando los archivos en este momento, nosotros estamos viendo que hay envió de información y recepción de la misma.
+28/6/2024, 11:35 a. m. - Yorman Rodríguez: si  recibimos un archivo hoy   ESTARSEGUROS280620241205184.txt   y ya fue procesado, fueron 184 documentos
+28/6/2024, 11:36 a. m. - Yorman Rodríguez: todas de fecha 26 y 27 de este mes
+28/6/2024, 11:50 a. m. - Jhan Palma Estarseguros: Ok gracias por la información
+28/6/2024, 11:59 a. m. - Ma Eugenia EstarSeguroa: Una pregunta el 21 ejecuta las facturas del día anterior es decir del día jueves 20, por lo que falta la información del día 21 que debió visualizarse el día 24 lunes pero fue festivo será que podemos verificar si los ingresos de los días 21 y 25 de junio están incluidos en la corrida del día 26, por favor. Gracias
+28/6/2024, 12:03 p. m. - +58 412-9752663: @⁨Jhan Palma Estarseguros⁩ les pasé por correo la solicitud para que enviaran de forma manual a Unidigital los archivos creados en el servidor de Estar desde el 22 al 25. Los archivos se generaron pero por alguna razón no se enviaron .
+28/6/2024, 1:19 p. m. - +58 412-9752663: Hola Yorman, buenas tardes. Por favor cuando puedas confirmanos si recibieron 3 archivos . Corresponden a  fecha 24, 36 y 27 de junio.
+28/6/2024, 1:45 p. m. - Yorman Rodríguez: ok le informo
+16/1/2026, 12:06 p. m. - Añadiste a Rafael Rodríguez Estar Seguros.
+25/2/2026, 11:16 a. m. - Ma Eugenia EstarSeguroa: Hola feliz día para todos. Espero se encuentren muy bien. Escribo x está vía a fin de coordinar los pasos a seguir para el cambio del envío de la información del archivo de la factura de ESTAR. Cómo ya sabemos debemos realizar la homologación del sistema y estamos atrasados.
+25/2/2026, 11:17 a. m. - Ma Eugenia EstarSeguroa: Pregunto a ver si por esta vía podemos ponernos en comunicación entre Carlos/ Yorman y Ramón /Rafael para arrancar estamos atrasados en relación al cumplimiento de la norma.
+25/2/2026, 11:17 a. m. - Ma Eugenia EstarSeguroa: Atenta a sus comentarios
+25/2/2026, 2:54 p. m. - Yorman Rodríguez: Buenas tardes... Por parte de unidigital hemos observado que han realizado pruebas en el ambiente QA o desarrollo y aún están ajustando campos que faltan en la factura que se emite actualmente en producción.
+25/2/2026, 2:54 p. m. - Rafael Rodríguez Estar Seguros: Hola buenas tardes
+25/2/2026, 2:56 p. m. - Rafael Rodríguez Estar Seguros: Yorman efectivamente nuestro desarrollador Francisco Pérez está revisando el APi y ha realizado pruebas
+25/2/2026, 2:56 p. m. - Rafael Rodríguez Estar Seguros: Nos podrías apoyar en habilitar un acceso a su portal al ambiente de Qa para ir revisando como va quedando el registro
+25/2/2026, 2:56 p. m. - ‎+58 412-9752663 salió del grupo.
+25/2/2026, 2:58 p. m. - Yorman Rodríguez: ok... No sé qué opinan si aprovechamos de una vez y cambiamos el formato de la factura para que cumpla con los estándares que nos envió el Seniat... Le podríamos enviar un ejemplo de cómo quedaría para que den sus observaciones.
+25/2/2026, 3:02 p. m. - Rafael Rodríguez Estar Seguros: Vale de acuerdo @⁨Ma Eugenia EstarSeguroa⁩  debe dar el V°.B° del formato
+25/2/2026, 3:03 p. m. - Yorman Rodríguez: ok... Esto no va a afectar el desarrollo que están realizando... Es solo el formato.
+25/2/2026, 3:19 p. m. - Ma Eugenia EstarSeguroa: Ok en cuenta estoy pendiente.
+25/2/2026, 3:25 p. m. - Rafael Rodríguez Estar Seguros: Ayúdanos con este punto @⁨Yorman Rodríguez⁩
+25/2/2026, 3:31 p. m. - Yorman Rodríguez: <Multimedia omitido>
+25/2/2026, 4:09 p. m. - Rafael Rodríguez Estar Seguros: Francisco Pérez
+25/2/2026, 4:10 p. m. - Rafael Rodríguez Estar Seguros: Francisco.perezh@gmail.com
+25/2/2026, 4:20 p. m. - Yorman Rodríguez: Listo, creado el usuario, debes ingresar con la dirección de correo y la clave por defecto es Unidigital2026* te va a solicitar cambio.  te anexo también la URL del ambiente QA    https://qa.unidigital.global/digitalinvoice-portal
+26/2/2026, 9:18 a. m. - Yorman Rodríguez: <Multimedia omitido>
+26/2/2026, 9:18 a. m. - Yorman Rodríguez: <Multimedia omitido>
+26/2/2026, 9:46 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días como están?
+26/2/2026, 9:47 a. m. - Rafael Rodríguez Estar Seguros: @⁨Ma Eugenia EstarSeguroa⁩  Este formato no debe ser validado por la Gerencia de Mercadeo ? Con relación al look and feel? E identidad corporativa?
+26/2/2026, 9:51 a. m. - Ma Eugenia EstarSeguroa: Feliz día. No. Esto es materia fiscal
+26/2/2026, 9:51 a. m. - Ma Eugenia EstarSeguroa: No comercial
+26/2/2026, 9:55 a. m. - Ma Eugenia EstarSeguroa: Hola Yorman, en la NC dónde identifico el número de factura afectada. En la descripción identifico el número de póliza y recibo. Si puedes indicarme por favor, gracias
+26/2/2026, 10:13 a. m. - Yorman Rodríguez: No se muestra en el modelo que le envié porque tomamos un ejemplo de producción donde actualmente no la envían... pero con el nuevo desarrollo deberían enviarla y se reflejará en la factura.
+26/2/2026, 10:13 a. m. - Yorman Rodríguez: En cuanto a esto ... Podríamos hacer ajuste a los colores y el logo si lo requieren.
+26/2/2026, 10:16 a. m. - Ma Eugenia EstarSeguroa: Ok entiendo
+26/2/2026, 10:20 a. m. - Ma Eugenia EstarSeguroa: Ese arte lo había validado comercialización, cuando realizamos el cambio de imagen en su oportunidad. Ahora, si le puedes acentuar un poquito los colores Pero sin cambiarlos. Solo ponerlos un poquito más fuerte. Si no se puede no hay problema porque esos son nuestros colores gracias cualquier cosa nos comentas.
+26/2/2026, 10:36 a. m. - Yorman Rodríguez: ok ya realizamos la correccion del color... Podemos subir este formato al ambiente QA para que las pruebas salgan correctas con el formato correcto... indiqueme por favor  y también podrían hacer las pruebas de las notas de credito si pasamos al nuevo formato... espero indicaciones
+26/2/2026, 10:41 a. m. - Rafael Rodríguez Estar Seguros: Si aplica el cambio en el ambiente para que Francisco en las pruebas visualice el forma correcta que se va a implementar
+26/2/2026, 10:42 a. m. - Yorman Rodríguez: ok gracias... ya vamos a subir el cambio a QA
+9/3/2026, 10:52 a. m. - Ma Eugenia EstarSeguroa: Feliz inicio de semana para todos. Esperando estén muy bien. Podrían compartir los avances en relación a la homologación. Saludos
+9/3/2026, 11:12 a. m. - Yorman Rodríguez: Buenos días... ya vamos a revisar el ambiente de pruebas QA y le indico el estatus.
+9/3/2026, 11:44 a. m. - Yorman Rodríguez: <Multimedia omitido>
+9/3/2026, 11:46 a. m. - Ma Eugenia EstarSeguroa: Feliz día Yorman voy a revisar la descripción y la factura en general. Estaba conversando con Rafael y me comenta que han avanzado. Gracias de antemano. Valido y les comento por esta vía
+9/3/2026, 11:52 a. m. - Ma Eugenia EstarSeguroa: Está es una muestra de como sería la factura. La veo súper bien. Con la información que se requiere. Solo pregunto: estás tomando está de ES o es una prueba, porque en la descripción mis facturas identifican el número de recibo y póliza que se está facturando. En esta muestra se evidencia otro tipo de descripción
+9/3/2026, 12:25 p. m. - Yorman Rodríguez: Esto está en QA... creo que es data de prueba
+9/3/2026, 1:38 p. m. - Ma Eugenia EstarSeguroa: Sería bueno hacer prueba con información de pólizas
+9/3/2026, 1:41 p. m. - Ma Eugenia EstarSeguroa: Ramon en QA hay información que se pueda validar.
+9/3/2026, 2:07 p. m. - Rafael Rodríguez Estar Seguros: Hola buenas tardes cómo están?
+9/3/2026, 2:07 p. m. - Rafael Rodríguez Estar Seguros: Las pruebas que se han realizado son con datos simulados
+9/3/2026, 2:07 p. m. - Rafael Rodríguez Estar Seguros: Ya estamos trabajando en la extracción de la data de nuestro core, para comenzar hacer pruebas con esta real.
+9/3/2026, 2:08 p. m. - Ma Eugenia EstarSeguroa: Ok. Está bien. Es para validar como deberían salir nuestras facturas. Gracias sigo pendiente
+10/3/2026, 3:57 p. m. - Rafael Rodríguez Estar Seguros: ‎Francisco Pérez.vcf (archivo adjunto)
+10/3/2026, 3:57 p. m. - Rafael Rodríguez Estar Seguros: Hola buenas tardes
+10/3/2026, 3:57 p. m. - Rafael Rodríguez Estar Seguros: Favor agregar a Francisco al grupo
+10/3/2026, 4:14 p. m. - ‎Francisco Pérez estarseguros se unió mediante tu invitación.
+10/3/2026, 4:20 p. m. - Rafael Rodríguez Estar Seguros: Muchas gracias
+11/3/2026, 11:34 a. m. - Añadiste a Stefan Castillo Unidigital.
+11/3/2026, 3:00 p. m. - Añadiste a Claudio Estarseguros.
+11/3/2026, 11:48 a. m. - Stefan Castillo Unidigital: Buenos días
+11/3/2026, 11:48 a. m. - Stefan Castillo Unidigital: Espero estén bien
+11/3/2026, 11:48 a. m. - Stefan Castillo Unidigital: Será que el señor Ramón Argüelles está por aquí?
+11/3/2026, 11:49 a. m. - Stefan Castillo Unidigital: Es para hablar sobre su requerimiento
+11/3/2026, 11:57 a. m. - Francisco Pérez estarseguros: Buen Día, Sthephany. Gusto en saludarte.  Es Francisco Pérez
+11/3/2026, 11:59 a. m. - Francisco Pérez estarseguros: Porfa, avisame si puedo llamarte para conversar un punto relacionado al Proyecto de Unidigital.
+11/3/2026, 11:59 a. m. - Stefan Castillo Unidigital: Soy Stefan de Tecnologia pero, @⁨Stephany Camacho Unidigital⁩ por favor aqui
+11/3/2026, 2:38 p. m. - Rafael Rodríguez Estar Seguros: Favor agregar al grupo a
+11/3/2026, 2:38 p. m. - Rafael Rodríguez Estar Seguros: ‎Claudio ESTAR.vcf (archivo adjunto)
+17/3/2026, 2:14 p. m. - Ma Eugenia EstarSeguroa: Feliz tarde como están? Espero que muy bien. Paso por aquí para preguntar cómo van? Que han adelantado?
+17/3/2026, 2:21 p. m. - Francisco Pérez estarseguros: Buenas tardes, María Eugenia.  Gusto en saludarte. Es Francisco Pérez.  Tenemos adelantado el desarrollo de los API siguiendo las directrices y validaciones que indica la documentación técnica de Unidigital.   Pronto estaremos haciendo las pruebas correspondientes para verificar y certificar el funcionamiento de los API.  Saludos
+17/3/2026, 2:24 p. m. - Ma Eugenia EstarSeguroa: Feliz tarde. Gracias Francisco por tu respuesta. De acuerdo es ata saber los adelantos. Me alegra que estén avanzando. Es para dar cumplimiento con la norma y para tener un mejor proceso en lo relacionado al envío y recibimiento de la facturación. Digo pendiente, ojalá podamos ponerlo en marcha para los primeros días del mes de Abril
+26/3/2026, 9:20 a. m. - Ma Eugenia EstarSeguroa: Feliz día para todos. Espero se encuentren muy bien
+26/3/2026, 9:20 a. m. - Ma Eugenia EstarSeguroa: Francisco han avanzado? Cuál es el estatus de la homologación de la facturación? Coméntame gracias
+26/3/2026, 10:06 a. m. - Francisco Pérez estarseguros: Buen Día, María Eugenia.  Te comento que estuve reunido con el Sr Claudio y el Sr. Ramón para revisar el avance de este proyecto.  Ya logramos certificar la comunicación con la plataforma Unidigital.  Revisamos el punto del procesamiento por lote de Facturas.  Se hizo prueba con datos ficticio.  La siguiente prueba, es con data de las facturas de Estar Seguros en el ambiente de Calidad para evaluar los resultados.  El Sr. Ramón estará preparando esa data en ese ambiente para enviar el proceso.  Luego estaremos evaluando los resultados.
+26/3/2026, 10:06 a. m. - Francisco Pérez estarseguros: <Multimedia omitido>
+26/3/2026, 2:26 p. m. - Ma Eugenia EstarSeguroa: Hola feliz tarde. Que bueno que han avanzado. Si hay que hacer pruebas con data casi de verdad, de esa manera se podrá constatar que la emisión de las facturas no tendrán inconsistencia.
+9/4/2026, 3:13 p. m. - Ma Eugenia EstarSeguroa: Hola buenas tardes para todos. Francisco / Rafael cómo va el avance de la homologación. Aún falta avanzar con los comprobantes de retención.
+17/4/2026, 9:23 a. m. - Ma Eugenia EstarSeguroa: Buenos días para todos. El día de ayer recibí una factura por concepto de homologación. Es decir que han avanzado en el proceso de homologación de la facturación. Me pueden comentar si eso es así. Así mismo, aún queda pendiente el envío de los comprobantes de retención, han avanzado en eso. Mucho agradezco sus comentarios. Gracias de antemano
+17/4/2026, 10:08 a. m. - Francisco Pérez estarseguros: Buen Día, María Eugenia. Gusto en saludarte.  Te comento que se hizo una prueba en el ambiente de calidad con una información que me entregaron de 379 facturas. Estas subieron a la plataforma de Unidigital en el área de Calidad.
+17/4/2026, 10:09 a. m. - Francisco Pérez estarseguros: <Multimedia omitido>
+17/4/2026, 10:10 a. m. - Francisco Pérez estarseguros: Algo que se debe validar, es que hubo un caso rechazado, debido a que el rif de una factura estaba registrada con un menor de Edad.  Fue rechazada por la plataforma Unidigital
+17/4/2026, 10:21 a. m. - Ma Eugenia EstarSeguroa: Que bien que están haciendo las pruebas y han avanzado. Con respecto al rechazo debemos corregir esa información que tenemos en la emisión de pólizas, cuando es un menor de edad, motivado a que no existe Rif que se identifique con M eso se lo inventaron aquí en la empresa. El deber ser es que se coloque el Rif del padre y al final un número que identifique si es un hijo, o el segundo y así sucesivamente pero eso de iniciales diferentes a V / E/G/J /P siempre van a dar rechazo. Estar Seguros tiene rif que comienza con M de menor A de abogado P que es perito o abogado cuando fiscalmente P es pasaporte y así lo valida el SENIAT. Ramon / Rafael eso nos va a traer problema en el envío de la información
+17/4/2026, 11:41 a. m. - Claudio Estarseguros: ‎Ramon Arguellez.vcf (archivo adjunto)
+17/4/2026, 11:41 a. m. - Claudio Estarseguros: Buenos días por favor agregar a Ramón Argüelles al grupo
+20/4/2026, 1:23 p. m. - ‎Stephany Camacho Unidigital añadió a ~ Ramon.
+20/4/2026, 1:25 p. m. - +58 412-1431040: <Multimedia omitido>
+22/4/2026, 11:09 a. m. - Ma Eugenia EstarSeguroa: Buenos días como están. Francisco cuéntame cómo van con las pruebas pudieron revisar lo del rechazo del archivo por la carga del Rif con M de menor? Y en qué momento vamos a probar con respecto a los comprobantes de retención de IVA e ISLR
+22/4/2026, 11:12 a. m. - Ma Eugenia EstarSeguroa: Si han emitido facturas de pruebas puedes por favor enviarme una al correo a ver cómo estás generándose gracias de antemano
+22/4/2026, 12:04 p. m. - Claudio Estarseguros: Buenas tardes Maria Eugenia, se esta culminado la programación para la carga de las facturas en las tablas de proceso esperamos tener el proceso completo la próxima semana1
+22/4/2026, 12:05 p. m. - Ma Eugenia EstarSeguroa: Ah ok. Mil gracias por la información sigo atenta me comentan a fin de validar el proceso. Feliz tarde.
+4/5/2026, 10:57 a. m. - Ma Eugenia EstarSeguroa: Hola buenos días para todos. Espero se encuentren muy bien. Podrían informarme como va el avance de la homologación de la facturación. El día 17/04 hubo un inconveniente en la transmisión y muchas facturas quedaron por emitirse. Esto es un gran problema para nuestros asegurados. Por lo que entendió con el cambio del envío de los archivos esto no debería ocurrir. Si tienen algún avance se los agradezco. Saludos y a la espera de sus comentarios.
+25/5/2026, 10:09 a. m. - Ma Eugenia EstarSeguroa: Buenos días. 
+
+Yhorman pudieses por favor verificar si existe algún inconveniente en el envío de nuestro archivo de facturación. El mes de abril para los días 17 y 20 hubo problemas y las facturas no se emitieron completas. Ahora bien, en este mes de mayo el día 13 parece no haber corrido completo. Mucho te agradezco si puedes verificar y comentarnos. Gracias y a la espera de lo comentado
+25/5/2026, 10:18 a. m. - Silvino Escalona Unidigital: Buenos dias, validando
+25/5/2026, 10:20 a. m. - Ma Eugenia EstarSeguroa: Hubo una cancelación del ciclo el día 05/05 el día 13 se generaron 418 no veo ningún otro rechazo.
+25/5/2026, 10:27 a. m. - Ma Eugenia EstarSeguroa: Ramón puedes validar por favor si los ingreso que envié en el correo viajaron o no en el proceso normal de envío de información automática xq también son del día 13/05 y no se visualizan en el portal gracias
+25/5/2026, 10:30 a. m. - +58 412-1431040: Buenos Días María Eugenia, procederemos a revisar. 
+Gracias.
+25/5/2026, 10:44 a. m. - Ma Eugenia EstarSeguroa: Estoy revisando los ingresos del correo que envié. Hay muchas facturas generadas en  otros días siguiente, pero porque no se visualizan en el portal del intermediario
+25/5/2026, 10:45 a. m. - Ma Eugenia EstarSeguroa: Rafa no está corriendo algún proceso que se generar algunas Pero no se ven en el portal
+25/5/2026, 10:54 a. m. - Rafael Rodríguez Estar Seguros: Hola buenos días, María este caso debe revisarlo el equipo de soporte @⁨~Ramon⁩
+25/5/2026, 10:56 a. m. - Claudio Estarseguros: Hola Maria Eugenia permitirnos revisar y te informamos
+25/5/2026, 10:57 a. m. - Ma Eugenia EstarSeguroa: Gracias Sr. Claudio sigo atenta
+28/5/2026, 9:11 a. m. - Yorman Rodríguez: Buenos dias Sra. @⁨Ma Eugenia EstarSeguroa⁩  como esta...
+28/5/2026, 9:15 a. m. - Yorman Rodríguez: <Multimedia omitido>
+28/5/2026, 9:17 a. m. - Yorman Rodríguez: Solución... Para que se logren ver estas facturas, deben reenviarlas ... El problema es que van a quedar desfasadas en referente a su fecha de emisión...
+28/5/2026, 9:17 a. m. - Yorman Rodríguez: le indico los archivos que tienen este problema... para verificar si no la han transmitido nuevamente.
+28/5/2026, 9:19 a. m. - Yorman Rodríguez: ESTARSEGUROS140420261205149.txt
+ESTARSEGUROS220420261205907.txt
+ESTARSEGUROS270420261205379.txt
+28/5/2026, 9:20 a. m. - Rafael Rodríguez Estar Seguros: @⁨~Ramon⁩ apoyo con esta indicación para enviar nuevamente los archivos por fa. Esto está afectando la consulta de facturas del portal web de Intermediarios y clientes.
+28/5/2026, 9:31 a. m. - +58 412-1431040: Buenos Días. 
+Procederemos a revisar. 
+Yorman, por favor nos puedes indicar cual es el error y los registros que arroja el upload de estos archivos.
+
+Gracias.
+28/5/2026, 9:35 a. m. - Yorman Rodríguez: Ok... como ves en la imagen... al parecer hay un salto de línea que afecta o  rompe la estructura de datos... Esto es más o menos lo que traduje del log.
+28/5/2026, 9:37 a. m. - Ma Eugenia EstarSeguroa: Hola feliz muchas gracias por la información. Pero como te comento yo reviso el portal y dice que corrió Pero en realidad no se generan
+28/5/2026, 9:43 a. m. - Yorman Rodríguez: <Multimedia omitido>
+28/5/2026, 9:46 a. m. - Ma Eugenia EstarSeguroa: Ok eso lo ví. Pero luego retoma el siguiente ciclo y parece que tomara el número de control del archivo que se canceló
+28/5/2026, 9:47 a. m. - Ma Eugenia EstarSeguroa: Pero en realidad pareciera que no genera las facturas xq los asegurados no la ven en el portal de ESTAR y nosotros no las vemos en el portal de Unidigital
+28/5/2026, 9:48 a. m. - Ma Eugenia EstarSeguroa: La idea es que esa línea mala no afecte el proceso de el lote la excluya y avance con las demás UE si están correctas
+28/5/2026, 9:53 a. m. - Ma Eugenia EstarSeguroa: Ramón podemos colocarle un validador al archivo para que compruebe que si cumple antes de enviarlo a UNIDIGITAL y si no cumple que elimine el error y avance el proceso.
+28/5/2026, 9:59 a. m. - Ma Eugenia EstarSeguroa: Con la homologación se podrá corregir esta debilidad
+28/5/2026, 10:00 a. m. - Yorman Rodríguez: Ok le explico... Los números de control,siempre van a ser asignados y consecutivos, siempre y cuando el archivo esté procesado correctamente... Este control lo lleva Unidigital... en cuanto a sus números de factura, esto lo controlan de su parte y si falla algún archivo, estas facturas no se verán en el portal.
+28/5/2026, 10:01 a. m. - Yorman Rodríguez: Con la homologación y la entrada de las transmisiones vía API... se deberían minimizar todos estos problemas porque existen unas reglas de negocio que verifican todos estos errores e informan al cliente...
+28/5/2026, 10:03 a. m. - Ma Eugenia EstarSeguroa: Si entiendo las facturas son mías y el control es de ustedes pero cuando reviso el portal no hay salto por control pareciera que el proceso aunque fue cancelado en una oportunidad lo retoma y lo genera pero yo no lo tengo en mi portal de Unidigital y oir su puesto tampoco en el portal de ES para que la descargue el asegurado
+28/5/2026, 10:04 a. m. - Ma Eugenia EstarSeguroa: Pienso que debemos colocar validadores que adviertan que una factura está mala y la excluya de proceso ejecutando las demás y a mí o
+28/5/2026, 10:05 a. m. - Ma Eugenia EstarSeguroa: Me llegue un mensaje cuál es la factura que no viajo y porque
+28/5/2026, 10:06 a. m. - Ma Eugenia EstarSeguroa: De lo contrario es mucho el retroceso de saber cuál archivo viajo y se generó o viajo pero no se generó las facturas
+28/5/2026, 10:54 a. m. - +58 412-1431040: Buenos Días a todos.
+Deseando que todos se encuentren bien, recuerdo con exactitud que cuando se generaba el archivo con las facturas y se enviaban para ser procesados; si durante la ejecución ocurría algún error nos llegaba un correo indicando cual era exactamente ese error; esto tiene mucho tiempo que no nos llega; desconozco el motivo o si hubo algún cambio en su aplicativo.
+
+Sí lo pueden reactivar sería de gran ayuda; aunque dentro de poco ese tipo de incidencia debería bajar.
+
+Colocar validaciones en la parte de Estar Seguros se vuelve un poco complicado; ya que lo estamos enviando es un texto; lo cual no es fácil de hacer.
+
+Repito, con el nuevo aplicativo esto se reduciría mucho.
+
+Saludos.
+29/6/2026, 8:11 a. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+29/6/2026, 8:38 a. m. - Yorman Rodríguez: Buenos dias...ya voy a validar
+29/6/2026, 8:40 a. m. - Yorman Rodríguez: El último archivo  enviado fue del día 23 y esta cancelado...
+Puede  verlo en el portal  de unidigital...la plataforma ha estado operativa y sin ninguna  incidencia  de falla en las conexiones
+29/6/2026, 8:41 a. m. - Yorman Rodríguez: Deben de revisar de su lado
+29/6/2026, 8:42 a. m. - Ma Eugenia EstarSeguroa: Muchas gracias. Ramón queda de nuestra parte
+29/6/2026, 8:43 a. m. - +58 412-1431040: Buenos Días a Todos.
+Desde Estar Seguros nos arroja time out.
+No nos permite conexión
+29/6/2026, 8:43 a. m. - Yorman Rodríguez: Puedes enviarnos imagen del error por este medio
+29/6/2026, 8:44 a. m. - Yorman Rodríguez: Y la ip o url de conexion
+29/6/2026, 8:44 a. m. - Yorman Rodríguez: También el usuario api que estas usando todo esto para validar
+29/6/2026, 9:01 a. m. - +58 412-1431040: Buenos Días. 
+Les voy a colocar los números telefónicos de Gorki Melendez y Tom Rivas.
+Por favor agreguelos al grupo, para poder revisar este caso.
+29/6/2026, 9:02 a. m. - +58 412-1431040: ‎‎2 contactos.vcf (archivo adjunto)
+29/6/2026, 9:04 a. m. - ‎Tom Rivas se unió mediante tu invitación.
+29/6/2026, 9:05 a. m. - Yorman Rodríguez: Gracias... ya le fue enviada la invitación al grupo... de igual forma pueden realizar una prueba de conexión y enviarnos el error que les genera
+29/6/2026, 9:06 a. m. - Tom Rivas: Hola Yorman, el error es
+29/6/2026, 9:06 a. m. - Tom Rivas: -bash-4.2$ sftp estarssh@unidigital
+ssh: connect to host 10.141.31.253 port 22: Connection timed out
+Couldn't read packet: Connection reset by peer
+29/6/2026, 9:07 a. m. - Yorman Rodríguez: puedes intentar la conexion en este momento
+29/6/2026, 9:07 a. m. - Tom Rivas: ok reintentando
+29/6/2026, 9:10 a. m. - Tom Rivas: -bash-4.2$ sftp estarssh@unidigital
+ssh: connect to host 10.141.31.253 port 22: Connection timed out
+Couldn't read packet: Connection reset by peer
+29/6/2026, 9:10 a. m. - Tom Rivas: mismo error,  me puedes indicar la IP del servidor
+29/6/2026, 9:10 a. m. - Tom Rivas: para hacer ping o telnet
+29/6/2026, 9:11 a. m. - Yorman Rodríguez: ustedes no han cambiado nada de su lado
+29/6/2026, 9:11 a. m. - Tom Rivas: no nada se ha cambiado
+29/6/2026, 9:11 a. m. - Yorman Rodríguez: ya te digo
+29/6/2026, 9:11 a. m. - Tom Rivas: lo que nos falta es que Gorki nos diga si es algo del enlace con uds
+29/6/2026, 9:12 a. m. - Yorman Rodríguez: le envie la invitacion al grupo...
+29/6/2026, 9:12 a. m. - Yorman Rodríguez: igual yo estoy chequiando por aqui...
+29/6/2026, 9:12 a. m. - Tom Rivas: vale
+29/6/2026, 9:13 a. m. - +58 412-1431040: ‎Gorki Melendez.vcf (archivo adjunto)
+29/6/2026, 9:13 a. m. - +58 414-2774518: <Multimedia omitido>
+29/6/2026, 9:13 a. m. - +58 412-1431040: Por favor agreguenlo de nuevo
+29/6/2026, 9:14 a. m. - +58 412-1431040: <Multimedia omitido>
+29/6/2026, 9:16 a. m. - Yorman Rodríguez: @⁨~Ramon⁩   no deja añadir a gorki
+29/6/2026, 9:16 a. m. - Yorman Rodríguez: pero por lo que explicaron con el audio deben de resolver la conexion de su lado... vamos a esperar
+29/6/2026, 9:19 a. m. - +58 412-1431040: Ok
+29/6/2026, 9:20 a. m. - Tom Rivas: mientras se resuelve la conexion los archivos se pueden enviar por correo y uds aplicar como contingencia?
+29/6/2026, 9:23 a. m. - Yorman Rodríguez: Si claro... envié los archivos al correo tecnologia@unidigital.global y nosotros activamos la contingencia
+29/6/2026, 9:27 a. m. - Tom Rivas: listo lo reenvie
+29/6/2026, 10:11 a. m. - Yorman Rodríguez: listo se recibió el archivo,  se colocó a procesar, pero fue cancelado ya que todos los números de documentos ya se encuentran registrados en nuestra plataforma, por favor revisar...
+29/6/2026, 10:27 a. m. - ‎Ma Eugenia EstarSeguroa añadió a ~ 😍🐶.
+30/6/2026, 7:26 a. m. - Jhan Palma Estarseguros: Buenos Dias Yorman es Jhan Palma el Gerente de Infraestructura Tecnologica, estimado necesitamos realizar unos cambios en la configuracion de la conexion VPN con Uds debido a que uno de los proveedores de servicios de Internet esta caido, como nos puedes ayudar a realizar estos cambios para poder reestablecer la conexion con Uds.
+30/6/2026, 8:18 a. m. - Yorman Rodríguez: Buenos días, Sr. @⁨Jhan Palma Estarseguros⁩  como esta... Qué necesita de Unidigital para la nueva configuración?
+30/6/2026, 8:38 a. m. - Jhan Palma Estarseguros: La nueva Ip por donde estableceremos la conexion
+30/6/2026, 8:41 a. m. - Yorman Rodríguez: es la misma IP que tienen en su sistema... Nosotros no hemos cambiado nada....
+30/6/2026, 8:41 a. m. - Yorman Rodríguez: o necesitas que te la enviemos nuevamente?
+30/6/2026, 8:44 a. m. - Jhan Palma Estarseguros: No necesitamos cambiar la que esta actualmente permitida en su firewall
+30/6/2026, 8:44 a. m. - Yorman Rodríguez: ha ok...
+30/6/2026, 8:45 a. m. - Yorman Rodríguez: Indícanos la IP para que mi compañero @⁨Deybi Díaz Luisi⁩  la agregue.
+30/6/2026, 8:45 a. m. - Jhan Palma Estarseguros: 186.166.129.1
+30/6/2026, 8:51 a. m. - Jhan Palma Estarseguros: Por favor nos avisan cuando realicen el cambio
+30/6/2026, 11:06 a. m. - Jhan Palma Estarseguros: Buen Dia Yorman sea podido realizar el cambio de configuracion para la conexion VPN con Estar Seguros?
+30/6/2026, 11:10 a. m. - Yorman Rodríguez: aun estamos en proceso... le estaremos indicando
+30/6/2026, 11:11 a. m. - Jhan Palma Estarseguros: Ok
+1/7/2026, 8:02 a. m. - Deybi Díaz Luisi: Buenos dias hace unos minutos Dayco confirmo el cambio
+1/7/2026, 8:02 a. m. - Deybi Díaz Luisi: Observo que la VPN esta UP
+1/7/2026, 8:04 a. m. - Deybi Díaz Luisi: 👍🏻
+1/7/2026, 8:05 a. m. - Deybi Díaz Luisi: <Multimedia omitido>
+1/7/2026, 8:06 a. m. - Deybi Díaz Luisi: Solo falta q generen trafico desde su ip 172.25.57.183
+1/7/2026, 8:06 a. m. - Deybi Díaz Luisi: El otro ya veo q hay comunicación
+1/7/2026, 8:58 a. m. - Jhan Palma Estarseguros: Listo VPN activa
+1/7/2026, 8:58 a. m. - Jhan Palma Estarseguros: Muchas Gracias
+1/7/2026, 12:32 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+1/7/2026, 12:32 p. m. - Ma Eugenia EstarSeguroa: <Multimedia omitido>
+1/7/2026, 12:33 p. m. - Ma Eugenia EstarSeguroa: Hola buenas tardes para todos. Una sucursal está tratando de emitir las facturas por el portal y genera ese error. Tendran alguna información al respecto gracias
+1/7/2026, 12:45 p. m. - Rafael Rodríguez Estar Seguros: @⁨~Ramon⁩ favor apoyanos en gestionar con el equipo de soporte Bleico.
+1/7/2026, 12:46 p. m. - Rafael Rodríguez Estar Seguros: Estos datos no son legible si pueden favor escribir los datos para poder consultar y validar lo indicado
+3/7/2026, 11:54 a. m. - Ma Eugenia EstarSeguroa: Buenos días para todos espero se encuentren muy bien
+3/7/2026, 11:54 a. m. - Ma Eugenia EstarSeguroa: Estoy muy preocupada con el tema de la facturación
+3/7/2026, 11:55 a. m. - Ma Eugenia EstarSeguroa: No tengo respuesta entiendo que hay prioridades Pero tengo muchos asegurados que están solicitando sus facturas y no tengo una respuesta
+3/7/2026, 11:57 a. m. - Ma Eugenia EstarSeguroa: No sé porque se cortó la conexión desde el 16 de junio y hasta el momento la facturación está incompleta
+3/7/2026, 11:58 a. m. - Ma Eugenia EstarSeguroa: Necesito que me colaboren. Si pueden correr un archivo general con las facturas que están pendientes por emitirse para darle respuesta a los asegurados
+3/7/2026, 12:17 p. m. - Carlos Salazar CLSI: Buenas tardes
+3/7/2026, 12:18 p. m. - Ma Eugenia EstarSeguroa: Hola buenas tardes
+3/7/2026, 12:19 p. m. - Carlos Salazar CLSI: Quisiera entender un poco mas el problema para saber si desde Unidigital podemos ayudar
+3/7/2026, 12:19 p. m. - Carlos Salazar CLSI: @⁨Rafael Rodríguez Estar Seguros⁩
+3/7/2026, 12:37 p. m. - Ma Eugenia EstarSeguroa: Por mi parte lo que puedo decir es que revisando el portal de Unidigital solo tengo que se procesaron facturas hasta el día 16/06 después se identifica en los ciclos que fueron enviados y estatus cancelados. Por lo tanto no tengo más facturas emitidas desde esa fecha
+3/7/2026, 12:38 p. m. - Ma Eugenia EstarSeguroa: Eso fue antes del temblor es decir que si hay pun problema de conexión fue generado por otra situación
+3/7/2026, 12:39 p. m. - Carlos Salazar CLSI: Ya vamos a revisar
+3/7/2026, 12:47 p. m. - Ma Eugenia EstarSeguroa: Mil gracias Carlos
+3/7/2026, 2:36 p. m. - +58 414-2717726: Buenas tardes las facturas si fueron generadas, agradecido por el apoyo.
+3/7/2026, 2:38 p. m. - Ma Eugenia EstarSeguroa: Gracias por informar. Hora estoy validando que estén en el portal de los intermediarios ya les informo
+3/7/2026, 2:44 p. m. - Carlos Salazar CLSI: Igualmente valide en el portal de Unidigital por favor
+3/7/2026, 2:46 p. m. - Ma Eugenia EstarSeguroa: Revise y el día de 03 fueron procesado varios archivos por un aproximado de 2000 facturas. Si faltó algunas lo sabré el momento que un asegurado solicite la factura y no esté emitida de otra manera no tengo como saberlo. Gracias y les digo informando
+6/7/2026, 10:52 a. m. - ‎~ Nixon Marquez salió del grupo.
+13/7/2026, 12:45 p. m. - Rafael Rodríguez Estar Seguros: Hola buenos dias, como estan? para alinear el equipo de IT de ambas compañias previos al pase a produccion, les propongo una reunion para mañana a las 2:00 p.m. favor confirmar para realizar la convocatoria.
+13/7/2026, 12:45 p. m. - Rafael Rodríguez Estar Seguros: gracias de antemano.
+13/7/2026, 12:49 p. m. - Ma Eugenia EstarSeguroa: Feliz tarde, si puedo. Me avisan como se realizará la reunión gracias
+13/7/2026, 12:49 p. m. - +58 412-1431040: <Multimedia omitido>

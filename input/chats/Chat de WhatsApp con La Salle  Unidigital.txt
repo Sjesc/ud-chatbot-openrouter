@@ -1,0 +1,804 @@
+21/4/2026, 11:16 a. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+21/4/2026, 11:16 a. m. - Creaste este grupo
+21/4/2026, 11:16 a. m. - Actualizaste la duración de los mensajes. Los mensajes nuevos desaparecerán de este chat después de ‎90 días de haber sido enviados, a menos que se use la opción para conservarlos. Toca para obtener más información.
+21/4/2026, 11:17 a. m. - ‎Cristian Requena La Salle añadió a ~ ISSG.
+21/4/2026, 11:17 a. m. - Yorman Rodríguez: Buenos dias @⁨Cristian Requena La Salle⁩  por favor  puedes agregar a las personas que estan con el proyecto para agilizar las pruebas...
+21/4/2026, 11:17 a. m. - ‎Carlos Salazar CLSI se unió mediante tu invitación.
+21/4/2026, 11:18 a. m. - Desactivaste los mensajes temporales. Toca para obtener más información.
+21/4/2026, 11:19 a. m. - Yorman Rodríguez: Cuando puedas, me haces llegar el JSON por este medio para validar  por que no se muestra la sucursal y la direccion.
+21/4/2026, 11:21 a. m. - Cristian Requena La Salle: ok si ya le indico al programador
+21/4/2026, 11:36 a. m. - +58 414-2060682: buen dia
+21/4/2026, 11:36 a. m. - +58 414-2060682: {
+   "SerieStrongId":"e151d95f-d2b9-4607-9dec-b59f1a0735fe",
+   "DocumentType":"FA",
+   "Number":65286,
+   "EmissionDateAndTime":"2026-03-16",
+   "Name":"SALVATI BOADA MIGUEL ANGEL",
+   "FiscalRegistry":"13767656",
+   "Address":"LA ENSENADA",
+   "Phone":"04245115520 - ",
+   "EmailTo":"isasigu@gmail.com",
+   "EmailCc":"isasigu@gmail.com",
+   "PaymentType":"CONTADO                                                     ",
+   "Currency":"VES",
+   "PreviousBalance":0,
+   "Discount":0,
+   "ExemptAmount":33510.3800000000,
+   "TaxBase":0,
+   "TaxPercent":16,
+   "TaxAmount":0.00,
+   "Total":31276.34,
+   "IGTFBaseAmount":0,
+   "IGTFPercentage":3,
+   "IGTFAmount":0,
+   "GrandTotal":31276.34,
+   "AmountLetters":null,
+   "ConversionCurrency":null,
+   "ExchangeRate":1,
+   "PreviousBalanceVES":0,
+   "DiscountVES":0,
+   "ExemptAmountVES":33510.3800000000,
+   "TaxBaseVES":0,
+   "TaxPercentVES":16,
+   "TaxAmountVES":0.00,
+   "TotalVES":31276.34,
+   "IGTFBaseAmountVES":0,
+   "IGTFAmountVES":0,
+   "GrandTotalVES":31276.34,
+   "AmountLettersVES":"",
+   "BCVMessage":"",
+   "SystemReference":"",
+   "CreditNoteText":"",
+   "Note1":"",
+   "Note2":"",
+   "Note3":"",
+   "Sucursal":"",
+   "Seller":"",
+   "PaymentCurrency":"",
+   "City":"",
+   "AccountNumber":"",
+   "CustomerIdentificationType":null,
+   "TemplateName":"LaSalle_A-LSLC_BS-USD",
+   "AffectedDocumentNumber":0,
+   "AffectedDocumentType":"",
+   "AffectedDocumentSerie":"0",
+   "CustomerCategory":"",
+   "DocumentCategory":"",
+   "Extra":null,
+   "TaxBaseReduced":0,
+   "TaxPercentReduced":8,
+   "TaxAmountReduced":0,
+   "TaxPercentSumptuary":31,
+   "TaxAmountSumptuary":0,
+   "SubtotalPlusDiscount":31276.34,
+   "FiscalRegistryCode":"V",
+   "SubtotalPlusDiscountVES":0,
+   "Subtotal":31276.34,
+   "TaxPercentSumptuaryVES":0,
+   "Details":[
+      {
+         "Description":"MARZO / SALVATI FERNANDEZ GIOVANNI ALESSANDRO III B",
+         "Quantity":1.00000,
+         "UnitPrice":33510.38000,
+         "Amount":33510.3800000000,
+         "TaxAmount":0,
+         "TaxPercent":0,
+         "TaxCode":"E",
+         "IsExempt":1,
+         "OperationCode":"1",
+         "AmountPlusDiscount":31276.3400000000,
+         "Discount":2234.0400000000,
+         "TotalAmount":31276.3400000000,
+         "ProductType":1
+      }
+   ],
+   "Payments":[
+      {
+         "PaymentMethod":"p2p",
+         "Currency":"VES",
+         "ConversionCurrency":"VES",
+         "Amount":33510.3800000000,
+         "AmountVES":33510.3800000000,
+         "PaymentDate":"2026-03-16",
+         "ExchangeRate":1,
+         "Description":"Pago"
+      }
+   ],
+   "SucursalStrongId":"87fcc6a2-6eab-4146-a9ff-33f83864db8a"
+}
+21/4/2026, 11:42 a. m. - Yorman Rodríguez: puedes enviar otra pruebas al ambiente de QA por favor.
+21/4/2026, 11:45 a. m. - +58 414-2060682: dame chance q de esta dando un error con los descuentos
+21/4/2026, 11:45 a. m. - Yorman Rodríguez: ok tranquilo...
+22/4/2026, 11:14 a. m. - +58 414-2060682: buenos dias
+22/4/2026, 11:14 a. m. - +58 414-2060682: {"SucursalStrongId":"87fcc6a2-6eab-4146-a9ff-33f83864db8a","SerieStrongId":"e151d95f-d2b9-4607-9dec-b59f1a0735fe","DocumentType":"FA","Number":65286,"EmissionDateAndTime":"2026-03-16","Name":"SALVATI BOADA MIGUEL ANGEL","FiscalRegistry":"13767656","Address":"LA ENSENADA","Phone":"04245115520 - ","EmailTo":"isasigu@gmail.com","EmailCc":"isasigu@gmail.com","PaymentType":"CONTADO                                                     ","Currency":"VES","PreviousBalance":0,"Discount":0,"ExemptAmount":31276.3400000000,"TaxBase":0,"TaxPercent":16,"TaxAmount":0.00,"Total":31276.34,"IGTFBaseAmount":0,"IGTFPercentage":3,"IGTFAmount":0,"GrandTotal":31276.34,"AmountLetters":null,"ConversionCurrency":null,"ExchangeRate":1,"PreviousBalanceVES":0,"DiscountVES":0,"ExemptAmountVES":31276.3400000000,"TaxBaseVES":0,"TaxPercentVES":16,"TaxAmountVES":0.00,"TotalVES":31276.34,"IGTFBaseAmountVES":0,"IGTFAmountVES":0,"GrandTotalVES":31276.34,"AmountLettersVES":"","BCVMessage":"","SystemReference":"","CreditNoteText":"","Note1":"","Note2":"","Note3":"","Sucursal":"","Seller":"","PaymentCurrency":"","City":"","AccountNumber":"","CustomerIdentificationType":null,"TemplateName":"LaSalle_A-LSLC_BS-USD","AffectedDocumentNumber":0,"AffectedDocumentType":"","AffectedDocumentSerie":"0","CustomerCategory":"","DocumentCategory":"","Extra":null,"TaxBaseReduced":0,"TaxPercentReduced":8,"TaxAmountReduced":0,"TaxPercentSumptuary":31,"TaxAmountSumptuary":0,"SubtotalPlusDiscount":31276.34,"FiscalRegistryCode":"V","SubtotalPlusDiscountVES":0,"Subtotal":31276.34,"TaxPercentSumptuaryVES":0,"Details":[{"Description":"MARZO / SALVATI FERNANDEZ GIOVANNI ALESSANDRO III B","Quantity":1.00000,"UnitPrice":33510.38000,"Amount":33510.3800000000,"TaxAmount":0,"TaxPercent":0,"TaxCode":"E","IsExempt":1,"OperationCode":"1","AmountPlusDiscount":31276.3400000000,"Discount":2234.0400000000,"TotalAmount":31276.3400000000,"ProductType":1}],"Payments":[{"PaymentMethod":"p2p","Currency":"VES","ConversionCurrency":"VES","Amount":31276.3400000000,"AmountVES":31276.3400000000,"PaymentDate":"2026-03-16","ExchangeRate":1,"Description":"Pago"}]}
+22/4/2026, 11:14 a. m. - +58 414-2060682: <Multimedia omitido>
+22/4/2026, 11:28 a. m. - Silvino Escalona Unidigital: Buenos dias. Cuando un detalle tiene descuento deben enviar el campo UnitPriceDiscount, el cual es el descuento que se aplica a una unidad de ese producto/servicio
+22/4/2026, 11:29 a. m. - +58 414-2060682: <Multimedia omitido>
+22/4/2026, 11:29 a. m. - +58 414-2060682: lo mandaria aqui?
+22/4/2026, 11:29 a. m. - Silvino Escalona Unidigital: Si, dentro de Details
+22/4/2026, 11:29 a. m. - +58 414-2060682: osea con el mismo valor que discount, correcto?
+22/4/2026, 11:30 a. m. - Silvino Escalona Unidigital: En este caso como la cantidad es 1, seria el mismo valor
+22/4/2026, 11:31 a. m. - +58 414-2060682: ok, gracias
+22/4/2026, 11:56 a. m. - +58 414-2060682: {
+   "SucursalStrongId":"87fcc6a2-6eab-4146-a9ff-33f83864db8a",
+   "SerieStrongId":"e151d95f-d2b9-4607-9dec-b59f1a0735fe",
+   "DocumentType":"FA",
+   "Number":65286,
+   "EmissionDateAndTime":"2026-03-16",
+   "Name":"SALVATI BOADA MIGUEL ANGEL",
+   "FiscalRegistry":"13767656",
+   "Address":"LA ENSENADA",
+   "Phone":"04245115520 - ",
+   "EmailTo":"isasigu@gmail.com",
+   "EmailCc":"isasigu@gmail.com",
+   "PaymentType":"CONTADO                                                     ",
+   "Currency":"VES",
+   "PreviousBalance":0,
+   "Discount":0,
+   "ExemptAmount":31276.3400000000,
+   "TaxBase":0,
+   "TaxPercent":16,
+   "TaxAmount":0.00,
+   "Total":31276.34,
+   "IGTFBaseAmount":0,
+   "IGTFPercentage":3,
+   "IGTFAmount":0,
+   "GrandTotal":31276.34,
+   "AmountLetters":null,
+   "ConversionCurrency":null,
+   "ExchangeRate":1,
+   "PreviousBalanceVES":0,
+   "DiscountVES":0,
+   "ExemptAmountVES":31276.3400000000,
+   "TaxBaseVES":0,
+   "TaxPercentVES":16,
+   "TaxAmountVES":0.00,
+   "TotalVES":31276.34,
+   "IGTFBaseAmountVES":0,
+   "IGTFAmountVES":0,
+   "GrandTotalVES":31276.34,
+   "AmountLettersVES":"",
+   "BCVMessage":"",
+   "SystemReference":"",
+   "CreditNoteText":"",
+   "Note1":"",
+   "Note2":"",
+   "Note3":"",
+   "Sucursal":"",
+   "Seller":"",
+   "PaymentCurrency":"",
+   "City":"",
+   "AccountNumber":"",
+   "CustomerIdentificationType":null,
+   "TemplateName":"LaSalle_A-LSLC_BS-USD",
+   "AffectedDocumentNumber":0,
+   "AffectedDocumentType":"",
+   "AffectedDocumentSerie":"0",
+   "CustomerCategory":"",
+   "DocumentCategory":"",
+   "Extra":null,
+   "TaxBaseReduced":0,
+   "TaxPercentReduced":8,
+   "TaxAmountReduced":0,
+   "TaxPercentSumptuary":31,
+   "TaxAmountSumptuary":0,
+   "SubtotalPlusDiscount":31276.34,
+   "FiscalRegistryCode":"V",
+   "SubtotalPlusDiscountVES":0,
+   "Subtotal":31276.34,
+   "TaxPercentSumptuaryVES":0,
+   "Details":[
+      {
+         "Description":"MARZO / SALVATI FERNANDEZ GIOVANNI ALESSANDRO III B",
+         "Quantity":1.00000,
+         "UnitPrice":33510.38000,
+         "Amount":33510.3800000000,
+         "TaxAmount":0,
+         "TaxPercent":0,
+         "TaxCode":"E",
+         "IsExempt":1,
+         "OperationCode":"1",
+         "AmountPlusDiscount":31276.3400000000,
+         "Discount":2234.0400000000,
+         "UnitPriceDiscount":1.00000,
+         "TotalAmount":31276.3400000000,
+         "ProductType":1
+      }
+   ],
+   "Payments":[
+      {
+         "PaymentMethod":"p2p",
+         "Currency":"VES",
+         "ConversionCurrency":"VES",
+         "Amount":31276.3400000000,
+         "AmountVES":31276.3400000000,
+         "PaymentDate":"2026-03-16",
+         "ExchangeRate":1,
+         "Description":"Pago"
+      }
+   ]
+}
+22/4/2026, 11:56 a. m. - +58 414-2060682: <Multimedia omitido>
+22/4/2026, 11:57 a. m. - +58 414-2060682: tengo estos mensajes, segun yo analizando, todo lo que dice el error si se esta cumpliendo
+22/4/2026, 12:02 p. m. - Silvino Escalona Unidigital: Disculpa creo que no me explique bien. Cuando Quantity es 1, UnitPriceDiscount debería ser igual a Discount. El cálculo es Discount = UnitPriceDiscount * Quantity
+
+En este caso, UnitPriceDiscount seria 33510.38
+
+Con corregir esto, también deberían corregirse los otros errores
+22/4/2026, 12:02 p. m. - +58 414-2060682: ok
+22/4/2026, 1:16 p. m. - +58 414-2060682: ya subio
+22/4/2026, 1:17 p. m. - +58 414-2060682: pero no se genera el pdf
+22/4/2026, 1:17 p. m. - +58 414-2060682: https://qa.unidigital.global/digitalinvoice-core/documents/view/4aab1b3d-e0f6-4d3f-8dcd-b434011c4967/?email=true
+22/4/2026, 1:17 p. m. - +58 414-2060682: {"result":null,"errors":[{"code":"0000","message":"El pdf no ha sido generado: 4aab1b3d-e0f6-4d3f-8dcd-b434011c4967","extra":""}],"information":[],"success":[],"hasErrors":true}
+22/4/2026, 1:22 p. m. - Yonaiker Ocando: Buenas, vamos a revisar
+22/4/2026, 3:07 p. m. - Yonaiker Ocando: puede volver a visualizar el documento y me indica si todo correcto?
+22/4/2026, 3:07 p. m. - +58 414-2060682: acabo justo de verlo
+22/4/2026, 3:08 p. m. - +58 414-2060682: pero no aparece una direccion que requiere @⁨Cristian Requena La Salle⁩
+22/4/2026, 3:08 p. m. - +58 414-2060682: la de la sucursal
+22/4/2026, 3:08 p. m. - +58 414-2060682: json que te he pasado esta el codigo generado en la sucursal, pero no lo trae en el formato
+22/4/2026, 3:11 p. m. - Yorman Rodríguez: ya vamos a revisar...
+22/4/2026, 3:49 p. m. - Yorman Rodríguez: ok... puede ver la factura nuevamente... nos faltó activar algo de nuestro lado.
+22/4/2026, 3:53 p. m. - +58 414-2060682: @⁨Cristian Requena La Salle⁩ , yo la veo bien, revisa y nos cuentas
+22/4/2026, 3:58 p. m. - Cristian Requena La Salle: Si ya lo pasé al administrador para que me dé sus impresiones
+22/4/2026, 3:58 p. m. - Cristian Requena La Salle: Manda una sin descuento
+22/4/2026, 3:58 p. m. - Cristian Requena La Salle: Ismael
+22/4/2026, 4:04 p. m. - +58 414-2060682: https://qa.unidigital.global/digitalinvoice-core/documents/view/19ee88c5-a836-484b-be4b-b4340149e12a/?email=true
+22/4/2026, 4:04 p. m. - +58 414-2060682: https://qa.unidigital.global/digitalinvoice-core/documents/view/220da54c-0a61-43cb-a7bb-b434014a281f/?email=true
+22/4/2026, 4:15 p. m. - Cristian Requena La Salle: Gracias Ismael aprobado por el cliente
+22/4/2026, 4:16 p. m. - Cristian Requena La Salle: El cliente tiene una pregunta . El correo que llega al cliente se puede personal el mensaje?
+22/4/2026, 4:16 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+22/4/2026, 4:16 p. m. - Cristian Requena La Salle: Este mensaje por ejemplo
+22/4/2026, 4:21 p. m. - Yorman Rodríguez: Buenas tardes, si se puede siempre y cuando no sea tan pesado para enviar por correo el HTML  se puede personalizar... si desea puede enviar un ejemplo o quiere que lo adaptemos a este que envió.
+22/4/2026, 4:24 p. m. - Cristian Requena La Salle: ok gracias ya le indico al cliente eso para que me mande un ejemplo
+22/4/2026, 4:24 p. m. - Cristian Requena La Salle: ismael si puedes enviame un correo para ver como esta llegando el mensajes de la factura ahorita
+23/4/2026, 3:29 a. m. - +58 414-2060682: buenas noches, en  lo que puedan me coalboran con
+23/4/2026, 3:29 a. m. - +58 414-2060682: {
+   "SucursalStrongId":"87fcc6a2-6eab-4146-a9ff-33f83864db8a                                                                                                                                                                                                                          ",
+   "SerieStrongId":"e151d95f-d2b9-4607-9dec-b59f1a0735fe",
+   "DocumentType":"NC",
+   "Number":1841,
+   "EmissionDateAndTime":"2026-04-23",
+   "Name":"DORANTE NOGUERA MARIANGEL",
+   "FiscalRegistry":"1660259",
+   "Address":"carrera 3 entre calles 56 y 57 brisas del aeropuer",
+   "Phone":"04264592548 - ",
+   "EmailTo":"isasigu@gmail.com",
+   "EmailCc":"isasigu@gmail.com",
+   "PaymentType":"0",
+   "Currency":"VES",
+   "PreviousBalance":0,
+   "Discount":0,
+   "ExemptAmount":0,
+   "TaxBase":0,
+   "TaxPercent":16,
+   "TaxAmount":0.00,
+   "Total":33510.36,
+   "IGTFBaseAmount":0,
+   "IGTFPercentage":3,
+   "IGTFAmount":0,
+   "GrandTotal":33510.36,
+   "AmountLetters":null,
+   "ConversionCurrency":null,
+   "ExchangeRate":1,
+   "PreviousBalanceVES":0,
+   "DiscountVES":0,
+   "ExemptAmountVES":0,
+   "TaxBaseVES":0,
+   "TaxPercentVES":16,
+   "TaxAmountVES":0.00,
+   "TotalVES":33510.36,
+   "IGTFBaseAmountVES":0,
+   "IGTFAmountVES":0,
+   "GrandTotalVES":33510.36,
+   "AmountLettersVES":"",
+   "BCVMessage":"",
+   "SystemReference":"",
+   "CreditNoteText":"",
+   "Note1":"",
+   "Note2":"",
+   "Note3":"",
+   "Sucursal":"",
+   "Seller":"",
+   "PaymentCurrency":"",
+   "City":"",
+   "AccountNumber":"",
+   "CustomerIdentificationType":null,
+   "TemplateName":"LaSalle_A-LSLC_BS-USD",
+   "AffectedDocumentNumber":65290,
+   "AffectedDocumentType":"FA",
+   "AffectedDocumentSerie":"0",
+   "CustomerCategory":"",
+   "DocumentCategory":"",
+   "Extra":null,
+   "TaxBaseReduced":0,
+   "TaxPercentReduced":8,
+   "TaxAmountReduced":0,
+   "TaxPercentSumptuary":31,
+   "TaxAmountSumptuary":0,
+   "SubtotalPlusDiscount":0,
+   "FiscalRegistryCode":"V",
+   "SubtotalPlusDiscountVES":0,
+   "Subtotal":33510.36,
+   "TaxPercentSumptuaryVES":0,
+   "Details":[
+      
+   ],
+   "Payments":[
+      {
+         "PaymentMethod":"p2p",
+         "Currency":"VES",
+         "ConversionCurrency":"VES",
+         "Amount":0,
+         "AmountVES":0,
+         "PaymentDate":"2026-04-23",
+         "ExchangeRate":1,
+         "Description":"Pago"
+      }
+   ]
+}
+23/4/2026, 3:29 a. m. - +58 414-2060682: <Multimedia omitido>
+23/4/2026, 3:30 a. m. - +58 414-2060682: el primer error, no lo entiendo, y los dos siguientes si deberian cumpllirse
+23/4/2026, 3:30 a. m. - +58 414-2060682: es una NCR
+23/4/2026, 7:50 a. m. - Yorman Rodríguez: Buenos días... Nos puedes enviar el JSON completo... Veo que en este le faltan los detalles.
+23/4/2026, 8:16 a. m. - +58 414-2060682: Ok, ahorita ando en la calle, en lo q llegue te lo paso
+18/5/2026, 2:36 p. m. - ‎Stephany Camacho Unidigital añadió a Juan Blanco Unidigital.
+18/5/2026, 2:39 p. m. - Juan Blanco Unidigital: Feliz tarde para todos.
+18/5/2026, 2:39 p. m. - Juan Blanco Unidigital: Para avanzar con la gestión de las retenciones (IVA e ISLR), ¿podrían indicarnos el nombre y correo de la persona que subirá el logo, la firma y el sello al portal?
+19/5/2026, 9:15 a. m. - Juan Blanco Unidigital: Feliz martes para todos.
+19/5/2026, 9:15 a. m. - Juan Blanco Unidigital: Estamos atentos para cualquier duda o inquietud. <Se editó este mensaje.>
+19/5/2026, 9:20 a. m. - Cristian Requena La Salle: Buen día espero estén bien
+19/5/2026, 9:29 a. m. - Cristian Requena La Salle: Si tenemos una duda al respeto porque el programador me indica que en otras implementaciones con ustedes no se pedía el tema de retenciones
+19/5/2026, 9:29 a. m. - Cristian Requena La Salle: De hecho los clientes están operativos así
+19/5/2026, 9:30 a. m. - Cristian Requena La Salle: Entonces porque unos sí y otros no
+19/5/2026, 9:30 a. m. - Stephany Camacho Unidigital: Hola Cristian buenos dias
+19/5/2026, 9:33 a. m. - Stephany Camacho Unidigital: Los clientes que aún no tienen las retenciones son antiguos, pasamos un correo con la información aproximadamente en noviembre cuando los modelos fueron autorizados por el SENIAT. realizaremos una campaña para que cumplan con este requerimiento.
+19/5/2026, 9:35 a. m. - Stephany Camacho Unidigital: En el caso de los nuevos clientes deben cumplir con la integreacion de las mismas, es una exigencia del SENIAT. En la auditoria solicitan las pruebas de todos los documentos fiscales para su aprobación.
+19/5/2026, 9:36 a. m. - Stephany Camacho Unidigital: Es de nuestro interés que salgan a producción, y los guiamos para que estén en cumplimiento de la providencia SNAT/2024/000102
+19/5/2026, 9:39 a. m. - +58 414-2060682: buenos dias, tienes por favor los json de las retenciones que me la envien para adelantar las pruebas
+19/5/2026, 9:44 a. m. - Juan Blanco Unidigital: Con gusto. Te comparto el enlace que contiene el endpoint y el JSON. Asimismo, confírmame tu dirección de correo electrónico para hacerte llegar la documentación con el detalle del JSON.
+19/5/2026, 9:44 a. m. - Juan Blanco Unidigital: https://docs.unidigital.global/#8a281d16-60b6-48ae-bdc7-58bc07ff6e6b
+19/5/2026, 9:44 a. m. - +58 414-2060682: isasigu@gmail.com
+19/5/2026, 9:50 a. m. - Juan Blanco Unidigital: Listo correo enviado, por favor me confirmas la recepción.
+19/5/2026, 9:56 a. m. - +58 414-2060682: no me ha llegado
+19/5/2026, 9:57 a. m. - Cristian Requena La Salle: Copiar a crequena182@gmail.com
+19/5/2026, 10:01 a. m. - Juan Blanco Unidigital: Información enviada a los dos buzones, por favor, nos confirma la recepción?
+19/5/2026, 10:02 a. m. - +58 414-2060682: negativo, cristian confirma tu a ver
+19/5/2026, 10:03 a. m. - Juan Blanco Unidigital: Posee otro correo alternativo?
+19/5/2026, 10:04 a. m. - +58 414-2060682: no, ese es el que uso
+19/5/2026, 10:04 a. m. - +58 414-2060682: isasigu@gmail.com, asi
+19/5/2026, 10:05 a. m. - Cristian Requena La Salle: ya a mi llego te lo reenvio ismael
+19/5/2026, 10:07 a. m. - Cristian Requena La Salle: te llego ismael?
+19/5/2026, 10:08 a. m. - Juan Blanco Unidigital: Excelente, gracias por el apoyo.
+19/5/2026, 10:08 a. m. - +58 414-2060682: si, listo
+19/5/2026, 10:08 a. m. - Cristian Requena La Salle: Ok
+27/5/2026, 11:47 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+27/5/2026, 11:48 a. m. - Cristian Requena La Salle: Buen dia muchachos
+27/5/2026, 11:48 a. m. - Cristian Requena La Salle: estamos realizando pruebas con las retenciones y nos genera este error
+27/5/2026, 11:48 a. m. - Juan Blanco Unidigital: Feliz miércoles para todos.
+27/5/2026, 11:49 a. m. - Juan Blanco Unidigital: Por favor me confirmas tu dirección de correo.
+27/5/2026, 11:50 a. m. - Cristian Requena La Salle: crequena182@gmail.com
+27/5/2026, 11:51 a. m. - Cristian Requena La Salle: el que usamos en el portal es el de  alexis.romero@delasalle.org.ve
+27/5/2026, 11:53 a. m. - Juan Blanco Unidigital: De acuerdo, te acabó de enviar un correo, por favor me confirmas la recepción.
+27/5/2026, 11:53 a. m. - Cristian Requena La Salle: si llego
+27/5/2026, 11:53 a. m. - Cristian Requena La Salle: tengo que subir los logos y firma para que no de ese error?
+27/5/2026, 11:55 a. m. - Juan Blanco Unidigital: Correcto, allí se encuentra el pasó paso.
+27/5/2026, 11:55 a. m. - Cristian Requena La Salle: ok ok gracias probamos y les avisamos
+27/5/2026, 12:18 p. m. - Cristian Requena La Salle: ya los subi pero dice en revision
+27/5/2026, 12:22 p. m. - Juan Blanco Unidigital: Hizo falta incluir el sello y la firma con fondo blanco. ¿Se encuentran en formato PNG?
+27/5/2026, 12:23 p. m. - Cristian Requena La Salle: ok voy como se elimina un archivo alli ?
+27/5/2026, 12:23 p. m. - Cristian Requena La Salle: no veo la opcion
+27/5/2026, 12:23 p. m. - Juan Blanco Unidigital: Solo intenta cargarlos nuevamente.
+27/5/2026, 12:25 p. m. - Cristian Requena La Salle: ok
+27/5/2026, 1:29 p. m. - Cristian Requena La Salle: Listo.. subi la firma y el sello
+27/5/2026, 1:29 p. m. - Cristian Requena La Salle: estan en revision
+27/5/2026, 2:05 p. m. - Juan Blanco Unidigital: Listo, Ya pueden generar las retenciones.
+27/5/2026, 2:06 p. m. - Cristian Requena La Salle: ok gracias
+28/5/2026, 2:10 p. m. - +58 414-2060682: buenas tardes
+28/5/2026, 2:10 p. m. - +58 414-2060682: haceindo pruebas de la retencion
+28/5/2026, 2:11 p. m. - +58 414-2060682: <Multimedia omitido>
+28/5/2026, 2:11 p. m. - +58 414-2060682: en el mensaje entiendo que ya subio, pero luego dice que algun numero esta incompleto, es lo q no entiendo
+28/5/2026, 2:13 p. m. - +58 414-2060682: <Multimedia omitido>
+28/5/2026, 2:17 p. m. - Silvino Escalona Unidigital: Buenas tardes
+28/5/2026, 2:18 p. m. - Silvino Escalona Unidigital: Estan repitiendo el numero del comprobante, por ejemplo en el comprobante de IVA estan enviando el comprobante 15 pero viene es el 16
+28/5/2026, 2:20 p. m. - +58 414-2060682: ok, ya entendi el error, debe estar en correlativo
+28/5/2026, 2:34 p. m. - +58 414-2060682: no me llego el correo
+28/5/2026, 2:35 p. m. - +58 414-2060682: deberia llegarme el correo cierto?
+28/5/2026, 2:37 p. m. - +58 414-2060682: ya vi, el proveedor que prove no tiene correo
+28/5/2026, 2:40 p. m. - Silvino Escalona Unidigital: Esto es en QA correcto?
+28/5/2026, 2:40 p. m. - +58 414-2060682: si
+28/5/2026, 2:41 p. m. - Silvino Escalona Unidigital: Por defecto el envio de correos esta desactivado en QA, ya lo vamos a habilitar para que puedan terminar las pruebas
+28/5/2026, 2:41 p. m. - +58 414-2060682: https://qa.unidigital.global/digitalinvoice-core/
+28/5/2026, 2:41 p. m. - +58 414-2060682: ok
+28/5/2026, 4:14 p. m. - Cristian Requena La Salle: buenas tardes
+28/5/2026, 4:14 p. m. - Cristian Requena La Salle: pudieron activar el envio de correo de las retenciones ?
+28/5/2026, 4:14 p. m. - Cristian Requena La Salle: sigue ell eror
+28/5/2026, 4:14 p. m. - Cristian Requena La Salle: error
+28/5/2026, 4:21 p. m. - Yorman Rodríguez: <Multimedia omitido>
+28/5/2026, 4:25 p. m. - Cristian Requena La Salle: ok si ya lo vi
+28/5/2026, 4:25 p. m. - Cristian Requena La Salle: ya con esto podemos cerrar el proceso de QA ?
+28/5/2026, 4:26 p. m. - Cristian Requena La Salle: para poder entrar en la fase de produccion
+28/5/2026, 4:26 p. m. - Cristian Requena La Salle: favor indicar que mas falta
+28/5/2026, 4:43 p. m. - Yorman Rodríguez: Buenas tardes... creo que faltan pruebas de ISLR... y para el pase a producción deben ser auditadas por el Seniat, son ellos quienes autorizarán la salida a producción después de revisar las pruebas que enviaron en nuestra plataforma... De igual manera, nuestra compañera @⁨Stephany Camacho Unidigital⁩  le puede dar informacion en referente.
+28/5/2026, 4:44 p. m. - Cristian Requena La Salle: esa que enviamos es de islr
+28/5/2026, 4:44 p. m. - Cristian Requena La Salle: iva no hacemos
+28/5/2026, 4:44 p. m. - Cristian Requena La Salle: porque no somos contribuyentes especiales
+28/5/2026, 4:45 p. m. - Yorman Rodríguez: ok perfecto... Envíe unas pruebas más y debemos esperar la auditoría para el pase a producción.
+28/5/2026, 4:45 p. m. - Cristian Requena La Salle: ok ok
+28/5/2026, 5:07 p. m. - +58 414-2060682: Yo mandé ambas pruebas de todas todas
+28/5/2026, 5:07 p. m. - Cristian Requena La Salle: ismael necesitamos que envies por lo menos  3 retenciones de islr mas
+28/5/2026, 5:07 p. m. - Cristian Requena La Salle: de prueba
+28/5/2026, 5:08 p. m. - +58 414-2060682: ok
+29/5/2026, 1:10 p. m. - +58 414-2060682: ya las envie
+29/5/2026, 1:10 p. m. - +58 414-2060682: y recibi los tres correos
+29/5/2026, 1:10 p. m. - +58 414-2060682: te paso uno para tu validaion
+29/5/2026, 1:10 p. m. - +58 414-2060682: <Multimedia omitido>
+29/5/2026, 1:26 p. m. - Yorman Rodríguez: Buenas tardes, Sra. @⁨~ISSG⁩  creen que puedan mejorar un poco el sello y la firma...  Subiéndolo en el portal con fondo transparente...
+29/5/2026, 1:29 p. m. - Cristian Requena La Salle: Si pero como es un ambiente de prueba
+29/5/2026, 1:29 p. m. - +58 414-2060682: 🤣, gracias por lo de señora, @⁨Cristian Requena La Salle⁩ eso es contigo
+29/5/2026, 1:29 p. m. - Cristian Requena La Salle: Lo haríamos en producción
+29/5/2026, 1:35 p. m. - Yorman Rodríguez: Si pueden, súbanlo de una vez a QA... porque cuando nosotros realizamos el pase a producción, nos traemos todas sus configuraciones, incluyendo estas imágenes... Ojo, las que están activas en ese momento.
+29/5/2026, 1:35 p. m. - Cristian Requena La Salle: ok
+29/5/2026, 1:36 p. m. - +58 414-2060682: ya todos los archivos estan en el servidor actualizado cristian
+29/5/2026, 1:37 p. m. - Cristian Requena La Salle: Ok
+29/5/2026, 2:30 p. m. - Cristian Requena La Salle: otra cosa estamos trabajando con otro cliente de ustedes
+29/5/2026, 2:30 p. m. - Cristian Requena La Salle: el caracas country club
+29/5/2026, 2:30 p. m. - Cristian Requena La Salle: y necesitamos tambiern apoyo con ellso
+29/5/2026, 2:30 p. m. - Cristian Requena La Salle: ya que nos da un error al tratar de enviar facturas
+29/5/2026, 2:41 p. m. - Yorman Rodríguez: Buenas tardes, estamos revisando.
+29/5/2026, 2:42 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+29/5/2026, 2:42 p. m. - Cristian Requena La Salle: este es el erorr
+3/6/2026, 8:24 a. m. - Cristian Requena La Salle: buen dia.
+3/6/2026, 8:24 a. m. - Cristian Requena La Salle: ya subi los nuevos logos firma y sello para las retenciones por favor si lo pueden validar
+3/6/2026, 8:35 a. m. - Juan Blanco Unidigital: Feliz miércoles para todos.
+3/6/2026, 8:35 a. m. - Juan Blanco Unidigital: Listo, ya fueron aprobados.
+3/6/2026, 8:36 a. m. - Juan Blanco Unidigital: Ya pueden enviar las pruebas de las retenciones.
+3/6/2026, 8:37 a. m. - Cristian Requena La Salle: en realidad ya hicimos varias pruebas de retenciones solo faltaba ajustar los logos y firmas
+3/6/2026, 8:38 a. m. - Cristian Requena La Salle: pueden por favor indicarnos que sigue ahora? necesitamos avanzar con el tema de poner en produccion la facturacion digital
+3/6/2026, 8:41 a. m. - Juan Blanco Unidigital: Con el fin de verificar la correcta visualización de las nuevas imágenes de la firma, el logotipo y el sello, se requiere realizar una prueba.
+3/6/2026, 9:07 a. m. - Cristian Requena La Salle: listo acabo de enviar una
+3/6/2026, 9:08 a. m. - Cristian Requena La Salle: por favor verificar
+3/6/2026, 9:08 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+3/6/2026, 2:07 p. m. - Cristian Requena La Salle: Buenas tardes estoy haciendo otras pruebas con facturas pero no están llegando los correos
+3/6/2026, 2:07 p. m. - Cristian Requena La Salle: Tienen que activar eso de nuevo ?
+3/6/2026, 2:13 p. m. - Cristian Requena La Salle: Ya me llegó el correo
+3/6/2026, 2:14 p. m. - Yonaiker Ocando: Buenas el envío de correos en el ambiente de Qa no es tan óptimo por ser un entorno de prueba.
+3/6/2026, 2:14 p. m. - Cristian Requena La Salle: Tardo 45 minutos en llegar el correo
+3/6/2026, 2:14 p. m. - Yonaiker Ocando: Está bien
+3/6/2026, 2:15 p. m. - Cristian Requena La Salle: Esperemos que en el de producción sea más rápido sino colapsará la facturación
+3/6/2026, 2:16 p. m. - Yonaiker Ocando: Repito por ser un entorno de pruebas el envío es más lento. En producción el envío de correos esta más optimizado por tener mejores recursos. Gracias por su paciencia
+3/6/2026, 2:16 p. m. - Cristian Requena La Salle: Devolver el número de control también mejora ?
+3/6/2026, 2:17 p. m. - Cristian Requena La Salle: @⁨Stephany Camacho Unidigital⁩  cuál sería el próximo paso para poder entrar en producción?
+3/6/2026, 2:19 p. m. - Carlos Salazar CLSI: Todos los procesos en QA, los recursos, el soporte, son mucho mas lentos que en Produccion. @⁨Cristian Requena La Salle⁩ 
+
+1. Asignacion deberia ser 1-3 minutos en prod
+2. Retorno del numero de control, lo solicitas tu, pero debe estar asignado el ciclo.
+3. ⁠El envio de correos 2 minutos luego de asginado.
+3/6/2026, 2:19 p. m. - Stephany Camacho Unidigital: Hola @⁨Cristian Requena La Salle⁩ vamos a revisar para solicitar la auditoría al SENIAT
+3/6/2026, 2:20 p. m. - Cristian Requena La Salle: Ok perfecto gracias
+3/6/2026, 2:20 p. m. - Cristian Requena La Salle: Quedamos atentos
+15/6/2026, 3:40 p. m. - +58 414-2060682: buenas tardes
+15/6/2026, 3:40 p. m. - +58 414-2060682: dos preguntas,
+15/6/2026, 3:40 p. m. - +58 414-2060682: hay forma de obtener el proximo numero de ISLR que se va a generar
+15/6/2026, 3:40 p. m. - +58 414-2060682: puedo manejar diversos correlativos de ISLR como la factura
+15/6/2026, 3:58 p. m. - Silvino Escalona Unidigital: Tenemos como norma que las retenciones se manejen por una sola serie, es decir, con solo un correlativo
+15/6/2026, 4:01 p. m. - Cristian Requena La Salle: hay forma de obtener el proximo numero de ISLR que se va a generar
+15/6/2026, 4:03 p. m. - +58 414-2060682: O el último generado
+15/6/2026, 4:17 p. m. - Cristian Requena La Salle: Se eliminó este mensaje.
+15/6/2026, 4:20 p. m. - Silvino Escalona Unidigital: Esto como lo manejan con las facturas?
+15/6/2026, 4:21 p. m. - Cristian Requena La Salle: un correlativo diferente por sucursal
+15/6/2026, 4:21 p. m. - Cristian Requena La Salle: en el islr tenemos lo mismo un correlativo por sucursal  o colegio
+15/6/2026, 4:22 p. m. - Cristian Requena La Salle: lo que se nos esta ocurriendo es ver cual correlativo viene y enviar el numero que la imprenta espere
+15/6/2026, 4:22 p. m. - Cristian Requena La Salle: sumarle 1 al ultimo generado por la imprenta digital
+15/6/2026, 4:24 p. m. - Silvino Escalona Unidigital: Entiendo. En este caso tienen la opcion de que nosotros manejemos los números de los comprobantes, de tal forma que cada sucursal pueda enviar sus comprobantes
+15/6/2026, 4:24 p. m. - Cristian Requena La Salle: ok pèrfecto y debe  enviar en el numero de comprobante ?  en blanco ?
+15/6/2026, 4:29 p. m. - Silvino Escalona Unidigital: Siempre enviar 1 y ademas hay un campo que se llama SystemReference donde deben enviar un valor numerico unico, que es lo unico que va a garantizar que no se vuelva a enviar un comprobante por error <Se editó este mensaje.>
+15/6/2026, 4:33 p. m. - Cristian Requena La Salle: ok gracias
+15/6/2026, 4:33 p. m. - Silvino Escalona Unidigital: Debemos configurar la serie para que nosotros llevemos los numeros de comprobante. Les avisamos cuand este listo
+15/6/2026, 4:34 p. m. - Cristian Requena La Salle: ok gracias
+15/6/2026, 4:38 p. m. - Silvino Escalona Unidigital: Por favor enviar un correo a tecnologia@unidigital.global haciendo esta solicitud, y teniendo en cuenta que nosotros vamos a manejar el correlativo indicar por cual numero van a comenzar
+15/6/2026, 4:42 p. m. - Cristian Requena La Salle: Listo correo enviado
+15/6/2026, 4:43 p. m. - Silvino Escalona Unidigital: Gracias, ya esta configurado en QA. Pueden comenzar a realizar las pruebas alli
+15/6/2026, 4:43 p. m. - Cristian Requena La Salle: ok gracias
+15/6/2026, 4:48 p. m. - Yorman Rodríguez: @⁨Cristian Requena La Salle⁩  el ambiente  de QA por realizar esta configuración para las retenciones,  fue reseteado.
+15/6/2026, 4:49 p. m. - Cristian Requena La Salle: ok
+15/6/2026, 4:50 p. m. - Yorman Rodríguez: Ya se encuentra listo para sus pruebas... Ojo, solo las retenciones tienen esta configuración... El resto de las sucursales quedaron como venían transmitiendo.
+15/6/2026, 4:50 p. m. - Cristian Requena La Salle: si correcto estamos en cuenta
+16/6/2026, 10:39 a. m. - +58 414-2060682: en 2k8 donde se guar el numero dfel ISLR?
+16/6/2026, 10:43 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+16/6/2026, 10:44 a. m. - Yonaiker Ocando: buenas el error que te muestra es qeu debes enviar valores solo numericos.
+16/6/2026, 10:44 a. m. - Yonaiker Ocando: es decir el " - " guion, no debe ir
+16/6/2026, 1:13 p. m. - +58 414-2060682: buenas tardes envie tres retenciones ISLR donde en el campo Number envie 1 , y en la SystemReference un numero aleatorio, y no me llega el correo
+16/6/2026, 1:34 p. m. - Yonaiker Ocando: las enviaste en ambiente de produccion? o QA?
+16/6/2026, 1:36 p. m. - +58 414-2060682: qaç
+16/6/2026, 1:36 p. m. - +58 414-2060682: qa
+1/7/2026, 9:20 a. m. - Cristian Requena La Salle: Buenos días
+1/7/2026, 9:20 a. m. - Cristian Requena La Salle: Estamos activando la facturación en el ambiente de producción
+1/7/2026, 9:21 a. m. - Cristian Requena La Salle: Estoy entrando al portal de producción con el usuario administrador y no veo la opción de plantillas y series
+1/7/2026, 9:24 a. m. - Yorman Rodríguez: Buenos dias.... con que usuario esta ingresando...
+1/7/2026, 9:26 a. m. - Cristian Requena La Salle: Alexis.romero@delasalle.org.ve
+1/7/2026, 9:26 a. m. - Cristian Requena La Salle: Crequena182@gmail.com
+1/7/2026, 9:28 a. m. - Yorman Rodríguez: estos usuario tiene los mismos roles que en el ambiente QA... pueden salir e ingresar nuevamente... ya fueron actualizados
+1/7/2026, 9:29 a. m. - Yorman Rodríguez: el usuario Alexis.romero@delasalle.org.ve  es administrador en el portal
+1/7/2026, 9:29 a. m. - Cristian Requena La Salle: Ok si la veo
+1/7/2026, 9:30 a. m. - Cristian Requena La Salle: Porque solo veo una sucursal ?
+1/7/2026, 9:30 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:30 a. m. - Yorman Rodríguez: porque es la sucursal principal... Ustedes envíen esa información en el JSON del documento.
+1/7/2026, 9:30 a. m. - Yorman Rodríguez: las otras sucursales
+1/7/2026, 9:31 a. m. - Cristian Requena La Salle: Sería el mismo código de la sucursal que el ambiente de pruebas
+1/7/2026, 9:31 a. m. - Cristian Requena La Salle: Y el mismo id ?
+1/7/2026, 9:31 a. m. - Cristian Requena La Salle: Ya te envío los de de pruebas
+1/7/2026, 9:31 a. m. - Yorman Rodríguez: si claro
+1/7/2026, 9:31 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:31 a. m. - Cristian Requena La Salle: Esta serie es correcta?
+1/7/2026, 9:33 a. m. - Cristian Requena La Salle: 87fcc6a2-6eab-4146-a9ff-33f83864db8a
+1/7/2026, 9:33 a. m. - Cristian Requena La Salle: ese seria el id
+1/7/2026, 9:34 a. m. - Yorman Rodríguez: si correcto
+1/7/2026, 9:34 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:34 a. m. - Cristian Requena La Salle: Nos da este error
+1/7/2026, 9:35 a. m. - Cristian Requena La Salle: Este chequeándo si es algo nuestro
+1/7/2026, 9:35 a. m. - Yorman Rodríguez: Allí deben apoyarse con el integrador.
+1/7/2026, 9:36 a. m. - Cristian Requena La Salle: Si pero quería  validar si los id y seríañe están correctos
+1/7/2026, 9:36 a. m. - Cristian Requena La Salle: Serie
+1/7/2026, 9:36 a. m. - Yorman Rodríguez: Recuerde que en el ambiente QA solo realizaron pruebas de una sola sucursal y una sola serie... OJO
+1/7/2026, 9:37 a. m. - Cristian Requena La Salle: Si y es la
+Primera que estamos probando en producción
+1/7/2026, 9:38 a. m. - Yorman Rodríguez: Tendrían que crear las otras sucursales en producción cuando vayan a enviar  documentos relacionados a ellas.
+1/7/2026, 9:38 a. m. - Yorman Rodríguez: Igual estaremos pendientes para ir de la mano con ustedes.
+1/7/2026, 9:38 a. m. - Cristian Requena La Salle: Ok esas las creamos nosotros ?
+1/7/2026, 9:38 a. m. - Cristian Requena La Salle: Y la platillas las crema ustedes?
+1/7/2026, 9:38 a. m. - Cristian Requena La Salle: Crean
+1/7/2026, 9:38 a. m. - Yorman Rodríguez: correcto
+1/7/2026, 9:39 a. m. - Yorman Rodríguez: Las plantillas ya están creadas a igual que las series en producción.
+1/7/2026, 9:40 a. m. - Cristian Requena La Salle: Ok
+1/7/2026, 9:40 a. m. - Cristian Requena La Salle: Donde veo el código de la serie en el portal ?
+1/7/2026, 9:40 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:40 a. m. - Cristian Requena La Salle: Este
+1/7/2026, 9:41 a. m. - Yorman Rodríguez: en la parte de serie
+1/7/2026, 9:41 a. m. - Cristian Requena La Salle: No tengo acceso a serie
+1/7/2026, 9:42 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:42 a. m. - Yorman Rodríguez: <Multimedia omitido>
+1/7/2026, 9:42 a. m. - Yorman Rodríguez: que usurio es ese
+1/7/2026, 9:42 a. m. - Yorman Rodríguez: para asignarle el rol que vea la serie
+1/7/2026, 9:42 a. m. - Cristian Requena La Salle: Crequena182@gmail.com
+1/7/2026, 9:43 a. m. - Yorman Rodríguez: salte del portal e ingresa nuevamente... ya te agregue ese rol
+1/7/2026, 9:44 a. m. - Cristian Requena La Salle: Listo ya la veo
+1/7/2026, 9:44 a. m. - Cristian Requena La Salle: Lo que sí no veo es el código
+1/7/2026, 9:44 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:44 a. m. - Cristian Requena La Salle: Este
+1/7/2026, 9:46 a. m. - Yorman Rodríguez: El código es el mismo que colocaste para la serie A que es la principal; solo cambia esto LaSalle_X-XXXX_BS-USD
+1/7/2026, 9:46 a. m. - Yorman Rodríguez: donde estan las X
+1/7/2026, 9:46 a. m. - Yorman Rodríguez: alli colocas la serie que corresponda a la sucursal...
+1/7/2026, 9:47 a. m. - Cristian Requena La Salle: Ok ok
+1/7/2026, 9:49 a. m. - Cristian Requena La Salle: La letra ñ genera problemas con los datos ?
+1/7/2026, 9:49 a. m. - Cristian Requena La Salle: Una duda
+1/7/2026, 9:50 a. m. - Yorman Rodríguez: depende donde envies esta letra....
+1/7/2026, 9:50 a. m. - Cristian Requena La Salle: El el nombre
+1/7/2026, 9:50 a. m. - Cristian Requena La Salle: Por ejemplo
+1/7/2026, 9:50 a. m. - Yorman Rodríguez: tendrias que hacer una prueba en QA para ver
+1/7/2026, 9:50 a. m. - Cristian Requena La Salle: Del cliente
+1/7/2026, 9:51 a. m. - Yorman Rodríguez: si puedes envias una prueba con un ejemplo de este nombre en QA para no afectar produccion y alli verificamos
+1/7/2026, 9:52 a. m. - Cristian Requena La Salle: Ya vi no afecta
+1/7/2026, 9:53 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 9:53 a. m. - Cristian Requena La Salle: Pasa el JSON
+1/7/2026, 9:54 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:54 a. m. - Cristian Requena La Salle: Estamos validando esa misma factura en demo y si pasa
+1/7/2026, 9:54 a. m. - Cristian Requena La Salle: En producción no
+1/7/2026, 9:55 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 9:55 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 9:55 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 9:55 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 10:00 a. m. - Cristian Requena La Salle: Yorman quedamos atentos a tus validaciones
+1/7/2026, 10:04 a. m. - Yorman Rodríguez: Sé que es más fácil enviar audio, pero en este momento se me hace complicado escucharlos. ¿Podrías escribirme, por favor? ¡Te lo agradecería mucho! 🙌
+1/7/2026, 10:05 a. m. - +58 414-2060682: nada, que lo pase por prubeas, alli la evidencia
+1/7/2026, 10:05 a. m. - Cristian Requena La Salle: Yorman allí está el JSON que estamos enviando
+1/7/2026, 10:05 a. m. - Yorman Rodríguez: ha ok... pero alli te indica el error ... no estas enviando el correlativo de factura que es...
+1/7/2026, 10:05 a. m. - Cristian Requena La Salle: Si pero en producción mira el error que da
+1/7/2026, 10:06 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 10:06 a. m. - Cristian Requena La Salle: Estámos claros del tema del correlativo
+1/7/2026, 10:07 a. m. - Cristian Requena La Salle: Pero en producción es la primera factura que enviamos por ende no importa el correlativo
+1/7/2026, 10:07 a. m. - Yorman Rodríguez: oye como te indique ... Aún no llega nada al ambiente de producción de unidigital... Puedes revisar con tu integrador
+1/7/2026, 10:07 a. m. - Cristian Requena La Salle: Es que ese error es muy general
+1/7/2026, 10:07 a. m. - Cristian Requena La Salle: Porque no da en pruebas y si en producción ?
+1/7/2026, 10:08 a. m. - Cristian Requena La Salle: Ósea subo el JSON en pruebas y sube perfecto . En producción no
+1/7/2026, 10:09 a. m. - Yorman Rodríguez: Puedes revisar si logras conectarte a nuestra API... es que, como indicas, es un error muy general de ese sistema que Unidigital no maneja.
+1/7/2026, 10:09 a. m. - +58 414-2060682: pueden proar el json de alguna forma sin q afecte produccion
+1/7/2026, 10:09 a. m. - +58 414-2060682: puedo enviarlada desde aqui a produccion para probar cristian
+1/7/2026, 10:10 a. m. - +58 414-2060682: si es real queda alli registrada
+1/7/2026, 10:14 a. m. - Cristian Requena La Salle: Si dale está bien
+1/7/2026, 10:15 a. m. - Cristian Requena La Salle: Esa es real
+1/7/2026, 10:22 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 10:22 a. m. - Cristian Requena La Salle: Este es el error Yorman.
+1/7/2026, 10:23 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 10:23 a. m. - Yorman Rodríguez: Claro, están enviando una factura por la serie 0 y esta es exclusiva para las retenciones.
+1/7/2026, 10:24 a. m. - Yorman Rodríguez: Deben enviar la factura por la serie correspondiente.
+1/7/2026, 10:24 a. m. - +58 414-2060682: pero en demos da un error "valido" en teoria, se supone que se copio el ambiente de pruebas a produccion
+1/7/2026, 10:25 a. m. - +58 414-2060682: y en teoria se esta pasando lo mismo
+1/7/2026, 10:25 a. m. - Cristian Requena La Salle: Porque en la Demo deja pasar facturas con la serie 0? <Se editó este mensaje.>
+1/7/2026, 10:27 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 10:29 a. m. - Yorman Rodríguez: en demo no hay factura con la serie 0 unicamente retenciones
+1/7/2026, 10:30 a. m. - Cristian Requena La Salle: Pero la pregunta es porque pasa con la serie 0
+1/7/2026, 10:30 a. m. - Cristian Requena La Salle: En demo
+1/7/2026, 10:30 a. m. - Cristian Requena La Salle: No da errores
+1/7/2026, 10:30 a. m. - Yorman Rodríguez: han enviado hoy alguna factura en ambiente demo por la serie 0
+1/7/2026, 10:30 a. m. - Yorman Rodríguez: ?????
+1/7/2026, 10:31 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 10:32 a. m. - Yorman Rodríguez: pero esto que enviaron no paso a QA... dio error ... no se proceso...
+1/7/2026, 10:32 a. m. - Yorman Rodríguez: si revisan en el portal pueden validar
+1/7/2026, 10:33 a. m. - +58 414-2060682: ese mismo json se pasa por demo, y no pasa por que no viene el correlativo que espera la plataforma
+1/7/2026, 10:33 a. m. - +58 414-2060682: se pasa ese mismo pero por produccion y da el error
+1/7/2026, 10:33 a. m. - +58 414-2060682: <Multimedia omitido>
+1/7/2026, 10:33 a. m. - Cristian Requena La Salle: Yorman creo que no nos estás entendiendo
+1/7/2026, 10:34 a. m. - Cristian Requena La Salle: Te puedo llamar
+1/7/2026, 10:34 a. m. - Yorman Rodríguez: si
+1/7/2026, 10:37 a. m. - Cristian Requena La Salle: Isma van a resetear el ambiente de pruebas para probar subir esa factura
+1/7/2026, 10:37 a. m. - Cristian Requena La Salle: En pruebas
+1/7/2026, 10:37 a. m. - +58 414-2060682: ok
+1/7/2026, 10:38 a. m. - Cristian Requena La Salle: dale Ismael sube el JSON por la demo
+1/7/2026, 10:38 a. m. - Cristian Requena La Salle: Por el ambiente demo
+1/7/2026, 10:38 a. m. - Cristian Requena La Salle: Y nos avisas
+1/7/2026, 10:43 a. m. - +58 414-2060682: ok
+1/7/2026, 10:44 a. m. - Yorman Rodríguez: @⁨Cristian Requena La Salle⁩  enviaron fue una transmision a produccion...pueden revisar por favor
+1/7/2026, 10:45 a. m. - Yorman Rodríguez: Enviaron una transmisión por demo.. pero con su serie, que es la correcta...
+1/7/2026, 10:46 a. m. - Yorman Rodríguez: y ya se proceso
+1/7/2026, 10:47 a. m. - +58 414-2060682: yo mande a demo y no me dio error, pueden validar en la plataforma?
+1/7/2026, 10:50 a. m. - Cristian Requena La Salle: Ismael pasa el JSON que subiste ahorita a demo
+1/7/2026, 10:50 a. m. - Cristian Requena La Salle: Para que Yorman lo valide
+1/7/2026, 10:52 a. m. - +58 414-2060682: el mismo que pase por aqui
+1/7/2026, 10:53 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 10:53 a. m. - Cristian Requena La Salle: Este ?
+1/7/2026, 10:53 a. m. - +58 414-2060682: ☝🏿
+1/7/2026, 10:53 a. m. - Cristian Requena La Salle: ☝🏿
+1/7/2026, 10:53 a. m. - Cristian Requena La Salle: Valida Yorman
+1/7/2026, 10:58 a. m. - Cristian Requena La Salle: Creo que el problema viene de ustedes
+1/7/2026, 10:59 a. m. - Silvino Escalona Unidigital: Buenos dias
+1/7/2026, 11:00 a. m. - Silvino Escalona Unidigital: Aqui enviaron en SerieStrongId e151d95f-d2b9-4607-9dec-b59f1a0735fe que corresponde a la serie A-LSLC
+1/7/2026, 11:00 a. m. - Cristian Requena La Salle: Correcto
+1/7/2026, 11:00 a. m. - Cristian Requena La Salle: Esa es la que estamos tratando de facturar
+1/7/2026, 11:00 a. m. - Silvino Escalona Unidigital: Aqui estan enviando ead3faa9-ab86-45f8-9559-a5cbc7ebc233 que corresponde a la serie 0
+1/7/2026, 11:01 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 11:02 a. m. - Cristian Requena La Salle: Esté es que estamos tratando de enviar
+1/7/2026, 11:02 a. m. - Cristian Requena La Salle: Por ninguna de los dos lados sube
+1/7/2026, 11:02 a. m. - Cristian Requena La Salle: Y en demo si subió
+1/7/2026, 11:04 a. m. - Silvino Escalona Unidigital: Una pregunta, si hacen una prueba por postman y se transmite correctamente, pueden marcar en su sistema que ya se transmitio?
+1/7/2026, 11:06 a. m. - +58 414-2060682: no tengo ese ambiente en este momento
+1/7/2026, 11:08 a. m. - Cristian Requena La Salle: Tardaría como 1 hora en montar ese ambiente
+1/7/2026, 11:08 a. m. - Cristian Requena La Salle: Hay otra forma ?
+1/7/2026, 11:09 a. m. - Cristian Requena La Salle: Ustedes pueden tratar de subir ese Jeison a producción ?
+1/7/2026, 11:09 a. m. - Cristian Requena La Salle: Ese ese una factura real
+1/7/2026, 11:16 a. m. - Silvino Escalona Unidigital: Lo podemos hacer, pero quiero confirmar que luego en su sistema puedan marcar esa factura como que ya se envio
+1/7/2026, 11:17 a. m. - Cristian Requena La Salle: Sí claro yo la marco
+1/7/2026, 11:18 a. m. - Silvino Escalona Unidigital: <Multimedia omitido>
+1/7/2026, 11:19 a. m. - Silvino Escalona Unidigital: Logramos enviar la factura 236987 a traves de postman, usando la serie A-LSLC
+1/7/2026, 11:20 a. m. - Cristian Requena La Salle: Ok que crees que pueda ser entonces
+1/7/2026, 11:20 a. m. - Silvino Escalona Unidigital: <Multimedia omitido>
+1/7/2026, 11:22 a. m. - Silvino Escalona Unidigital: Si el error que les devuelve el API es ese mismo es porque estan enviando la serie incorrecta. Ese StrongId ustedes lo tienen configurado en algun sitio? Lo obtienen cuando hacen login? <Se editó este mensaje.>
+1/7/2026, 11:36 a. m. - +58 414-2060682: cuando hacem login
+1/7/2026, 11:36 a. m. - +58 414-2060682: lo envio vacio?, por que funciona en demo?
+1/7/2026, 11:38 a. m. - +58 414-2060682: lo mando fino?
+1/7/2026, 11:38 a. m. - +58 414-2060682: fijo
+1/7/2026, 11:38 a. m. - Silvino Escalona Unidigital: En el login le devolvemos una lista de las series con su nombre y strongId. Ustedes agarran la serie por el orden en que llega o buscan por el nombre? Porque el orden en que llegan las series puede ser diferente para QA y Produccion, deberian identificar el StrongId por el nombre de la serie
+1/7/2026, 11:39 a. m. - +58 414-2060682: ok, yo agarrolo el primero que consigo, debo cruzar con la serie entonces?, pero por que no me da en DEMO, si es el mismo ambiente?
+1/7/2026, 11:40 a. m. - Silvino Escalona Unidigital: Debes cruzarlo con el nombre de la serie. En DEMO no te dio error porque se envio la serie A
+1/7/2026, 11:42 a. m. - +58 414-2060682: se suipone que migraron lo mismo de un lugar a otro
+1/7/2026, 11:42 a. m. - +58 414-2060682: verga, dejame hacer el cambio, teines de darme chance @⁨Cristian Requena La Salle⁩
+1/7/2026, 11:44 a. m. - Cristian Requena La Salle: Si Isma pero por lo que veo no es algo de la migración es algo de los que devuelve la consulta la hacer Login
+1/7/2026, 11:44 a. m. - Cristian Requena La Salle: Que la consulta no  es igual a la demo <Se editó este mensaje.>
+1/7/2026, 11:45 a. m. - Cristian Requena La Salle: Pero debería ser igual ya que Unidigital aseguró que el ambiente de pruebas era igual al de producción
+1/7/2026, 11:46 a. m. - Cristian Requena La Salle: Unidigital debe chequear eso para futuros proyectos ya que los ambientes deben de iguales en su totalidad
+1/7/2026, 11:46 a. m. - Cristian Requena La Salle: Hasta para las consultas que devuelva la API
+1/7/2026, 11:46 a. m. - Cristian Requena La Salle: Esto es un error grave
+1/7/2026, 11:47 a. m. - Cristian Requena La Salle: Porque se programa en base a que todo en los dos ámbientes es igual
+1/7/2026, 11:47 a. m. - Cristian Requena La Salle: Aquí estamos parados sin poder facturar
+1/7/2026, 11:48 a. m. - Cristian Requena La Salle: Unidigital no está garantizando la igualdad de ambientes completamente
+1/7/2026, 11:49 a. m. - Cristian Requena La Salle: Otra cosa está habitado el envío de correos en producción?
+1/7/2026, 11:59 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 11:59 a. m. - Yorman Rodríguez: Si esta habilitado
+1/7/2026, 11:59 a. m. - Cristian Requena La Salle: La factura enviado por ustedes dice en cola
+1/7/2026, 11:59 a. m. - Yorman Rodríguez: ya se va a enviar
+1/7/2026, 12:00 p. m. - Cristian Requena La Salle: Ok pero ya van 40 minutos
+1/7/2026, 12:00 p. m. - Cristian Requena La Salle: Tanto así ?
+1/7/2026, 12:04 p. m. - Yorman Rodríguez: No... Se está ajustando el envío de los correos de esta compañía en producción... Después que ajuste, será más rápido.
+1/7/2026, 12:05 p. m. - Cristian Requena La Salle: Ok
+1/7/2026, 1:54 p. m. - Cristian Requena La Salle: Buenas tardes
+1/7/2026, 1:54 p. m. - Cristian Requena La Salle: Ya estamos activos facturando
+1/7/2026, 1:54 p. m. - Cristian Requena La Salle: Tengo una duda estoy intentando empezar a facturar con otro sucursal
+1/7/2026, 1:55 p. m. - Cristian Requena La Salle: Debo crear las sucursales
+1/7/2026, 1:55 p. m. - Cristian Requena La Salle: Como casi la sucursales con la serie
+1/7/2026, 1:55 p. m. - Cristian Requena La Salle: Para que en la plantilla salga bien
+1/7/2026, 1:55 p. m. - Cristian Requena La Salle: Al imprimir
+1/7/2026, 1:56 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 1:56 p. m. - Cristian Requena La Salle: Me salió una factura de la serie H
+1/7/2026, 1:57 p. m. - Cristian Requena La Salle: Con él nombre de la sucursal de la seria A
+1/7/2026, 1:57 p. m. - Cristian Requena La Salle: Me imagino que es por lo de no estar creado la sucursal
+1/7/2026, 2:01 p. m. - Yorman Rodríguez: debe de crear la sucursal
+1/7/2026, 2:01 p. m. - Cristian Requena La Salle: Si Pero cual campo caso sucursal son la serie
+1/7/2026, 2:02 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 2:02 p. m. - Cristian Requena La Salle: El strong id
+1/7/2026, 2:02 p. m. - Yorman Rodríguez: Envíame una lista de las sucursales y nosotros te las creamos en producción, para ayudarte
+1/7/2026, 2:03 p. m. - Yorman Rodríguez: nombre de la sucursal y direccion.... mas nada
+1/7/2026, 2:03 p. m. - Yorman Rodríguez: ha y la serie
+1/7/2026, 2:16 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 2:17 p. m. - Cristian Requena La Salle: Estás son las redes sociales de la salle
+1/7/2026, 2:17 p. m. - Cristian Requena La Salle: Por favor modificar
+1/7/2026, 2:17 p. m. - Yorman Rodríguez: ok
+1/7/2026, 2:17 p. m. - Cristian Requena La Salle: Instagram y página web
+1/7/2026, 2:17 p. m. - Cristian Requena La Salle: Esta generando los coreos con una dirección. Allí de una papelería <Se editó este mensaje.>
+1/7/2026, 2:18 p. m. - Yorman Rodríguez: voy a detener el envio de correo para reparar la plantilla
+1/7/2026, 2:18 p. m. - Cristian Requena La Salle: Ok si Ahorita pare la facturación
+1/7/2026, 2:19 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+1/7/2026, 2:19 p. m. - Cristian Requena La Salle: Aquí está el excel con las sucursales
+1/7/2026, 2:36 p. m. - Cristian Requena La Salle: Por favor me avisan para poder facturar con las sucursales
+1/7/2026, 2:54 p. m. - Yorman Rodríguez: listo sucursales creadas...
+1/7/2026, 2:54 p. m. - Yorman Rodríguez: Recuerda colocar el strongID correspondiente para cada sucursal.
+1/7/2026, 2:56 p. m. - Cristian Requena La Salle: Ok sí correcto
+1/7/2026, 2:57 p. m. - Cristian Requena La Salle: Faltaría lo de las redes sociales en el correo
+1/7/2026, 2:57 p. m. - Yorman Rodríguez: ya esta subiendo el cambio a produccion y luego yo activo los correos..
+1/7/2026, 2:57 p. m. - Cristian Requena La Salle: Ok gracias
+1/7/2026, 3:23 p. m. - Yorman Rodríguez: listo la plantilla mail...
+1/7/2026, 3:29 p. m. - Cristian Requena La Salle: Ok si puedes por favor actívar el envío de correos
+1/7/2026, 3:37 p. m. - Yorman Rodríguez: listo activo
+3/7/2026, 8:23 a. m. - Cristian Requena La Salle: Buenos dias
+3/7/2026, 8:23 a. m. - Cristian Requena La Salle: espero esten bien
+3/7/2026, 8:24 a. m. - Cristian Requena La Salle: tengo una situacion la sucursal B-LSTH  mantiene en cola el envio de facturas desde ayer
+3/7/2026, 8:24 a. m. - Cristian Requena La Salle: no ha enviado ninguna desde esa sucursal
+3/7/2026, 8:27 a. m. - Yonaiker Ocando: buenos dias
+3/7/2026, 8:27 a. m. - Yonaiker Ocando: vamos a revisar
+3/7/2026, 8:27 a. m. - Cristian Requena La Salle: ok gracias estoy atento
+3/7/2026, 8:50 a. m. - Yonaiker Ocando: ya se corrigio, dentro de unos minutos se enviaran esos correos.
+3/7/2026, 8:51 a. m. - Cristian Requena La Salle: ok pero ya para las proximas lo enviaran sin problemas ?
+3/7/2026, 8:51 a. m. - Yonaiker Ocando: Es correcto
+3/7/2026, 8:52 a. m. - Cristian Requena La Salle: ok
+3/7/2026, 8:52 a. m. - Cristian Requena La Salle: vamos a esperar a ver
+3/7/2026, 1:26 p. m. - Cristian Requena La Salle: Buenas tardes
+3/7/2026, 1:26 p. m. - Cristian Requena La Salle: Se puede editar o ajustar la dircccion de las sucursales creadas?
+3/7/2026, 1:30 p. m. - Yonaiker Ocando: Buenas tardes
+3/7/2026, 1:30 p. m. - Yonaiker Ocando: se puede editar una sucursal, pero se veran afectadas todas las plantillas que usaron esa sucursal.
+3/7/2026, 1:31 p. m. - Cristian Requena La Salle: Ok te comento porque el cliente indica que colocó mal la dircccion de 3 sucursales
+3/7/2026, 1:31 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+3/7/2026, 1:32 p. m. - Cristian Requena La Salle: La que están en amarillo se requiere actualizar la dirección
+3/7/2026, 1:32 p. m. - Cristian Requena La Salle: Cambiaría el id de la sucursal ?
+3/7/2026, 1:38 p. m. - Yonaiker Ocando: el id de la se mantiene, ya que solo se cambia la dirección, pero esto afectará a todas las demás facturas que usen esta sucursal, es decir las facturas viejas saldran con la nueva sucursal actualizada. esta bien?
+3/7/2026, 1:38 p. m. - Cristian Requena La Salle: si no hay problema
+3/7/2026, 1:39 p. m. - Yonaiker Ocando: ok, ya realizamos el cambio y les notifico.
+3/7/2026, 1:40 p. m. - Cristian Requena La Salle: ok gracias
+3/7/2026, 2:08 p. m. - Yonaiker Ocando: listo sucursales actualizadas.
+3/7/2026, 2:08 p. m. - Cristian Requena La Salle: ok gracias ya verifico
+6/7/2026, 9:40 a. m. - Cristian Requena La Salle: Buen día
+6/7/2026, 9:40 a. m. - Cristian Requena La Salle: Hay Algún problema con el Servicio ?
+6/7/2026, 9:41 a. m. - Cristian Requena La Salle: No responde el Servicio de ustedes
+6/7/2026, 9:42 a. m. - Yonaiker Ocando: Buenos días
+6/7/2026, 9:43 a. m. - Yonaiker Ocando: Vamos a revisar
+6/7/2026, 9:44 a. m. - Cristian Requena La Salle: Ok estoy atento
+6/7/2026, 10:01 a. m. - Cristian Requena La Salle: Tienen algún status ?
+6/7/2026, 10:02 a. m. - Yonaiker Ocando: Seguimos revisando
+6/7/2026, 10:56 a. m. - Cristian Requena La Salle: Alguna novedad ?
+6/7/2026, 10:56 a. m. - Yonaiker Ocando: Debido a la alta demanda de nuestros servicios, estamos presentando demoras en las respuestas, estamos activando mecanismos para atender todas las solicitudes!
+6/7/2026, 10:57 a. m. - Cristian Requena La Salle: Bueno el tema más allá de la demora es que el servicio no responde
+6/7/2026, 10:57 a. m. - Cristian Requena La Salle: Demora es una cosa y caída es otra
+6/7/2026, 10:58 a. m. - Carlos Salazar CLSI: @⁨Cristian Requena La Salle⁩ el servicio esta intermitente!
+6/7/2026, 12:15 p. m. - Cristian Requena La Salle: Buenas tardes seguimos sin poder enviar Facturas
+6/7/2026, 1:11 p. m. - Carlos Salazar CLSI: Intenta nuevamente @⁨Cristian Requena La Salle⁩
+6/7/2026, 1:15 p. m. - Cristian Requena La Salle: Listo ya está enviando
+6/7/2026, 1:16 p. m. - Cristian Requena La Salle: Lo que sí no veo es activo el envío de la factura
+6/7/2026, 1:16 p. m. - Cristian Requena La Salle: No está enviando correos
+6/7/2026, 1:48 p. m. - Carlos Salazar CLSI: Ese servicio esta en proceso!
+6/7/2026, 3:13 p. m. - Carlos Salazar CLSI: Ya estan saliendo los correos
+6/7/2026, 3:30 p. m. - Cristian Requena La Salle: Ok gracias ya Verifico
+10/7/2026, 2:10 p. m. - Cristian Requena La Salle: <Multimedia omitido>
+10/7/2026, 2:10 p. m. - Cristian Requena La Salle: Buenas tardes . Hay alguna manera de que la plataforma maneje una tolerancia en  los totales con respecto a los decimales
+10/7/2026, 2:13 p. m. - Cristian Requena La Salle: Estás diferencias se dan por el tema de las tasa cambiaría por los 4 decimales
+10/7/2026, 2:18 p. m. - Carlos Salazar CLSI: Hola @⁨Cristian Requena La Salle⁩ mas que tolerancia, el sistema no acepta montos negativos.
+10/7/2026, 2:19 p. m. - Cristian Requena La Salle: Claro y no hace redondeo allí ?
+10/7/2026, 2:20 p. m. - Carlos Salazar CLSI: No
+10/7/2026, 2:20 p. m. - Cristian Requena La Salle: Si redondean a 2 decimales da 0
+10/7/2026, 2:20 p. m. - Carlos Salazar CLSI: Ni lo considera porque primero evalua que sea positivo <Se editó este mensaje.>
+10/7/2026, 2:20 p. m. - Cristian Requena La Salle: Ok ok
+13/7/2026, 10:17 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+13/7/2026, 10:18 a. m. - Cristian Requena La Salle: Buenos días . Estoy intentando enviar retenciones de islr y me da este error
+13/7/2026, 10:19 a. m. - Silvino Escalona Unidigital: Buenos dias
+13/7/2026, 10:20 a. m. - Silvino Escalona Unidigital: Nos pueden compartir el JSON que estan enviando?
+13/7/2026, 10:46 a. m. - Cristian Requena La Salle: <Multimedia omitido>
+13/7/2026, 10:49 a. m. - Cristian Requena La Salle: Creo que es oír la dirección que está en blanco
+13/7/2026, 10:49 a. m. - Cristian Requena La Salle: Es así ?
+13/7/2026, 10:53 a. m. - Silvino Escalona Unidigital: Si, ese parece ser el error
+13/7/2026, 10:56 a. m. - Cristian Requena La Salle: Ok si ya le coloque dirección y las envío

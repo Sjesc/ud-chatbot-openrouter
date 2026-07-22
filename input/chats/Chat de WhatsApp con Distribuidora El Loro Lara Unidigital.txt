@@ -1,0 +1,118 @@
+17/6/2026, 9:09 a. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+17/6/2026, 9:09 a. m. - ‎Juan Blanco Unidigital creó el grupo "Distribuidora El Loro Lara/ Unidigital".
+17/6/2026, 9:09 a. m. - ‎Juan Blanco Unidigital te añadió
+17/6/2026, 9:09 a. m. - ‎Juan Blanco Unidigital añadió a Bárbara Vanegas Unidigital y Fabiola Unidigital.
+17/6/2026, 9:10 a. m. - Juan Blanco Unidigital: Feliz miércoles para todos.
+17/6/2026, 9:13 a. m. - Juan Blanco Unidigital: Con el fin de habilitar su acceso al portal para que pueda subir su logo, firma y sello, por favor compártanos la dirección de correo electrónico que desea registrar . @⁨+58 412-1337020⁩
+17/6/2026, 9:19 a. m. - +58 412-1337020: contabilidad.lara@grupoelloro.com.ve
+17/6/2026, 10:13 a. m. - ‎Juan Blanco Unidigital añadió a Carlos Salazar CLSI.
+17/6/2026, 11:49 a. m. - +58 412-1337020: Quedo atenta.
+17/6/2026, 12:31 p. m. - Juan Blanco Unidigital: Te acabo de enviar un correo con el instructivo para subir el logo, la firma y el sello. Adicionalmente, te anexo los datos de ingreso al sistema:
+
+Usuario: contabilidad.lara@grupoelloro.com.ve
+
+Contraseña por defecto: Unidigital2026*
+
+URL del portal (QA): https://qa.unidigital.global/digitalinvoice-portal
+17/6/2026, 12:35 p. m. - +58 412-1337020: Ok, gracias.
+17/6/2026, 1:00 p. m. - +58 412-1337020: Disculpa, pero no veo el correo.
+17/6/2026, 1:23 p. m. - Juan Blanco Unidigital: Ya te reenviamos el correo. Por favor revisa la carpeta de spam y, si no te llega, pásame otra dirección de correo. Por si acaso, te dejo el video tutorial por aquí.
+17/6/2026, 1:23 p. m. - Juan Blanco Unidigital: <Multimedia omitido>
+17/6/2026, 2:21 p. m. - +58 412-1337020: distribuidoraellorolara@gmail.com
+17/6/2026, 2:21 p. m. - +58 412-1337020: Por favor enviar a este correo, aún no me llega la información.
+17/6/2026, 2:23 p. m. - Juan Blanco Unidigital: Listo, enviado.
+17/6/2026, 2:25 p. m. - +58 412-1337020: Recibido, gracias.
+17/6/2026, 4:53 p. m. - Juan Blanco Unidigital: Aprobadas las imágenes de logo, firma y selló.
+17/6/2026, 4:53 p. m. - Juan Blanco Unidigital: Pueden realizar las pruebas de retenciones.
+18/6/2026, 3:40 p. m. - Juan Blanco Unidigital: Feliz tarde para todos. A fin de completar el ciclo de pruebas requerido por el SENIAT, ¿podrían enviarnos, desde su sistema, una prueba de una Guía de Despacho y Retenciones?
+18/6/2026, 3:48 p. m. - +58 412-1337020: Respecto a las retenciones sería el txt?
+18/6/2026, 3:55 p. m. - Juan Blanco Unidigital: Pruebas de los comprobantes de retención (IVA e ISLR)
+18/6/2026, 4:00 p. m. - +58 412-1337020: Disculpa sino te entiendo, se refiere al modelo del comprobante de retención?
+18/6/2026, 4:33 p. m. - +58 412-1337020: <Multimedia omitido>
+19/6/2026, 11:05 a. m. - Juan Blanco Unidigital: Buenos días para todos.
+19/6/2026, 11:05 a. m. - Juan Blanco Unidigital: Les comparto el link de la reunión; https://meet.google.com/zbp-uwwu-rip
+23/6/2026, 12:34 p. m. - Bárbara Vanegas Unidigital: Buenas Tardes, por favor enviar al ambiente de QA, las facturas pagadas al Contado en dolares con el cálculo de IGTF, aplicadas en ND y NC, también son importantes las pruebas faltantes, GD y retenciones.
+
+Mil gracias.
+23/6/2026, 2:44 p. m. - +58 412-1337020: Buenas tardes.
+23/6/2026, 3:28 p. m. - +58 412-1337020: Buenas tardes, a que se refieren con GD?
+23/6/2026, 3:33 p. m. - Bárbara Vanegas Unidigital: Guias de Despacho
+25/6/2026, 10:41 a. m. - +58 412-1337020: Buenos días.
+29/6/2026, 10:52 a. m. - +58 412-1337020: Buenos días.
+29/6/2026, 10:52 a. m. - Yonaiker Ocando: Buenos días.
+29/6/2026, 10:53 a. m. - +58 412-1337020: Buenos días, con quién me estoy comunicando?
+29/6/2026, 10:54 a. m. - Yonaiker Ocando: Por aquí Yonaiker Ocando del área de tecnología de Unidigital
+29/6/2026, 10:54 a. m. - Yonaiker Ocando: Y por allá?
+29/6/2026, 10:54 a. m. - +58 412-1337020: Buenos días, le escribe la Lic. Sulys Piñero. Dpto de Contabilidad.
+29/6/2026, 10:55 a. m. - +58 412-1337020: Mucho gusto.
+29/6/2026, 10:55 a. m. - Yonaiker Ocando: Mucho gusto, de parte de Unidigital en qué le podemos ayudar?
+29/6/2026, 10:57 a. m. - +58 412-1337020: Quería saber respecto a las credenciales de las personas que realizarán el proceso de facturación digital.
+29/6/2026, 10:58 a. m. - Yonaiker Ocando: Tiene problema en ingresar al portal de Unidigital? 
+
+En el grupo se encuentra algún integrador de su lado? 
+
+Tienen problema al intentar trasmitir un documento?
+29/6/2026, 11:11 a. m. - +58 412-1337020: Acá los usuarios van a comenzar a realizar pruebas. Pero como sabemos quienes son los usuarios que tendrán acceso al portal? ahorita se tiene un entorno de prueba.
+29/6/2026, 11:23 a. m. - Yonaiker Ocando: La creacion de los usuarios fue enviada por correo el dia 30/04. por le compañero Juan Blanco. Tiene acceso a ese correo?.
+29/6/2026, 11:24 a. m. - Yonaiker Ocando: de igual forma al ingresar en el portal en la seccion de usuarios podra ver todos los usuarios que tienen acceso a el.
+29/6/2026, 11:24 a. m. - Yonaiker Ocando: usted tiene acceso al portal de pruebas?
+29/6/2026, 11:30 a. m. - +58 412-1337020: Voy a revisar y le indico.
+29/6/2026, 11:38 a. m. - Yonaiker Ocando: Ok estoy pendiente cualquier consulta
+29/6/2026, 11:39 a. m. - +58 412-1337020: Muchas gracias Yonaiker.
+30/6/2026, 11:42 a. m. - +58 412-1337020: Buenos días.
+30/6/2026, 11:42 a. m. - Yonaiker Ocando: Buenos dias
+30/6/2026, 12:31 p. m. - +58 412-1337020: Buenas tardes, disculpen que no seguí en la comunicación.
+30/6/2026, 12:38 p. m. - +58 412-1337020: Hay unos requerimientos respecto al formato de la factura. Los usuarios autorizados a ingresar al portal y otras consultas del departamento de facturación. Por favor para que me indiquen si en horas de la tarde, preferiblemente después de las 2.30 pm  nos podemos comunicar.
+30/6/2026, 12:42 p. m. - Yonaiker Ocando: Si estamos disponibles a esa hora. Igual puede realizar todas sus consultas o requerimientos por esta via.
+30/6/2026, 12:50 p. m. - +58 412-1337020: <Multimedia omitido>
+30/6/2026, 12:50 p. m. - +58 412-1337020: <Multimedia omitido>
+30/6/2026, 12:51 p. m. - +58 412-1337020: Esta información que aparece resaltada en amarillo es parte de lo que debe ir en la factura digital. Nos comunicamos con ADN, y nos informan que ese requerimiento es con Unidigital.
+30/6/2026, 12:51 p. m. - +58 412-1337020: Esa forma libre es la que estamos usando actualmente.
+30/6/2026, 12:54 p. m. - +58 412-1337020: Se tenía fecha tentativa del 01 de Julio para iniciar el proceso con facturación digital, pero aún nos falta ultimar detalles. Por lo que este mes de Julio continuamos lo que queda pendiente y esperando poder arrancar en agosto, Dios mediante.
+30/6/2026, 1:13 p. m. - Yonaiker Ocando: Entiendo,  Ustedes vienen de una forma libre que la gran ventaja de esa providencia es la personalizacion del formato, al pasar a la 102 con facturacion digital el tema de la personalizacion es un poco mas completo, ya que tenemos un formato establecido por el Seniat. No obstante se puede agregar algunos campos, el requerimiento es de parte y parte, es decir por Undigital de realizar los ajustes al formato que el Seniat no deje agrega y por parte de ADN en enviar la informacion. 
+
+Para los campos de la primera imagen  podemos agregarlos del lado izquierdo, que es el unico espacio que tenemos libre para modificar y para los campos de la segunda imagen veo que hace uso de total unidades, total items puede hacer unso de la columna cantidad. Referente a los campos peso, kg y volumen este valor pueden enviarlo en la descripcion de cada item.
+30/6/2026, 2:31 p. m. - +58 412-1337020: Ok.  Me comunicaré entonces con ADN al respecto.
+30/6/2026, 2:36 p. m. - +58 412-1337020: Respecto a los usuarios registrados, sé que enviaron las credenciales. Pero el ingreso al portal unidigital se ha hecho en un portal de prueba. Quien crea sus claves y usuarios para poder ingresar. O por favor nos  explican el proceso en este punto?
+30/6/2026, 2:40 p. m. - Yonaiker Ocando: ok, aqui debemos tener una comunicación para indicarles a ADN la estructura donde deben enviar la informacion, si pueden agregar a uno de los integradores para tener la comunicación abierta por este medio seria lo ideal.
+30/6/2026, 2:41 p. m. - Yonaiker Ocando: Podemos agendar un meet para mañana a las 9am para explicarle todo este tema de los usuarios y el acceso al portal. <Se editó este mensaje.>
+30/6/2026, 3:16 p. m. - +58 412-1337020: Otra inquietud que surge tiene que ver cuando los choferes van a realizar sus despachos. Con el sistema de facturación en forma libre, ellos llevan las copias de las facturas anexas a la guía de carga, realizan los despachos a los respectivos clientes,  y estos últimos firman la copia de la factura como constancia de lo que recibieron o si hay alguna observación al recibir el pedido. Si los llegan a  interceptar en alguna alcabala para verificar la carga, ellos muestran las facturas con las guías de movilización. En el caso de la facturación digital la factura es enviada directamente al correo de cada cliente. Esto significa que igual desde acá se debe imprimir la factura digital tanto para que el cliente revise el pedido que se le está entregando como para que algún funcionario verifique lo que lleva?
+30/6/2026, 3:23 p. m. - Yonaiker Ocando: Bueno la ciencia de la facturación digital es que no se imprima que todo se maneje digital, si ustedes quieren imprimirla para algún uso ya queda de su parte, la factura es parte del cliente no debería ser usada o mostrada a ningún funcionario. Para la movilización tenemos un formato de Guía de Despacho.
+30/6/2026, 3:32 p. m. - +58 412-1337020: Entiendo.
+30/6/2026, 3:33 p. m. - +58 412-1337020: Me parece muy bien. Se lo voy a comunicar a los involucrados en el proceso.
+30/6/2026, 3:48 p. m. - +58 412-1337020: ‎SOPORTE 11 ADN (facturacion digital).vcf (archivo adjunto)
+30/6/2026, 3:49 p. m. - +58 412-1337020: Buenas tardes, este es el contacto con la persona de ADN. Me he estado comunicando con la Ing. Yolimar.
+1/7/2026, 7:58 a. m. - +58 412-1337020: Buenos días.
+1/7/2026, 7:59 a. m. - +58 412-1337020: Por favor, si es posible el meet a las 10.30 am, ya que a las 9 no estarán disponibles. Favor confirmar.
+1/7/2026, 8:17 a. m. - Yonaiker Ocando: buenos dias, esta bien a las 10:30am
+1/7/2026, 8:31 a. m. - +58 412-1337020: Gracias.
+1/7/2026, 8:44 a. m. - ‎Yonaiker Ocando añadió a ~ SOPORTE 11 ADN.
+1/7/2026, 10:22 a. m. - Yorman Rodríguez: Buenos días... pueden enviarnos el enlace de la reunión, por favor...puede ser por este medio
+1/7/2026, 10:49 a. m. - +58 412-1337020: Buenos días Yorman, como estás?
+1/7/2026, 10:52 a. m. - +58 412-1337020: Disculpa ya nos comunicamos, me surgió una reunión imprevista. Termino en 10 minutos aproximadamente.
+1/7/2026, 10:53 a. m. - Yorman Rodríguez: Buenos dias... tenia previsto esta reunion... para hoy en la mañana a esa hora porque ahorita tengo otra y no me va a dar tiempo...
+1/7/2026, 10:53 a. m. - Yorman Rodríguez: puede ser para horas de la tarde o para mañana en la mañana
+1/7/2026, 10:54 a. m. - +58 412-1337020: Disculpa por favor. Me comunico si se puede para la tarde y le confirmo o si es para mañana.
+1/7/2026, 11:01 a. m. - Yorman Rodríguez: esperamos tu informacion
+1/7/2026, 11:06 a. m. - +58 412-1337020: Yorman, para mañana a las 11 am, estás de acuerdo?
+1/7/2026, 11:08 a. m. - Yorman Rodríguez: Claro, por favor, envía la egenda a tecnologia@unidigital.global
+1/7/2026, 11:09 a. m. - +58 412-1337020: Ok, gracias.
+2/7/2026, 10:48 a. m. - +58 412-1337020: Buenos días, saludos.
+2/7/2026, 10:49 a. m. - +58 412-1337020: Por favor para confirmar si tendremos la reunión a las 11 am?
+2/7/2026, 11:03 a. m. - Yorman Rodríguez: por favor envien el enlace
+2/7/2026, 11:04 a. m. - Yorman Rodríguez: https://meet.google.com/kfs-pjtn-zmc
+2/7/2026, 11:09 a. m. - +58 412-1337020: Estamos en eso
+2/7/2026, 11:11 a. m. - +58 412-1337020: Estamos a la espera que nos agreguen a la llamada
+2/7/2026, 11:11 a. m. - Yonaiker Ocando: denos unos minutos, estamos conectando los audifonos.
+2/7/2026, 11:20 a. m. - Yorman Rodríguez: ok intente conectarce por favor y disculla tardanza
+2/7/2026, 12:53 p. m. - +58 412-1337020: Se eliminó este mensaje.
+2/7/2026, 12:55 p. m. - +58 412-1337020: ‎Superv Facturación Loro Lara.vcf (archivo adjunto)
+2/7/2026, 12:55 p. m. - +58 412-1337020: ‎Superv Facturación Loro Lara.vcf (archivo adjunto)
+2/7/2026, 12:55 p. m. - +58 412-1337020: ‎Facturación Loro Norbelys 02.vcf (archivo adjunto)
+2/7/2026, 1:08 p. m. - +58 412-1337020: ‎Facturación 01 Ruth Prado Loro Lara.vcf (archivo adjunto)
+2/7/2026, 1:10 p. m. - +58 412-1337020: Favor agregar estos contactos al grupo.
+2/7/2026, 1:10 p. m. - Yorman Rodríguez: @⁨Bárbara Vanegas Unidigital⁩
+2/7/2026, 1:24 p. m. - ‎Bárbara Vanegas Unidigital añadió a +58 414-5310522.
+2/7/2026, 1:24 p. m. - ‎Bárbara Vanegas Unidigital añadió a +58 414-3576193.
+2/7/2026, 1:24 p. m. - ‎Bárbara Vanegas Unidigital añadió a +58 414-5310239.
+14/7/2026, 8:37 a. m. - +58 414-7511098: buenos dias a todos espero se encuentren bien, me presento, soy la ing yolimar vargas de adn software, por aqui atenta para brindar la informacion y apoyo en la estructura para los formatos de facturacion digital, quedo atenta

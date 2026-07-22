@@ -1,0 +1,1732 @@
+16/7/2025, 11:19 a. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+16/7/2025, 11:19 a. m. - ‎Stephany Camacho Unidigital creó el grupo "Binaural / Unidigital ".
+16/7/2025, 11:19 a. m. - ‎Stephany Camacho Unidigital te añadió
+16/7/2025, 11:20 a. m. - Ahora eres admin. del grupo.
+16/7/2025, 11:20 a. m. - ‎Stephany Camacho Unidigital añadió a Carlos Salazar CLSI.
+16/7/2025, 11:20 a. m. - Stephany Camacho Unidigital: Hola @⁨~Yuliana González⁩
+16/7/2025, 11:21 a. m. - Stephany Camacho Unidigital: Acá se encuentra todo el equipo de TI para apoyar en la integración.
+16/7/2025, 11:21 a. m. - Stephany Camacho Unidigital: De igual manera tenemos clientes en común.
+16/7/2025, 11:22 a. m. - Stephany Camacho Unidigital: Los cuales necesitan la integración de las retenciones.
+16/7/2025, 11:25 a. m. - +58 424-5690853: Buenos días!! Muchas gracias Stephany, agregaré a mis compañeros de desarrollo para en caso de cualquier duda la expongan por acá
+16/7/2025, 11:25 a. m. - ‎~ Yuliana González añadió a ~ Ivan y +58 424-5677401.
+16/7/2025, 11:28 a. m. - +58 424-5690853: @⁨~Ivan⁩ será el desarrollador para la integración con unidigital. 
+
+@⁨+58 424-5677401⁩ es nuestro arquitecto de software.
+16/7/2025, 11:31 a. m. - +58 412-5198501: Buenos días, espero se encuentren bien
+16/7/2025, 11:34 a. m. - Stephany Camacho Unidigital: Hola buenos días .
+18/7/2025, 9:58 a. m. - Yorman Rodríguez: Buenos dias
+18/7/2025, 9:58 a. m. - Yorman Rodríguez: @⁨~Ivan⁩  puedes comentarme cuál es el error que se te genera para al ingresar al portal ???
+18/7/2025, 10:00 a. m. - +58 412-5198501: <Multimedia omitido>
+18/7/2025, 10:01 a. m. - +58 412-5198501: Acá esta
+18/7/2025, 10:10 a. m. - Yorman Rodríguez: <Multimedia omitido>
+18/7/2025, 10:11 a. m. - Yorman Rodríguez: Si deseas podemos hacer un meet para ver el caso más detallado
+18/7/2025, 10:12 a. m. - Yorman Rodríguez: Revisando.. en el ambiente de QA... solo existe un usuario creado para el ingreso al portal
+18/7/2025, 10:13 a. m. - Yorman Rodríguez: miguel@binauraldev.com
+18/7/2025, 10:13 a. m. - Yorman Rodríguez: Si necesitan otros usuarios para el ingreso al portal... favor enviar nombre/ correo y se le creara a la brevedad.
+18/7/2025, 10:19 a. m. - +58 412-5198501: Okay, necesito es para el portal de pruebas junto con los accesos api
+18/7/2025, 10:19 a. m. - +58 412-5198501: Mi nombre Ivan Rodríguez, correo: rodriang62@gmail.com
+18/7/2025, 10:19 a. m. - Yorman Rodríguez: alli en la imagen esta el del API
+18/7/2025, 10:19 a. m. - Yorman Rodríguez: ya te creo el del portal, dame un min
+18/7/2025, 10:20 a. m. - Yorman Rodríguez: listo creado...
+18/7/2025, 10:22 a. m. - Yorman Rodríguez: Debes ingresar con este correo que me indicaste y la clave por defecto es la misma que la de la imagen, te va a solicitar cambio al ingresar por primera vez...
+18/7/2025, 10:22 a. m. - Yorman Rodríguez: Me comentas si lograste ingresar al portal
+18/7/2025, 10:26 a. m. - +58 412-5198501: <Multimedia omitido>
+18/7/2025, 10:26 a. m. - +58 412-5198501: <Multimedia omitido>
+18/7/2025, 10:26 a. m. - +58 412-5198501: <Multimedia omitido>
+18/7/2025, 10:28 a. m. - +58 412-5198501: Si ya ingresé
+18/7/2025, 10:29 a. m. - +58 412-5198501: Necesitaría las credenciales de api ahora
+18/7/2025, 10:41 a. m. - Yorman Rodríguez: ok revisando
+18/7/2025, 10:46 a. m. - Yorman Rodríguez: Puedes intentar nuevamente la conexión API
+18/7/2025, 10:52 a. m. - +58 412-5198501: Voy
+18/7/2025, 2:20 p. m. - +58 412-5198501: Listo
+18/7/2025, 2:20 p. m. - +58 412-5198501: si me conecta
+18/7/2025, 2:50 p. m. - +58 412-5198501: 'Por favor comunique la siguiente información a soporte@unidigital.global', 'La compañía no tiene talonarios creados'], 'environment': 'QA' buenas
+18/7/2025, 2:50 p. m. - +58 412-5198501: la api me esta respondiendo con eso
+18/7/2025, 2:50 p. m. - Carlos Salazar CLSI: Validando!
+18/7/2025, 2:50 p. m. - +58 412-5198501: creo que es algo que se puede configurar por su parte? es que trate por la mia y no vi donde colocar
+18/7/2025, 2:50 p. m. - +58 412-5198501: el talonario
+18/7/2025, 2:53 p. m. - Yorman Rodríguez: intenta nuevamente por favor
+18/7/2025, 2:54 p. m. - +58 412-5198501: Voy
+18/7/2025, 2:59 p. m. - +58 412-5198501: listo, ahora me esta dando errores de bussiness logic
+18/7/2025, 3:00 p. m. - +58 412-5198501: pero creo que es por los datos que estoy probando
+18/7/2025, 3:00 p. m. - +58 412-5198501: y las monedas
+22/7/2025, 8:45 a. m. - +58 412-5198501: Buenos dias
+22/7/2025, 8:45 a. m. - +58 412-5198501: tengo problemas con la API
+22/7/2025, 8:45 a. m. - +58 412-5198501: ayer estaba funcionando normal
+22/7/2025, 8:45 a. m. - +58 412-5198501: DigitalUnion request error: Expecting value: line 1 column 1 (char 0)  pero el dia de hoy al dar una peticion
+22/7/2025, 8:45 a. m. - +58 412-5198501: me da ese error
+22/7/2025, 8:53 a. m. - Stefan Castillo Unidigital: Buenos días
+22/7/2025, 8:53 a. m. - Stefan Castillo Unidigital: Que request está intentando mandar?
+22/7/2025, 8:54 a. m. - +58 412-5198501: uno de factura
+22/7/2025, 8:54 a. m. - +58 412-5198501: es raro, porque ayer, trabaje normal, y hoy en la manana ya no me da
+22/7/2025, 9:00 a. m. - Stefan Castillo Unidigital: Intenta enviar la petición vía postman
+22/7/2025, 9:09 a. m. - +58 412-5198501: Tampoco me envia en postman
+22/7/2025, 9:09 a. m. - +58 412-5198501: me dice que debo estar autenticado pero ya me autentique
+22/7/2025, 9:23 a. m. - Stefan Castillo Unidigital: Estás enviando el token en los headers?
+22/7/2025, 9:38 a. m. - +58 412-5198501: No en el bearer de autenticación
+22/7/2025, 9:40 a. m. - Stefan Castillo Unidigital: Tienes tiempo para hacer un meet y ver que es lo que esta pasando?
+22/7/2025, 9:41 a. m. - +58 412-5198501: Listo, pero me gustaria un meet para alclarar las reglas de negocio de la API
+22/7/2025, 9:41 a. m. - +58 412-5198501: es posible?
+22/7/2025, 9:46 a. m. - Stefan Castillo Unidigital: Si, claro
+22/7/2025, 9:46 a. m. - Stefan Castillo Unidigital: A que hora?
+22/7/2025, 9:46 a. m. - +58 412-5198501: les parece a las 11?
+22/7/2025, 9:46 a. m. - Stefan Castillo Unidigital: Si, ya agendo y te paso el meet
+22/7/2025, 9:50 a. m. - +58 412-5198501: Gracias gracias
+22/7/2025, 10:52 a. m. - Stefan Castillo Unidigital: Meet:
+https://meet.google.com/yyg-xaiq-yed
+22/7/2025, 11:08 a. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 11:27 a. m. - Stefan Castillo Unidigital: <Multimedia omitido>
+22/7/2025, 11:56 a. m. - +58 412-5198501: Vale que campo era TaxBaseReduced
+22/7/2025, 11:56 a. m. - +58 412-5198501: ?
+22/7/2025, 11:58 a. m. - +58 412-5198501: @⁨Stefan Castillo Unidigital⁩
+22/7/2025, 11:59 a. m. - Stefan Castillo Unidigital: Base Imponible Reducida
+
+Solo la utilizaras si y solo si estás en facturando un Item con Alicuota reducida del 8%
+22/7/2025, 12:03 p. m. - +58 412-5198501: entonces esa es la de los valores fijos del 8%
+22/7/2025, 12:03 p. m. - +58 412-5198501: no?
+22/7/2025, 12:09 p. m. - Stefan Castillo Unidigital: Si, exacto
+22/7/2025, 12:09 p. m. - +58 412-5198501: bien, eres programador me imagino no?
+22/7/2025, 12:10 p. m. - Stefan Castillo Unidigital: Sí
+22/7/2025, 12:12 p. m. - +58 412-5198501: subtotal = exemptAmount + tax_base + 8 + 31 + 0 esta formula estaria bien?
+22/7/2025, 12:13 p. m. - Stefan Castillo Unidigital: No.
+
+Sería la suma de las bases imponibles junto con la base exenta, en caso de que no tengas ningún item con alícuotas reducidas o suntuarias, envías 0
+22/7/2025, 12:14 p. m. - Stefan Castillo Unidigital: El 8 y 31 tiene que ser en TaxPercentReduced: 8 y TaxPercentSumptuary: 31
+22/7/2025, 12:18 p. m. - +58 412-5198501: @⁨~Yuliana González⁩ manejamos items con alicuotas reducidas o suntuarias?
+22/7/2025, 12:18 p. m. - +58 412-5198501: o se manejaran?
+22/7/2025, 12:26 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 12:26 p. m. - +58 412-5198501: @s
+22/7/2025, 12:26 p. m. - +58 412-5198501: @st
+22/7/2025, 12:26 p. m. - +58 412-5198501: @⁨Stefan Castillo Unidigital⁩
+22/7/2025, 12:26 p. m. - +58 412-5198501: listo
+22/7/2025, 12:26 p. m. - +58 412-5198501: pero me falta eso de las alicuotas que comentas
+22/7/2025, 12:27 p. m. - Stefan Castillo Unidigital: Si, por ahora eso es lo inicial pero, si tienes que ver lo de las demás alícuotas
+22/7/2025, 12:28 p. m. - +58 412-5198501: si, y Yuli me dijo que lo de los descuentos van, asi que tambien va ese tema
+22/7/2025, 12:32 p. m. - Stefan Castillo Unidigital: Entonces habría que hacer un JSON que maneje todas las alícuotas y descuentos
+22/7/2025, 12:35 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 12:38 p. m. - Stefan Castillo Unidigital: Te puedo enviar unos JSON que son para descuentos
+22/7/2025, 12:39 p. m. - Stefan Castillo Unidigital: De hecho, en la documentación están
+22/7/2025, 12:41 p. m. - +58 412-5198501: No si entiendo, pero es por nuestro lado de como los calcula odoo para enviarlos
+22/7/2025, 12:41 p. m. - +58 412-5198501: Y las alicoutas también
+22/7/2025, 12:41 p. m. - Stefan Castillo Unidigital: Ah, bueno, tendríamos que hacer otro meet
+22/7/2025, 12:42 p. m. - +58 412-5198501: Va, primero haré que me expliquen eso bien
+22/7/2025, 12:43 p. m. - +58 412-5198501: Y dime con los demás documentos notas de crédito/débito es más engorroso?
+22/7/2025, 12:43 p. m. - Stefan Castillo Unidigital: No, solo es enviar el tipo de documento y enviar una nueva propiedad
+22/7/2025, 12:52 p. m. - +58 412-5198501: Oh ok ok
+22/7/2025, 2:33 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 2:33 p. m. - +58 412-5198501: mi usuario rodriang62@gmail.com
+22/7/2025, 2:33 p. m. - +58 412-5198501: no tiene permisos de API
+22/7/2025, 2:35 p. m. - Stefan Castillo Unidigital: Buenas tardes
+22/7/2025, 2:35 p. m. - Stefan Castillo Unidigital: No, ese usuario es para portal
+22/7/2025, 2:35 p. m. - Stefan Castillo Unidigital: No para API
+22/7/2025, 2:35 p. m. - +58 412-5198501: Vale, lo pueden agregar permisos de API?
+22/7/2025, 2:36 p. m. - Stefan Castillo Unidigital: Ese usuario no es para API
+22/7/2025, 2:36 p. m. - Stefan Castillo Unidigital: Solo tiene un usuario API
+22/7/2025, 2:37 p. m. - +58 412-5198501: Me pueden crear uno API? entonces
+22/7/2025, 2:37 p. m. - +58 412-5198501: o como?
+22/7/2025, 2:37 p. m. - +58 412-5198501: porque el binaural@unidigital.global
+22/7/2025, 2:37 p. m. - +58 412-5198501: no tengo accesos y ahi cree la factura
+22/7/2025, 2:38 p. m. - Stefan Castillo Unidigital: Este es el de API
+22/7/2025, 2:38 p. m. - Stefan Castillo Unidigital: No tienes acceso?
+22/7/2025, 2:39 p. m. - +58 412-5198501: No
+22/7/2025, 2:39 p. m. - +58 412-5198501: no en el portal donde deberia ver las facturas pues
+22/7/2025, 2:39 p. m. - +58 412-5198501: para ese usuario
+22/7/2025, 2:40 p. m. - Stefan Castillo Unidigital: https://qa.unidigital.global/digitalinvoice-portal
+22/7/2025, 2:40 p. m. - Stefan Castillo Unidigital: Entra aqui y pon tu correo
+22/7/2025, 2:40 p. m. - Stefan Castillo Unidigital: La contraseña es Unidigital2025*
+22/7/2025, 2:41 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 2:41 p. m. - +58 412-5198501: nada
+22/7/2025, 2:46 p. m. - Stefan Castillo Unidigital: Usa este usuario
+22/7/2025, 2:46 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 2:47 p. m. - +58 412-5198501: voy
+22/7/2025, 2:47 p. m. - +58 412-5198501: voy
+22/7/2025, 2:47 p. m. - +58 412-5198501: nada bro
+22/7/2025, 2:47 p. m. - +58 412-5198501: <Multimedia omitido>
+22/7/2025, 2:48 p. m. - Stefan Castillo Unidigital: Intente nuevamente
+22/7/2025, 2:49 p. m. - +58 412-5198501: listo
+22/7/2025, 2:49 p. m. - +58 412-5198501: entre
+22/7/2025, 2:49 p. m. - +58 412-5198501: pero necesito ese usuario con accesos de API
+22/7/2025, 2:49 p. m. - +58 412-5198501: por favor
+22/7/2025, 2:51 p. m. - Stefan Castillo Unidigital: No sé puede
+22/7/2025, 2:52 p. m. - Stefan Castillo Unidigital: Ese usuario solo es portal
+22/7/2025, 2:52 p. m. - +58 412-5198501: Vale, me puedes crear uno de API entonces
+22/7/2025, 2:52 p. m. - +58 412-5198501: por favor
+22/7/2025, 2:52 p. m. - Stefan Castillo Unidigital: Ya se les asignó un usuario API con este correo
+22/7/2025, 2:52 p. m. - Stefan Castillo Unidigital: No tienes acceso a este correo?
+22/7/2025, 2:52 p. m. - +58 412-5198501: No tengo acceso a ese
+22/7/2025, 2:53 p. m. - +58 412-5198501: .
+22/7/2025, 2:54 p. m. - Stefan Castillo Unidigital: Ya te valido
+22/7/2025, 2:58 p. m. - Stefan Castillo Unidigital: Te estarán llegando las credenciales a este correo
+22/7/2025, 3:05 p. m. - +58 412-5198501: vamos a meet mejor
+22/7/2025, 3:05 p. m. - +58 412-5198501: creo que no me estas entendiendo
+22/7/2025, 3:06 p. m. - Yorman Rodríguez: Buenas tardes @⁨~Ivan⁩  ya estas credenciales te las enviamos, de hecho indicaste que te respondio el API
+22/7/2025, 3:06 p. m. - +58 412-5198501: Si, pero como veo
+22/7/2025, 3:06 p. m. - +58 412-5198501: las facturas
+22/7/2025, 3:06 p. m. - +58 412-5198501: que se crean
+22/7/2025, 3:06 p. m. - +58 412-5198501: ?
+22/7/2025, 3:06 p. m. - +58 412-5198501: no me salen
+22/7/2025, 3:06 p. m. - +58 412-5198501: en ninguno de los correos
+22/7/2025, 3:06 p. m. - +58 412-5198501: y ya cree una
+22/7/2025, 3:06 p. m. - Yorman Rodríguez: con tu usuario de portal
+22/7/2025, 3:07 p. m. - +58 412-5198501: okay okay
+22/7/2025, 3:08 p. m. - Stefan Castillo Unidigital: .
+22/7/2025, 3:09 p. m. - Yorman Rodríguez: puedes ingresar al meet...
+22/7/2025, 3:09 p. m. - +58 412-5198501: voy
+22/7/2025, 3:59 p. m. - +58 412-5198501: Hola. para los impuestos que abreviatura en letras utilizan ustedes
+22/7/2025, 3:59 p. m. - +58 412-5198501: porque con el 16% agarra con "G"
+22/7/2025, 4:02 p. m. - +58 412-5198501: pero cuando pongo en 0 en el taxPercentage, y la E de exento, da error de bussiness rule
+22/7/2025, 4:02 p. m. - Stefan Castillo Unidigital: Da error porque la propiedad "isExempt" debe estar en "true"
+22/7/2025, 4:03 p. m. - Stefan Castillo Unidigital: Si necesitas más información de los códigos de alicuotas, aqui están:
+
+https://docs.unidigital.global/#6984bf2c-cd1b-4423-ac15-e35d650eca7c
+22/7/2025, 4:06 p. m. - +58 412-5198501: gracias
+22/7/2025, 4:17 p. m. - +58 412-5198501: El c�digo de impuesto R no coincide con el porcentaje establecido del 8.00'
+22/7/2025, 4:21 p. m. - Stefan Castillo Unidigital: TaxPercent: 8
+TaxCode: "R"
+22/7/2025, 4:21 p. m. - Stefan Castillo Unidigital: Alícuota reducida
+22/7/2025, 4:21 p. m. - Stefan Castillo Unidigital: TaxPercent: 16
+TaxCode: "G"
+22/7/2025, 4:21 p. m. - Stefan Castillo Unidigital: Alícuota general
+22/7/2025, 4:21 p. m. - Stefan Castillo Unidigital: TaxPercent: 31
+TaxCode: "A"
+22/7/2025, 4:22 p. m. - Stefan Castillo Unidigital: Alícuota adicional
+22/7/2025, 4:22 p. m. - Stefan Castillo Unidigital: TaxPercent: 0
+TaxCode: "E"
+IsExempt: true
+22/7/2025, 4:22 p. m. - Stefan Castillo Unidigital: Exento
+22/7/2025, 4:22 p. m. - +58 412-5198501: Vale esto va en las lineas de la factura ocea en details?
+22/7/2025, 4:22 p. m. - +58 412-5198501: o afuera?
+22/7/2025, 4:23 p. m. - Stefan Castillo Unidigital: En los detalles
+23/7/2025, 11:10 a. m. - +58 412-5198501: Buenos dias
+23/7/2025, 11:11 a. m. - +58 412-5198501: <Multimedia omitido>
+23/7/2025, 11:11 a. m. - +58 412-5198501: mi usuario de API de nuevo sin permisos
+23/7/2025, 11:12 a. m. - Stefan Castillo Unidigital: Que credenciales estan utilizando?
+23/7/2025, 11:12 a. m. - Stefan Castillo Unidigital: Solo hay un usuario API
+23/7/2025, 11:12 a. m. - Stefan Castillo Unidigital: binaural@unidigital.global
+23/7/2025, 11:13 a. m. - Stefan Castillo Unidigital: Si estas intentando con tu correo gmail, no te dejará ingresar
+23/7/2025, 11:13 a. m. - +58 412-5198501: esas mismas
+23/7/2025, 11:14 a. m. - +58 412-5198501: listo
+23/7/2025, 11:14 a. m. - +58 412-5198501: parece ser que el hash 512
+23/7/2025, 11:14 a. m. - +58 412-5198501: cambio
+23/7/2025, 11:14 a. m. - +58 412-5198501: volvi a generar la pass y paso
+25/7/2025, 10:01 a. m. - +58 412-5198501: buenas el cuento de ayer esta resuelto
+25/7/2025, 10:01 a. m. - +58 412-5198501: pero de casualidad aparte de login
+25/7/2025, 10:01 a. m. - +58 412-5198501: hay un metodo que traiga el ultimo id de control usado?
+25/7/2025, 10:03 a. m. - +58 412-5198501: ya lo vi jaja sorry
+28/7/2025, 9:52 a. m. - +58 412-5198501: Buenos dias
+28/7/2025, 9:52 a. m. - +58 412-5198501: No se pueden crear notas de credito o debito
+28/7/2025, 9:53 a. m. - +58 412-5198501: con el strongID?
+28/7/2025, 9:53 a. m. - +58 412-5198501: pregunto porque
+28/7/2025, 9:55 a. m. - Stefan Castillo Unidigital: Buenos dias
+28/7/2025, 9:55 a. m. - Stefan Castillo Unidigital: Si se pueden crear Notas de Crédito y Débito con el SerieStrongID
+28/7/2025, 9:56 a. m. - Stefan Castillo Unidigital: Porque la pregunta?
+28/7/2025, 9:56 a. m. - +58 412-5198501: Es que ya te muestro
+28/7/2025, 9:56 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 9:56 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 9:56 a. m. - +58 412-5198501: esta raro
+28/7/2025, 9:57 a. m. - +58 412-5198501: estoy haciendo bien
+28/7/2025, 9:57 a. m. - +58 412-5198501: ?
+28/7/2025, 9:58 a. m. - Stefan Castillo Unidigital: Ese error es porque en las Notas de Crédito y Débito se debe enviar una propiedad llamada "AffectedDocumentNumber" donde hace referencia a la factura que estás afectando con esa Nota.
+
+NOTA: Sería enviar el numero de la factura a afectar, tiene que ser de la misma serie y además tiene que existir en Unidigital
+28/7/2025, 9:59 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 9:59 a. m. - +58 412-5198501: esa propiedad si se la mando
+28/7/2025, 9:59 a. m. - +58 412-5198501: siempre y cuando el documento no sea FA ocea factura
+28/7/2025, 9:59 a. m. - +58 412-5198501: por eso pregunto
+28/7/2025, 9:59 a. m. - +58 412-5198501: pero lo de la serie
+28/7/2025, 9:59 a. m. - +58 412-5198501: hey
+28/7/2025, 9:59 a. m. - +58 412-5198501: dejame ver
+28/7/2025, 9:59 a. m. - Stefan Castillo Unidigital: Numero de Documento, no Numero de Control
+28/7/2025, 10:00 a. m. - Stefan Castillo Unidigital: Pendiente con esas dos definiciones
+28/7/2025, 10:00 a. m. - +58 412-5198501: ooooh
+28/7/2025, 10:01 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 10:03 a. m. - +58 412-5198501: vale, gracias stefan, disculpa es que siendo sincero la api es un poco dificil de manjear para mi
+28/7/2025, 10:04 a. m. - Stefan Castillo Unidigital: Seria el que tu envias en "Number"
+28/7/2025, 10:05 a. m. - Stefan Castillo Unidigital: Que es lo que se te hace dificil de entender en la documentación?
+Uno de nuestros objetivos es hacer la integración lo más amigable posible, sin interferencias de nuestra parte
+28/7/2025, 10:05 a. m. - Stefan Castillo Unidigital: Sería de ayuda que nos dijeras los puntos que crees que tienen dificultad para poder revisarlos
+28/7/2025, 10:06 a. m. - +58 412-5198501: hmm creo que los correlativos
+28/7/2025, 10:06 a. m. - +58 412-5198501: porque puse el number y ahora me da error porque el numero de control de la nota de credito creo que no deberia ser ese
+28/7/2025, 10:07 a. m. - Stefan Castillo Unidigital: Muestrame el request que estás intentado enviar para solucionarlo aqui
+28/7/2025, 10:09 a. m. - +58 412-5198501: Voy, vi que ahora es solo que mando el control number igual que el number del documento al que quiero hacer referencia
+28/7/2025, 10:09 a. m. - +58 412-5198501: ocea no autoincremento
+28/7/2025, 10:09 a. m. - +58 412-5198501: ya lo veras
+28/7/2025, 10:10 a. m. - +58 412-5198501: te lo enviare en un txt
+28/7/2025, 10:10 a. m. - Stefan Castillo Unidigital: Ok
+28/7/2025, 10:11 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 10:14 a. m. - +58 412-5198501: listo
+28/7/2025, 10:14 a. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 10:14 a. m. - +58 412-5198501: voy por las debito
+28/7/2025, 10:15 a. m. - Stefan Castillo Unidigital: Perfecto entonces
+28/7/2025, 10:16 a. m. - +58 412-5198501: Si, se supone que con las de débito es lo mismo
+28/7/2025, 10:16 a. m. - +58 412-5198501: No?
+28/7/2025, 1:29 p. m. - +58 412-5198501: vale listo
+28/7/2025, 3:57 p. m. - +58 412-5198501: Otra cosa hay manera de obtener el ultimo documento creado, pero que solo sea una factura?
+28/7/2025, 4:04 p. m. - Stefan Castillo Unidigital: Con este endpoint puedes hacer eso:
+
+https://docs.unidigital.global/#269af52b-a2f2-49d8-8f8c-6b45bc4f8878
+28/7/2025, 4:05 p. m. - +58 412-5198501: el problema con ese endpoint es que veo que trae el ultimo ultimo documento, no distingue si es factura
+28/7/2025, 4:05 p. m. - +58 412-5198501: o nota de credito o debito
+28/7/2025, 4:06 p. m. - Stefan Castillo Unidigital: Si distingue, en los parametros puedes pasarle a que serie y a que tipo
+28/7/2025, 4:06 p. m. - Stefan Castillo Unidigital: <Multimedia omitido>
+28/7/2025, 4:18 p. m. - +58 412-5198501: Vale, serie es obligatorio?, y tienes una peticion de ese tipo como ejemplo en python?
+28/7/2025, 4:19 p. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 4:19 p. m. - +58 412-5198501: e igual me sigue trayendo las notas de credito
+28/7/2025, 4:23 p. m. - Stefan Castillo Unidigital: Hace falta la serie porque el correlativo de documentos es por serie
+28/7/2025, 4:27 p. m. - +58 412-5198501: Vale le puse la serie que estoy manejando de prueba
+28/7/2025, 4:27 p. m. - +58 412-5198501: Se eliminó este mensaje.
+28/7/2025, 4:27 p. m. - +58 412-5198501: que es 0
+28/7/2025, 4:27 p. m. - +58 412-5198501: y sigue trayendo las notas en ves de las facturas
+28/7/2025, 4:27 p. m. - +58 412-5198501: creo que ese payload no va asi
+28/7/2025, 4:28 p. m. - Carlos Salazar CLSI: prueba en postman primero y comparte el request aca
+28/7/2025, 4:31 p. m. - +58 412-5198501: {
+    "result": {
+        "strongId": "c0682f4c-572f-4886-99d4-02e992db6fef",
+        "codeName": "ND",
+        "serie": "0",
+        "number": 8,
+        "fiscalRegistry": "307636297",
+        "name": "MDS Telecom",
+        "emissionDate": "2025-07-28T00:00:00",
+        "currency": "USD",
+        "exemptAmount": 0.000000,
+        "taxBase": 30.000000,
+        "taxBaseReduced": 0.000000,
+        "taxAmount": 4.800000,
+        "total": 34.800000,
+        "igtfBaseAmount": 0.000000,
+        "igtfAmount": 0.000000,
+        "grandTotal": 34.800000,
+        "controlNumber": 9
+    },
+    "information": [],
+    "success": [],
+    "hasErrors": false
+}
+28/7/2025, 4:31 p. m. - +58 412-5198501: listo esto es el response
+28/7/2025, 4:31 p. m. - +58 412-5198501: {"Type":"FA", "Serie": 0 }
+28/7/2025, 4:31 p. m. - +58 412-5198501: este mi request
+28/7/2025, 4:31 p. m. - +58 412-5198501: o payload
+28/7/2025, 4:32 p. m. - Stefan Castillo Unidigital: Estás poniendo literalmente "0"?
+28/7/2025, 4:32 p. m. - +58 412-5198501: si
+28/7/2025, 4:32 p. m. - +58 412-5198501: 0
+28/7/2025, 4:32 p. m. - +58 412-5198501: integer
+28/7/2025, 4:33 p. m. - Stefan Castillo Unidigital: Hermanazo,
+
+Aquí en la documentación te estoy especificando que es el GUID de la serie
+28/7/2025, 4:33 p. m. - Stefan Castillo Unidigital: Intenta con el GUID y nos dices
+28/7/2025, 4:33 p. m. - +58 412-5198501: ues
+28/7/2025, 4:33 p. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 4:33 p. m. - +58 412-5198501: por eso el 0
+28/7/2025, 4:33 p. m. - +58 412-5198501: cuando entro al documento no veo mas nada, solo el strong id
+28/7/2025, 4:35 p. m. - Stefan Castillo Unidigital: Está es una imagen de la documentación
+28/7/2025, 4:36 p. m. - Stefan Castillo Unidigital: Ese GUID de la serie es el mismo que utilizas para enviar el request
+28/7/2025, 4:36 p. m. - +58 412-5198501: ah, strong_serie_id
+28/7/2025, 4:37 p. m. - Stefan Castillo Unidigital: Si, ese
+28/7/2025, 4:38 p. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 4:39 p. m. - +58 412-5198501: hmmm
+28/7/2025, 4:39 p. m. - +58 412-5198501: a ver
+28/7/2025, 4:39 p. m. - +58 412-5198501: tienes alguna peticion de ejemplo? aparte de la documentacion?
+28/7/2025, 4:39 p. m. - +58 412-5198501: es que necesito esto para crear las facturas con el correlativo que se autoasigne
+28/7/2025, 4:40 p. m. - Stefan Castillo Unidigital: Déjame verificar esto
+28/7/2025, 4:41 p. m. - +58 412-5198501: <Multimedia omitido>
+28/7/2025, 4:41 p. m. - +58 412-5198501: pero tienes que enviarselo como params
+28/7/2025, 4:41 p. m. - +58 412-5198501: bueno si lo dice
+28/7/2025, 4:41 p. m. - +58 412-5198501: pero no especifica
+28/7/2025, 4:41 p. m. - +58 412-5198501: pense que era json
+28/7/2025, 4:43 p. m. - +58 412-5198501: y listo {'result': 'd7a516f5-d2ba-433a-a50e-5bedfd1f9563', 'information': ['Documento creado y aprobado satisfactoriamente'], 'success': [], 'hasErrors': False}
+28/7/2025, 4:43 p. m. - +58 412-5198501: vale
+29/7/2025, 10:47 a. m. - +58 412-5198501: Buenos dias
+29/7/2025, 10:47 a. m. - +58 412-5198501: me pueden ayudar con este error Analizando los montos del documento 10, la base imponible 16% (TaxBase = 28.0 USD) y la suma de los items gravados 16% (10.0 USD) no coinciden
+29/7/2025, 10:47 a. m. - +58 412-5198501: que es la suma de los items agravados
+29/7/2025, 10:47 a. m. - +58 412-5198501: la suma del descuento de cada item?
+29/7/2025, 10:47 a. m. - Stefan Castillo Unidigital: Buenos dias
+29/7/2025, 10:48 a. m. - Stefan Castillo Unidigital: No, la suma de los items gravados, es la suma de todas las bases imponibles de los items con alicuota general (16%)
+29/7/2025, 10:48 a. m. - Stefan Castillo Unidigital: Es decir, que si hay dos productos con base imponible 10VES, entonces TaxBase sería 20, que es la suma
+29/7/2025, 10:53 a. m. - +58 412-5198501: aaa entonces taxBase no coincide con la suma de todo los items
+29/7/2025, 10:53 a. m. - +58 412-5198501: gravados con alicuota general
+29/7/2025, 10:53 a. m. - +58 412-5198501: ese es el error?
+29/7/2025, 10:54 a. m. - Stefan Castillo Unidigital: Tiene que ser la suma de todos los item del 16%
+29/7/2025, 10:55 a. m. - +58 412-5198501: te puedo pasar el payload
+29/7/2025, 10:55 a. m. - +58 412-5198501: para que revises?
+29/7/2025, 10:59 a. m. - Stefan Castillo Unidigital: Si
+29/7/2025, 11:03 a. m. - +58 412-5198501: listo
+29/7/2025, 11:03 a. m. - +58 412-5198501: <Multimedia omitido>
+29/7/2025, 11:04 a. m. - +58 412-5198501: la respuesta es: {'result': None, 'errors': [{'internalPosition': 1, 'documentType': 'FA', 'number': 10, 'fiscalRegistry': '307636297', 'name': 'MDS Telecom', 'emissionDateAndTime': '2025-07-29T00:00:00', 'address': 'MDS Telecom\nAv. Segunda de Montecristo, Quinta Lourdes, sin Numero, Urbanizacion Monte Cristo\nr44545r\nCaracas DC 1071\nVenezuela', 'currency': 'USD', 'errors': [{'errorType': 'BusinessRule', 'whatIsEval': 'TotalsMustCoincideWithDetails', 'errorMessage': 'Analizando los montos del documento 10, la base imponible 16% (TaxBase = 28.0 USD) y la suma de los items gravados 16% (10.0 USD) no coinciden'}], 'message': '[Error] BusinessRule TotalsMustCoincideWithDetails Analizando los montos del documento 10, la base imponible 16% (TaxBase = 28.0 USD) y la suma de los items gravados 16% (10.0 USD) no coinciden\n', 'code': '000', 'extra': '', 'batch': 'a518badc-6b66-4281-ac4e-3ee8e5d253c4'}], 'information': [], 'success': [], 'hasErrors': True} 
+ este es el objeto de error
+29/7/2025, 11:07 a. m. - Stefan Castillo Unidigital: Por alguna razón estás enviando taxPercent y taxCode asi en miniscula
+29/7/2025, 11:07 a. m. - Stefan Castillo Unidigital: Pero las demás la envias en Mayuscula
+29/7/2025, 11:07 a. m. - Stefan Castillo Unidigital: TaxAmount, TaxBase
+29/7/2025, 11:08 a. m. - Stefan Castillo Unidigital: Aunque, no tendria nada que ver
+29/7/2025, 11:08 a. m. - +58 412-5198501: okay
+29/7/2025, 11:08 a. m. - Stefan Castillo Unidigital: Por alguna razón estás diciendo que TaxBase en 28USD cuando en realidad en el Item sale 10USD
+29/7/2025, 11:09 a. m. - Stefan Castillo Unidigital: Es decir, el Item total vale 11.6 con IVA pero en TaxBase estas diciendo que vale 28USD
+29/7/2025, 11:09 a. m. - Stefan Castillo Unidigital: Verifica los montos y sumatorias
+29/7/2025, 11:10 a. m. - Stefan Castillo Unidigital: Hay algo que estás haciendo incorrecto
+29/7/2025, 11:11 a. m. - +58 412-5198501: Vale
+29/7/2025, 11:26 a. m. - +58 412-5198501: el 28
+29/7/2025, 11:26 a. m. - +58 412-5198501: <Multimedia omitido>
+29/7/2025, 11:26 a. m. - +58 412-5198501: es el descuento
+29/7/2025, 11:27 a. m. - +58 412-5198501: con impuestos
+29/7/2025, 11:30 a. m. - Stefan Castillo Unidigital: Claro pero, en el JSON que me pasaste, no hay ni descuentos y pusiste el valor del producto mal
+29/7/2025, 11:32 a. m. - Stefan Castillo Unidigital: Porque aqui dice 30% y en el JSON enviaste 30USD
+29/7/2025, 11:32 a. m. - Stefan Castillo Unidigital: Alla ustedes manejan descuento con porcentaje pero, nosotros recibimos el monto del descuento
+29/7/2025, 11:32 a. m. - +58 412-5198501: si, tienes razon hay algo raro con mi funcion que calcula los impuestos
+29/7/2025, 11:33 a. m. - Stefan Castillo Unidigital: Si, el descuento deñl 30% de 40USD seria 12USD
+29/7/2025, 11:42 a. m. - +58 412-5198501: ten este si
+29/7/2025, 11:42 a. m. - +58 412-5198501: <Multimedia omitido>
+29/7/2025, 2:46 p. m. - +58 424-5690853: Buenas tardes!! Una pregunta sobre su funcionalidad, al generar la factura digital vemos que podemos visualizarla en el entorno de prueba pero que no está llegando al correo. 
+La factura digital llega al correo en qué momento? Solo llega cuando estemos en entorno de producción?
+29/7/2025, 3:00 p. m. - Stefan Castillo Unidigital: Buenas tardes @⁨~Yuliana González⁩ , actualmente tenemos desactivada el envío de correo en QA pero, de requerir que se haga, podemos activarla para ustedes
+29/7/2025, 3:03 p. m. - +58 424-5690853: Okkk!! Si por favor, quisiéramos ver el tiempo de llegada de la factura al correo
+29/7/2025, 3:06 p. m. - Stefan Castillo Unidigital: En proceso
+29/7/2025, 3:25 p. m. - +58 424-5690853: Muchas gracias!!
+30/7/2025, 10:55 a. m. - +58 412-5198501: Buenos dias
+30/7/2025, 10:55 a. m. - +58 412-5198501: GrandTotal (63.44 USD) no coincide con la suma del Total, IGFT y Propina (Total + IGFTAmount + Tip = 87.440000000000005 USD)
+30/7/2025, 10:55 a. m. - +58 412-5198501: no estoy creando facturas de propina
+30/7/2025, 10:55 a. m. - +58 412-5198501: pero igual me busca a tomarlas en cuenta
+30/7/2025, 10:57 a. m. - Stefan Castillo Unidigital: Buenos dias
+30/7/2025, 10:57 a. m. - Stefan Castillo Unidigital: Pasa el JSON que tratas de enviar
+30/7/2025, 10:58 a. m. - Stefan Castillo Unidigital: Y si no tienes propina no importa, solo no le pares a esa propiedad
+30/7/2025, 11:00 a. m. - +58 412-5198501: <Multimedia omitido>
+30/7/2025, 11:01 a. m. - +58 412-5198501: Si, no se la estoy pasando en ningun lado del payload
+30/7/2025, 11:01 a. m. - +58 412-5198501: es lo raro
+30/7/2025, 11:02 a. m. - Stefan Castillo Unidigital: Es que si no se la pasas, el sistema le pone "0,00", es decir, ese no es el problema
+30/7/2025, 11:02 a. m. - Stefan Castillo Unidigital: Ya te digo
+30/7/2025, 11:18 a. m. - Stefan Castillo Unidigital: @⁨~Ivan⁩ Tienes dos errores, estás facturando un item exento pero tienes la propiedad "IsExempt" en *false* cuando deberia ser *true*, además que en TaxBase dices que es 58 pero la suma de todos las bases imponibles de los items del 16% es 34, y además el exento es 24, no 58USD
+30/7/2025, 11:24 a. m. - +58 412-5198501: Perfecto
+30/7/2025, 11:24 a. m. - +58 412-5198501: Gracias
+31/7/2025, 9:37 a. m. - +58 412-5198501: Buenos dias
+31/7/2025, 9:37 a. m. - +58 412-5198501: Espero se encuentren bien
+31/7/2025, 9:37 a. m. - +58 412-5198501: escribo para preguntar como es cuando la base es bolivares para pasar las facturas?
+31/7/2025, 9:37 a. m. - +58 412-5198501: ?
+31/7/2025, 9:37 a. m. - Stefan Castillo Unidigital: Buenos dias Ivan
+31/7/2025, 9:37 a. m. - Stefan Castillo Unidigital: Como asi?
+31/7/2025, 9:38 a. m. - +58 412-5198501: <Multimedia omitido>
+31/7/2025, 9:38 a. m. - Stefan Castillo Unidigital: Cuál es tu duda?
+31/7/2025, 9:40 a. m. - +58 412-5198501: tengo el sistema en base bolivares
+31/7/2025, 9:41 a. m. - +58 412-5198501: y quiero que lo que llegue se cree en tanto en dolares como bolivares
+31/7/2025, 9:45 a. m. - Stefan Castillo Unidigital: Disculpa Ivan, sigo sin entender
+Cuál es la duda en general o que es lo que quieres lograr hacer?
+31/7/2025, 9:45 a. m. - Stefan Castillo Unidigital: Para poder entenderte mejor
+31/7/2025, 9:49 a. m. - +58 412-5198501: No disculpa, fue mi error, es algo de odoo
+31/7/2025, 9:49 a. m. - +58 412-5198501: con respecto a las tasas de cambio
+31/7/2025, 9:51 a. m. - Stefan Castillo Unidigital: Esta bien, atentos
+1/8/2025, 12:29 p. m. - +58 424-5690853: Buen día, buen provecho!! 
+
+Estoy haciendo pruebas y aún no me llegan los correos. Quisiera saber si activaron esa opción para el ambiente QA que estamos utilizando. Gracias!
+1/8/2025, 1:19 p. m. - Stefan Castillo Unidigital: Buenas tardes, validando
+1/8/2025, 3:10 p. m. - Stefan Castillo Unidigital: Correos enviados
+1/8/2025, 4:04 p. m. - +58 424-5690853: Listo!! Gracias
+1/8/2025, 4:06 p. m. - +58 424-5690853: <Multimedia omitido>
+1/8/2025, 4:42 p. m. - Stefan Castillo Unidigital: El -1 hace referencia a que el documento todavía no está asignado sino aprobado.
+
+ Es más, al lado derecho te dice "Aprobado"
+1/8/2025, 4:42 p. m. - Stefan Castillo Unidigital: Y las series tienes que decirnoslo en un correo para poder crearlas
+2/8/2025, 12:05 p. m. - +58 412-5198501: Buenas tardes
+2/8/2025, 12:05 p. m. - +58 412-5198501: las facturas se pueden crear en bolivares
+2/8/2025, 12:06 p. m. - +58 412-5198501: o siempre saldran asi
+2/8/2025, 1:05 p. m. - Carlos Salazar CLSI: las facturas pueden ser:
+
+en bolivares con conversion a dolares
+en dolares con conversion a bolivares
+
+en bolivares con conversion a "cualquier moneda"
+en "cualquier moneda" con conversion a bolivares
+
+siempre que:
+1. Envies la conversion a bolivares porque es la moneda de curso legal.
+2. Utilices la tasa de cambio oficial para el momento de la emision del documento.
+4/8/2025, 12:08 p. m. - +58 412-5198501: Buenas tardes
+4/8/2025, 12:08 p. m. - +58 412-5198501: buen provecho
+4/8/2025, 12:09 p. m. - +58 412-5198501: el numero de control o de documento, veo que tienen cierto comportamiento justo al momento de que la factura se asigne
+4/8/2025, 12:09 p. m. - +58 412-5198501: quiero saber mas que todo, que condiciones deben cumplirse por su parte para que una factura sea aceptada?
+4/8/2025, 3:12 p. m. - +58 412-5198501: estoy viendo que al pasar el monto igtf, se activa el calculo de propinas, pero nosotros pregunte el otro dia
+4/8/2025, 3:12 p. m. - +58 412-5198501: no trabajamos con propinas
+4/8/2025, 3:20 p. m. - +58 424-5690853: Hola, buenas tardes!! Con respecto a las *series*, en qué parte de la factura se verá esa información al digitalizarla?
+4/8/2025, 3:20 p. m. - Stefan Castillo Unidigital: Abajo del número de documento
+4/8/2025, 3:25 p. m. - +58 424-5690853: Gracias
+4/8/2025, 3:30 p. m. - +58 424-5690853: Nos pueden ayudar con esto porfa
+4/8/2025, 3:34 p. m. - Stefan Castillo Unidigital: Si, ya le contesto
+5/8/2025, 8:47 a. m. - +58 424-5690853: Buenos días!! Feliz martes. 
+
+Quisiera preguntarles si uds desde unidigital manejan lotes de nro de control por series, en caso de que no, como lo manejan? Y, cómo se haría para mandar la información desde odoo (la serie que coloquemos) hacia unidigital.
+
+Saludos.
+5/8/2025, 9:23 a. m. - Yorman Rodríguez: Buenos días, unidigital crea talonarios electrónicos  por serie fijado a su modelo de negocio, en ellos están los números de control que se le asigna a cada documento por serie, haciéndolo un documento fiscal.
+5/8/2025, 9:26 a. m. - Yorman Rodríguez: unidigital crea también las series y en el login se informa el strongId de cada serie a utilizar por el cliente... este strongId es único por cada serie y de allí lo pueden tomar para incluirlo en Odoo
+5/8/2025, 9:36 a. m. - +58 412-5198501: Vale, eso lo sabemos porque desarrolle el servicio en base a ese id unico de serie
+5/8/2025, 9:36 a. m. - +58 412-5198501: pero nuestra consulta es...como hacemos para sincronizar esto
+5/8/2025, 9:37 a. m. - +58 412-5198501: <Multimedia omitido>
+5/8/2025, 9:37 a. m. - +58 412-5198501: y que no se vean tantos numeros de control, es decir tener una serie mas personalizada
+5/8/2025, 9:40 a. m. - Carlos Salazar CLSI: No entiendo bien que necesitas
+5/8/2025, 9:42 a. m. - Carlos Salazar CLSI: Danos un poco mas de detalle de lo que tienes en mente
+5/8/2025, 9:46 a. m. - +58 412-5198501: <Multimedia omitido>
+5/8/2025, 9:46 a. m. - +58 412-5198501: <Multimedia omitido>
+5/8/2025, 9:48 a. m. - Carlos Salazar CLSI: Que significa "SER-0/2025/0043"?
+5/8/2025, 9:49 a. m. - +58 412-5198501: Serie / year de la emision / numero de control
+5/8/2025, 9:49 a. m. - +58 412-5198501: asi
+5/8/2025, 9:49 a. m. - Carlos Salazar CLSI: y ese dato quieres enviarlo a Unidigital?
+5/8/2025, 9:57 a. m. - +58 412-5198501: algo asi, queremos que el numero de control y el documento siempre sean iguales
+5/8/2025, 9:57 a. m. - +58 412-5198501: y que se respete la secuencia entre ambos sistemas
+5/8/2025, 9:58 a. m. - Carlos Salazar CLSI: Veo muy dificil que eso se pueda lograr
+5/8/2025, 9:58 a. m. - Carlos Salazar CLSI: El numero de documento es en la mayoria de los casos "Generado" por el Emisor
+
+El numero de control es siempre "generado" por la Imprenta
+5/8/2025, 10:00 a. m. - Carlos Salazar CLSI: Si envias
+
+Factura Numero 1
+Nota de Credito Numero 1
+Nota de Debito Numero 1
+
+Nosotros usaremos
+Numero de Control 1 
+Numero de Control 2
+Numero de Control 3
+
+Quizas en un principio de toda empresa, existe una ilusion donde el numero de factura y el numero de control van iguales..
+
+pero eso no dura mucho, apenas salga la primera nota de credito o debito se rompe eso
+
+Y si es una empresa con series, mucho menos existe esa correlatividad
+5/8/2025, 10:45 a. m. - +58 412-5198501: Vale comprendido
+5/8/2025, 10:45 a. m. - +58 412-5198501: otra cosa "Analizando los totales del documento 67, el GrandTotal (5497.65 VES) no coincide con la suma del Total, IGFT y Propina (Total + IGFTAmount + Tip = 5662.5795 VES)" necesito saber como sacar la propina
+5/8/2025, 10:45 a. m. - +58 412-5198501: o que es la propina
+5/8/2025, 10:46 a. m. - +58 412-5198501: porque nuestro sistema no lo maneja en facturacion solo en punto de venta
+5/8/2025, 10:46 a. m. - +58 412-5198501: esto sucede al calcular el IGFT
+5/8/2025, 10:46 a. m. - Carlos Salazar CLSI: Como no usas propina para el sistema la propina vale 0, solo que te muestra ese mensaje porque es parte de la formula
+5/8/2025, 10:47 a. m. - +58 412-5198501: Si, pero la agrego como 0 y ya?
+5/8/2025, 10:47 a. m. - +58 412-5198501: Para que la tome en cuenta?
+5/8/2025, 10:47 a. m. - Carlos Salazar CLSI: o no lo envies!
+5/8/2025, 10:47 a. m. - +58 412-5198501: No lo hago pero igual me la.pide
+5/8/2025, 10:47 a. m. - Carlos Salazar CLSI: es decir, si usas propina enviala, sino no la envies
+5/8/2025, 10:47 a. m. - +58 412-5198501: Ese es el problema
+5/8/2025, 10:47 a. m. - Carlos Salazar CLSI: te la pide?
+5/8/2025, 10:47 a. m. - Carlos Salazar CLSI: como asi?
+5/8/2025, 10:48 a. m. - +58 412-5198501: .
+5/8/2025, 10:48 a. m. - +58 412-5198501: esto sucede al calcular los montos de IGTF
+5/8/2025, 10:49 a. m. - Carlos Salazar CLSI: comparte tu request
+5/8/2025, 10:52 a. m. - +58 412-5198501: este es mi payload para el request
+5/8/2025, 10:52 a. m. - +58 412-5198501: <Multimedia omitido>
+5/8/2025, 11:01 a. m. - Carlos Salazar CLSI: <Multimedia omitido>
+5/8/2025, 11:01 a. m. - Carlos Salazar CLSI: Analizando los totales del documento 67, el GrandTotal (5497.65 VES) no coincide con la suma del Total, IGFT y Propina (Total + IGFTAmount + Tip = 5662.5795 VES)" necesito saber como sacar la propina
+5/8/2025, 11:01 a. m. - Carlos Salazar CLSI: Veamos el mensaje
+5/8/2025, 11:02 a. m. - Carlos Salazar CLSI: GrandTotal no coincide con la suma de Total, IGTF y Propina
+
+y te dice al lado la formula
+
+GrandTotal = Total + IGTFAmount + Tip
+5/8/2025, 11:02 a. m. - Carlos Salazar CLSI: En tu caso 
+
+GrandTotal = Total (5497.65) + IGFTAmount (164.9295) + Tip (0)
+5/8/2025, 11:03 a. m. - Carlos Salazar CLSI: Si sigues esos pasos "deberia" pasar
+5/8/2025, 11:05 a. m. - +58 412-5198501: ocea, colocar el tip a 0
+5/8/2025, 11:06 a. m. - Carlos Salazar CLSI: el rollo es que no estas sumando el igtf
+5/8/2025, 11:14 a. m. - +58 412-5198501: Vale vale
+5/8/2025, 11:14 a. m. - +58 412-5198501: reviso
+5/8/2025, 12:00 p. m. - +58 412-5198501: listo
+5/8/2025, 12:00 p. m. - +58 412-5198501: ahora veo que los pagos no se estan cargando
+5/8/2025, 12:02 p. m. - Carlos Salazar CLSI: como asi?
+5/8/2025, 12:05 p. m. - +58 412-5198501: estoy cargando los pagos pero al ver el documento no se mira
+5/8/2025, 12:13 p. m. - Carlos Salazar CLSI: ah ok! ya puede ser un tema de plantilla @⁨Stefan Castillo Unidigital⁩
+5/8/2025, 12:33 p. m. - Stefan Castillo Unidigital: Voy
+5/8/2025, 1:53 p. m. - +58 412-5198501: Vale me avisan para probar de nuevo
+5/8/2025, 1:59 p. m. - Stefan Castillo Unidigital: Puede visualizar nuevamente las facturas
+7/8/2025, 11:04 a. m. - +58 412-5198501: buenos dias
+7/8/2025, 11:04 a. m. - +58 412-5198501: <Multimedia omitido>
+7/8/2025, 11:05 a. m. - +58 412-5198501: como mando a facturar facturas con series especificas?
+7/8/2025, 11:06 a. m. - Stefan Castillo Unidigital: Buenos dias
+7/8/2025, 11:06 a. m. - Stefan Castillo Unidigital: En la respuesta del Login te saldrán todos los StrongId de las series
+7/8/2025, 11:07 a. m. - Stefan Castillo Unidigital: Solo agarra otro StrongId y puedes comenzar a facturar con esa
+7/8/2025, 11:07 a. m. - Stefan Castillo Unidigital: Es un Array con un objecto adentro
+7/8/2025, 11:15 a. m. - +58 412-5198501: ah listo
+7/8/2025, 11:15 a. m. - +58 412-5198501: gracias gracias
+8/8/2025, 2:37 p. m. - +58 412-5198501: Buenas tardes
+8/8/2025, 2:37 p. m. - +58 412-5198501: necesitamos que el numeero que se refleja en las facturas para imprimir el numero de control
+8/8/2025, 2:37 p. m. - +58 412-5198501: se actualize
+8/8/2025, 2:37 p. m. - +58 412-5198501: o venga con todos esos 0 para odoo
+8/8/2025, 2:37 p. m. - +58 412-5198501: pueden hacer algun cambio
+8/8/2025, 2:38 p. m. - +58 412-5198501: ?
+8/8/2025, 2:38 p. m. - Carlos Salazar CLSI: Hola
+8/8/2025, 2:38 p. m. - Carlos Salazar CLSI: no entiendo mucho la idea, si pudieras explicarte un poco mas
+8/8/2025, 2:39 p. m. - +58 412-5198501: <Multimedia omitido>
+8/8/2025, 2:40 p. m. - +58 412-5198501: <Multimedia omitido>
+8/8/2025, 2:54 p. m. - Carlos Salazar CLSI: Ivan de nuestro lado es un entero, y es formateado para efectos visuales, por que quisieras almacenar el valor formateado ?
+8/8/2025, 2:56 p. m. - +58 412-5198501: @⁨~Yuliana González⁩ ahí les explica
+8/8/2025, 3:01 p. m. - +58 424-5690853: Hola Carlos! Espero estés bien. Nosotros debemos llevar un control de secuencias en Odoo, para esto es necesario tener el mismo nro de documento y nro de control que se lleva en unidigital. Hemos logrado emparejar el nro de documento que Uds generan con el nosotros, para el nro de control necesitamos lo mismo. Actualmente logramos traernos solo los últimos 4 dígitos del nro de control pero, para que el libro de ventas en Odoo esté bien en secuencias, es necesario traernos el nro completo, incluyendo los ceros y al momento en que el cliente necesite declarar o algo, ese libro vaya igual en secuencias con lo generado en unidigital.
+8/8/2025, 3:06 p. m. - Carlos Salazar CLSI: La verdad no entiendo mucho el problema que tienen
+8/8/2025, 3:07 p. m. - Carlos Salazar CLSI: Cuando dices que solo los ultimos 4 digitos?
+8/8/2025, 3:07 p. m. - +58 424-5690853: Ya te muestro
+8/8/2025, 3:07 p. m. - +58 412-5198501: <Multimedia omitido>
+8/8/2025, 3:07 p. m. - +58 412-5198501: <Multimedia omitido>
+8/8/2025, 3:08 p. m. - +58 412-5198501: ya la funcion de sincronizacion la tenemos
+8/8/2025, 3:08 p. m. - +58 412-5198501: pero nos llega el entero
+8/8/2025, 3:08 p. m. - Carlos Salazar CLSI: el endpoint te retorna 15007
+8/8/2025, 3:08 p. m. - Carlos Salazar CLSI: Tu tendrias que hacerle el formato si es lo que quieres
+8/8/2025, 3:08 p. m. - +58 412-5198501: Vale, me confirmas esos 0 solo son de estilos?
+8/8/2025, 3:08 p. m. - +58 412-5198501: y ya?
+8/8/2025, 3:09 p. m. - Carlos Salazar CLSI: si,
+8/8/2025, 3:09 p. m. - +58 412-5198501: Vale
+8/8/2025, 3:20 p. m. - Carlos Salazar CLSI: De igual manera vamos a evaluarlo, por ahora tienes esa opcion
+8/8/2025, 3:20 p. m. - +58 412-5198501: Ahora tenemos otra duda
+8/8/2025, 3:20 p. m. - +58 424-5690853: Carlos una pregunta, donde puedo visualizar el desde-hasta de cada serie? Los nros de control entre los que se mueve cada serie. Hay forma de verlo desde el ambiente de prueba que tenemos con uds? 
+Ejemplo: serie A: desde 5000- hasta 10000
+8/8/2025, 3:20 p. m. - +58 412-5198501: Mi colega les explicara
+8/8/2025, 3:22 p. m. - +58 424-5690853: Nos damos cuenta que por ejemplo la serie A tipo 4 dígitos, la serie B y C ya tienen 5. Queremos saber esto para que Iván pueda darle la forma según se requiera.
+8/8/2025, 3:22 p. m. - Carlos Salazar CLSI: Tienen acceso al portal QA?
+8/8/2025, 3:23 p. m. - +58 424-5690853: Si
+8/8/2025, 3:43 p. m. - Carlos Salazar CLSI: el numero de control es unico e irrepetible, cada vez que a una serie le creas un talonario vas se crean esos numeros de control
+8/8/2025, 3:43 p. m. - Carlos Salazar CLSI: no es un tema de 4 o 5 digitos..
+8/8/2025, 3:44 p. m. - Carlos Salazar CLSI: el formato que tienes que hacer seria hasta 8 digitos rellenando con ceros a la izquierda
+14/8/2025, 11:11 a. m. - +58 412-5198501: <Multimedia omitido>
+22/8/2025, 9:06 a. m. - Stefan Castillo Unidigital: Buenos dias
+22/8/2025, 9:06 a. m. - Stefan Castillo Unidigital: @⁨~Ivan⁩ Que endpoint usas tu para obtener el Nro de COntrol?
+22/8/2025, 10:39 a. m. - +58 412-5198501: Buenos diss
+22/8/2025, 10:39 a. m. - +58 412-5198501: Días*
+22/8/2025, 10:40 a. m. - +58 412-5198501: Uso el lastDocument
+22/8/2025, 10:40 a. m. - +58 412-5198501: Paso la serie y el tipo de documento
+29/8/2025, 5:00 p. m. - +58 412-5198501: Buenas tardes la api
+29/8/2025, 5:00 p. m. - +58 412-5198501: Se encuentra caida
+29/8/2025, 5:28 p. m. - Stefan Castillo Unidigital: Buenas tardes, no
+29/8/2025, 5:28 p. m. - Stefan Castillo Unidigital: Que te regresa?
+29/8/2025, 5:32 p. m. - +58 412-5198501: Unidigital max request reached
+29/8/2025, 5:32 p. m. - +58 412-5198501: Pero ya funciona
+29/9/2025, 3:10 p. m. - +58 412-5198501: ['Error desconocido, comuníquese con el departamento de soporte', "The configured execution strategy 'SqlServerRetryingExecutionStrategy' does not support user-initiated transactions. Use the execution strategy returned by 'DbContext.Database.CreateExecutionStrategy()' to execute all the operations in the transaction as a retriable unit."]
+29/9/2025, 3:11 p. m. - +58 412-5198501: <Multimedia omitido>
+29/9/2025, 3:13 p. m. - +58 412-5198501: @⁨Stefan Castillo Unidigital⁩
+29/9/2025, 3:13 p. m. - Stefan Castillo Unidigital: Buenas tardes
+29/9/2025, 3:13 p. m. - Stefan Castillo Unidigital: Ya lo vamos a validar
+29/9/2025, 3:14 p. m. - Stefan Castillo Unidigital: Eso es intentando hacer que?
+29/9/2025, 3:17 p. m. - +58 424-5690853: Hola Stefan! Al momento de digitalizar
+29/9/2025, 3:17 p. m. - Stefan Castillo Unidigital: Ok, ya vamos a validar
+29/9/2025, 3:52 p. m. - +58 412-5198501: Vale...es que a las 4 presento y parece ser que el error es solo al digitalizar documentos
+29/9/2025, 4:31 p. m. - Stefan Castillo Unidigital: @⁨~Ivan⁩ vuelve a intentar
+9/10/2025, 10:46 a. m. - +58 424-5690853: Buenos días!! Espero estén bien… Quisiera saber si hay posibilidad de quitar el campo de tasa de cambio en la factura y del cuadro en el método de pago, para un cliente, ellos reciben solo pagos en bs y no quieren mostrar la tasa en la factura impresa. 
+
+Otra cosa, para método de pago como Zelle, vemos que no se encuentra en sus método de pago, como hacemos en caso de que un cliente requiera utilizar Zelle.
+9/10/2025, 2:34 p. m. - +58 424-5690853: Buenas tardes, necesito un ambiente de prueba de unidigital para el cliente de MDS. Que se requiere para tenerlo? De igual forma activarle el correo electrónico para que pueda ir haciendo sus pruebas y viendo cómo llega al correo. 
+Gracias.
+9/10/2025, 3:08 p. m. - Yorman Rodríguez: Buenas tardes @⁨~Yuliana González⁩  MDS tiene un ambiente QA para pruebas... requerimos es una lista de usuarios que ingresaran al portal para ver las pruebas que enviaran via API...  Nosotros después de esto, le enviaremos las credenciales de conexión... tanto de API como de portal....  puede enviar el correo a tecnologia@unidigital.global
+9/10/2025, 3:10 p. m. - +58 424-5690853: Ok, muchas gracias!!
+9/10/2025, 3:10 p. m. - +58 424-5690853: Qué información pueden darme respecto a esto?
+9/10/2025, 3:13 p. m. - Silvino Escalona Unidigital: Buenas tardes
+9/10/2025, 3:14 p. m. - Silvino Escalona Unidigital: Nosotros manejamos un formato estándar proporcionado por el SENIAT, donde se hace referencia a la tasa de cambio. Para evitar cualquier problema recomendamos mantener ese estándar
+9/10/2025, 3:16 p. m. - Silvino Escalona Unidigital: Sobre el método de pago, podemos configurarles metodos de pagos adicionales a los que manejamos nosotros
+9/10/2025, 3:16 p. m. - Silvino Escalona Unidigital: Tendrian que indicar el metodo de pago a traves de un codigo que manejemos ambas partes
+9/10/2025, 3:34 p. m. - +58 424-5690853: Si, queria estar segura de esto
+9/10/2025, 3:34 p. m. - +58 424-5690853: gracias
+10/10/2025, 8:53 a. m. - Yorman Rodríguez: Buenos días @⁨~Yuliana González⁩  como estás... ya fue creado el usuario en el ambiente QA... pero deberíamos pautar un meet de acercamiento a ustedes como nuevos integradores y informarle los cambios y las nuevas normas que ha sufrido la facturación digital....
+10/10/2025, 9:09 a. m. - +58 424-5690853: Buenos días!! Excelente, tienen ya planificado el día de la reunión?
+10/10/2025, 9:18 a. m. - Yorman Rodríguez: No... esperamos su disponibilidad
+10/10/2025, 9:19 a. m. - +58 424-5690853: Lunes 10am o a las 3pm
+10/10/2025, 9:23 a. m. - Yorman Rodríguez: a las 3 mejor....
+10/10/2025, 9:24 a. m. - +58 424-5690853: Ok!! Agendan uds o yo?
+10/10/2025, 9:25 a. m. - Yorman Rodríguez: egenda y nos envias la invitacion por mail.... porfa
+10/10/2025, 9:27 a. m. - +58 424-5690853: Ok
+10/10/2025, 9:30 a. m. - +58 424-5690853: A quienes incluyo en la reunión? Me puedes enviar los correos porfa
+10/10/2025, 9:52 a. m. - Yorman Rodríguez: Con copiar a tecnología... organizamos por aquí al equipo de IT
+14/10/2025, 4:06 p. m. - +58 424-5690853: Holaaaa, como están? Pregunta. Si el cliente solo va a facturar en bs, la factura puede mostrar solo esa moneda y en los totales no mostrar $?? O siempre se va a ver la moneda $?
+14/10/2025, 4:11 p. m. - Stefan Castillo Unidigital: Buenas tardes
+14/10/2025, 4:11 p. m. - Stefan Castillo Unidigital: Si se puede, la plantilla tiene la inteligencia que cuando envias Currency "VES" y ConversionCurrency "VES", esa columna de dolares se oculta y solo se muestra los bolivares
+17/10/2025, 4:29 p. m. - +58 424-5690853: Buenas tardes!! Una pregunta, si mando la factura completamente en Bs, hay posibilidad de que el campo de tasa de cambio no se vea en la factura digital?
+17/10/2025, 4:29 p. m. - Stefan Castillo Unidigital: Buenas tardes
+17/10/2025, 4:32 p. m. - Stefan Castillo Unidigital: Si se puede hacer esa modificación
+17/10/2025, 4:33 p. m. - +58 424-5690853: Lo hacen Uds o Ivan podría hacerlo? Es solo para cuando la factura se mande en bs, sin pagos en $
+17/10/2025, 4:33 p. m. - Stefan Castillo Unidigital: Nosotros tenemos que hacer la adecuacion
+17/10/2025, 4:34 p. m. - +58 424-5690853: Excelente!!
+17/10/2025, 4:34 p. m. - +58 424-5690853: Cuando podrían hacerla?
+17/10/2025, 4:38 p. m. - Stefan Castillo Unidigital: Ya vamos hacer las adecuaciones, yo le aviso cuando esten listo slos cambios
+17/10/2025, 4:39 p. m. - +58 424-5690853: Muchas gracias!! De igual en el cuadro pago que sale tasa
+17/10/2025, 4:39 p. m. - +58 424-5690853: Gracias
+20/10/2025, 8:55 a. m. - Stefan Castillo Unidigital: Buenos días
+20/10/2025, 8:56 a. m. - Stefan Castillo Unidigital: @⁨~Yuliana González⁩ en ambiente QA ya está el cambio de la tasa de cambio
+20/10/2025, 9:24 a. m. - +58 412-5198501: <Multimedia omitido>
+20/10/2025, 9:28 a. m. - Stefan Castillo Unidigital: Perfecto
+21/10/2025, 3:05 p. m. - +58 412-5198501: <Multimedia omitido>
+21/10/2025, 3:18 p. m. - Stefan Castillo Unidigital: Buenas tardes
+21/10/2025, 3:18 p. m. - Stefan Castillo Unidigital: La creación de las series corresponden solicitarlas en cliente como tal (MDS) al correo tecnologia@unidigital.global
+22/10/2025, 11:20 a. m. - +58 424-5690853: Buenos días! Enviado el correo para la solicitud de credenciales en el ambiente de prueba de MDS.
+22/10/2025, 11:23 a. m. - Stefan Castillo Unidigital: Buenos dias, ya estamos en eso
+22/10/2025, 11:27 a. m. - Yorman Rodríguez: Buenos días Sra. @⁨~Yuliana González⁩   recibido el correo... por favor los nombres de las personas asociadas a los correos que me envio...
+22/10/2025, 11:28 a. m. - Yorman Rodríguez: Solo en QA existen 3 series   0, B y C  la serie A no existe
+22/10/2025, 11:28 a. m. - +58 424-5690853: Yuliana González, Iván Rodriguez y Yohanna Reyes.
+22/10/2025, 11:33 a. m. - +58 424-5690853: No es posible cambiar el nombre de serie 0 por serie A? Ayer se intentó facturar por la serie 0 y apareció esto
+22/10/2025, 11:34 a. m. - +58 424-5690853: <Multimedia omitido>
+24/10/2025, 12:20 p. m. - +58 424-5690853: Buen dia, buen provecho!! Podrían darme respuesta de esto porfa
+24/10/2025, 12:21 p. m. - +58 424-5690853: Necesitamos facturar por la Serie A
+24/10/2025, 12:21 p. m. - Stefan Castillo Unidigital: Buenas tardes
+24/10/2025, 12:24 p. m. - Stefan Castillo Unidigital: Vuelva a intentar transmitir por la serie 0
+28/10/2025, 10:25 a. m. - +58 424-5690853: Buenos dias, espero esten biien!! El usuario de Alex en unidigital se encuentra bloqueado, podrian ayudarnos con eso por favor, haremos pruebas con la serie 0 a ver si pasan las facturas
+28/10/2025, 10:25 a. m. - +58 424-5690853: <Multimedia omitido>
+28/10/2025, 10:41 a. m. - Yorman Rodríguez: Buenos días,  este usuario no existe en el ambiente QA.. Solo están registrados 	
+rodriang62@gmail.com
+miguel@binauraldev.com
+28/10/2025, 10:45 a. m. - +58 424-5690853: Disculpen, se me olvidó mencionar, es el cliente de MDS.
+28/10/2025, 10:48 a. m. - Yorman Rodríguez: Ok... que intente nuevamente
+28/10/2025, 10:49 a. m. - +58 424-5690853: ok
+29/10/2025, 8:20 a. m. - +58 412-5198501: Buenos dias
+29/10/2025, 8:21 a. m. - +58 412-5198501: Espero se encuentren bien
+29/10/2025, 8:21 a. m. - +58 412-5198501: <Multimedia omitido>
+29/10/2025, 8:21 a. m. - +58 412-5198501: <Multimedia omitido>
+29/10/2025, 8:22 a. m. - +58 412-5198501: este error de parte de la api con las credenciales de MDS
+29/10/2025, 8:22 a. m. - +58 412-5198501: Dice {'result': None, 'errors': [{'code': '0000', 'message': 'Documento no encontrado', 'extra': ''}], 'information': [], 'success': [], 'hasErrors': True}
+29/10/2025, 8:23 a. m. - +58 412-5198501: esto simplemente al consultar el ultimo numero de control
+29/10/2025, 8:23 a. m. - +58 412-5198501: correspondiente a una serie
+29/10/2025, 8:23 a. m. - +58 412-5198501: en nuestro ambiente de QA (binaural), no pasa este error como tal, hace la busqueda normal del numero de control
+29/10/2025, 9:07 a. m. - Yorman Rodríguez: Buenos días, este error es a intentar enviar documentos???
+29/10/2025, 9:08 a. m. - +58 412-5198501: Nop, es al utilizar el buscador de ultimos numeros de control
+29/10/2025, 9:08 a. m. - Yorman Rodríguez: En que ambiente esta trabajando?
+29/10/2025, 9:08 a. m. - +58 412-5198501: asignados a documentos anteriores
+29/10/2025, 9:08 a. m. - +58 412-5198501: MDS
+29/10/2025, 9:09 a. m. - +58 412-5198501: es su ambiente
+29/10/2025, 9:09 a. m. - +58 412-5198501: el de nosotros de QA funciona normal
+29/10/2025, 9:09 a. m. - Yorman Rodríguez: ok MDS  QA o produccion
+29/10/2025, 9:10 a. m. - Yorman Rodríguez: Si es en el ambiente de pruebas QA de Unidigital... actualmente para la compañía MDS no tienen ningún documento transmitido... es por ello que no le retorna el último número de control
+29/10/2025, 9:41 a. m. - +58 412-5198501: Hmmm
+29/10/2025, 9:41 a. m. - +58 412-5198501: Vale..
+29/10/2025, 9:42 a. m. - +58 412-5198501: Pero por sugerencia deberían cambiar el mensaje de error
+29/10/2025, 9:43 a. m. - Yorman Rodríguez: Gracias será tomada en cuenta
+29/10/2025, 10:16 a. m. - +58 412-5198501: Si porque, bueno pregunto
+29/10/2025, 10:16 a. m. - +58 412-5198501: el codigo de error 0000
+29/10/2025, 10:16 a. m. - +58 412-5198501: corresponde unicamente a primera vez montando el ambiente?
+29/10/2025, 10:17 a. m. - +58 412-5198501: es decir documento 0?
+29/10/2025, 10:17 a. m. - +58 412-5198501: o siempre que no se encuentre un documento devolvera eso, creo que hay que aislar esos casos en particular si es el caso
+30/10/2025, 9:39 a. m. - +58 424-5690853: Hola buen día!! Como están? Recuerdan que hace días les pedí hacer esta modificación? Eso se hizo en nuestro ambiente QA de Binaural. Ya se probó y todo funcionó bien. 
+
+Lo vamos a necesitar para el cliente de MDS, esa misma funcionalidad, cuando se pase pagos en bs no se muestre nada en el campo de la tasa.
+3/11/2025, 2:37 p. m. - +58 424-5690853: Hola, como están? Qué respuesta me pueden dar sobre esto y sobre la serie 0, el cliente quiere hacer pruebas visualizando serie A.
+3/11/2025, 2:47 p. m. - Carlos Salazar CLSI: hola buenas tardes
+3/11/2025, 4:37 p. m. - +58 424-5690853: Buenas tardes
+3/11/2025, 4:38 p. m. - Carlos Salazar CLSI: Disculpen la demora, mañana ya tenemos el equipo con mayor disponibilidad para responder todas sus preguntas
+6/11/2025, 12:35 p. m. - +58 424-5690853: Buen dia
+6/11/2025, 12:38 p. m. - Carlos Salazar CLSI: Hola! @⁨~Yuliana González⁩
+6/11/2025, 12:42 p. m. - +58 424-5690853: Como están? Sigo esperando respuesta de lo que les he comentado hace días, adicional a eso, en caso de que el cliente quiera mostrar una segunda dirección en la factura, campo: dirección de entrega, como se procede? Que se necesita? Es un monto adicional que debe pagar el cliente para su plantilla o solo Uds lo agregan?
+6/11/2025, 12:43 p. m. - Carlos Salazar CLSI: Si la factura es enteramente en bolivares puede ocultarse la tasa de cambio
+6/11/2025, 12:44 p. m. - Carlos Salazar CLSI: Y hay un campo en la estructura del documento para la direccion de entrega
+6/11/2025, 12:44 p. m. - Carlos Salazar CLSI: ShippingAddress
+6/11/2025, 12:44 p. m. - Carlos Salazar CLSI: Se agrega a la plantilla y listo! no hay cobros adicionales por eso
+6/11/2025, 12:45 p. m. - +58 424-5690853: Ok, muchas gracias
+6/11/2025, 12:45 p. m. - +58 424-5690853: Si, así lo tenemos en el ambiente QA de nosotros pero en el de MDS no está aún ese cambio
+6/11/2025, 12:45 p. m. - Carlos Salazar CLSI: Vamos a revisarlo @⁨Yorman Rodríguez⁩
+28/11/2025, 10:25 a. m. - +58 424-5690853: Buenos dias, por favor, podrían ingresar al grupo este nro… Es de Daniela Gómez, gerente de producto.
+28/11/2025, 10:26 a. m. - +58 424-5690853: ‎Daniela Gomez Binaural.vcf (archivo adjunto)
+28/11/2025, 10:31 a. m. - Añadiste a Daniela Gomez Binaural.
+10/12/2025, 5:56 p. m. - +58 412-5198501: <Multimedia omitido>
+10/12/2025, 5:56 p. m. - +58 412-5198501: Pueden revisar la plantilla de mds veo que los campos se corrieron hacia la derecha
+10/12/2025, 5:56 p. m. - +58 412-5198501: y revise los montos y no veo que esten mal
+10/12/2025, 5:56 p. m. - +58 412-5198501: @⁨Carlos Salazar CLSI⁩ @⁨Yorman Rodríguez⁩
+10/12/2025, 5:58 p. m. - Yorman Rodríguez: Ya vamos a revisar
+10/12/2025, 5:59 p. m. - +58 412-5198501: por favor
+10/12/2025, 5:59 p. m. - +58 412-5198501: de una vez
+10/12/2025, 5:59 p. m. - +58 412-5198501: es que se ve que simplemente se movieron hacia un lado
+10/12/2025, 5:59 p. m. - Añadiste a Yonaiker Ocando.
+10/12/2025, 6:03 p. m. - +58 412-5198501: Porfa me avisan
+10/12/2025, 6:03 p. m. - +58 412-5198501: Estaré por acá esperando
+10/12/2025, 6:12 p. m. - Yorman Rodríguez: Disculpa que ambiente  es esta factura
+10/12/2025, 6:13 p. m. - +58 412-5198501: Es mds
+10/12/2025, 6:13 p. m. - +58 412-5198501: El ambiente de mds
+10/12/2025, 6:13 p. m. - Yorman Rodríguez: Por favor es producción  o qa
+10/12/2025, 6:14 p. m. - Yorman Rodríguez: Son una prueba???
+10/12/2025, 6:14 p. m. - +58 412-5198501: Creo que es prueba
+10/12/2025, 6:14 p. m. - +58 412-5198501: No hemos salido a producción con ellos que yo sepa
+10/12/2025, 6:16 p. m. - Yorman Rodríguez: Ok..en este momento no me puedo conectar para revisar...estaré conectado como en 45 min
+10/12/2025, 6:16 p. m. - Yorman Rodríguez: Alli reviso y te comento
+10/12/2025, 6:18 p. m. - +58 412-5198501: Si por favor
+10/12/2025, 6:18 p. m. - +58 412-5198501: Estare atento
+10/12/2025, 7:13 p. m. - Yorman Rodríguez: Se requiere  personal de desarrollo  para esta incidencia..el día de mañana le contactamos para la solución
+10/12/2025, 7:15 p. m. - +58 412-5198501: ...ok ok..
+11/12/2025, 8:19 a. m. - +58 412-5198501: Buenos días, enserio necesito que revisen
+11/12/2025, 8:21 a. m. - Yorman Rodríguez: Buenos dias Sr. @⁨~Ivan⁩ como esta... todo lo estamos atendiendo con la seriedad del asunto... denos unos minutos y le respondemos sobre la incidencia presentada...
+11/12/2025, 8:27 a. m. - +58 412-5198501: Vale
+11/12/2025, 8:43 a. m. - Stefan Castillo Unidigital: @⁨~Ivan⁩ Cambio realizado
+11/12/2025, 8:49 a. m. - +58 412-5198501: Muchas gracias
+16/12/2025, 8:45 a. m. - +58 412-5198501: <Multimedia omitido>
+16/12/2025, 8:45 a. m. - +58 412-5198501: Buenas, URGENTE
+16/12/2025, 8:45 a. m. - +58 412-5198501: Que está pasando porque no se visualizan las facturas?
+16/12/2025, 8:46 a. m. - Carlos Salazar CLSI: Buenas
+16/12/2025, 8:46 a. m. - Carlos Salazar CLSI: Cierra e inicia sesion nuevamente
+16/12/2025, 8:48 a. m. - +58 412-5198501: <Multimedia omitido>
+16/12/2025, 8:48 a. m. - +58 412-5198501: Es urgente
+16/12/2025, 8:48 a. m. - Carlos Salazar CLSI: 👆
+16/12/2025, 8:50 a. m. - +58 424-5690853: Hola Carlos, se cierra e inicia sesión y sigue mostrando lo mismo
+16/12/2025, 8:50 a. m. - Carlos Salazar CLSI: Cual es el usuario?
+16/12/2025, 8:51 a. m. - +58 424-5690853: Alex.torrealba@tecbox.com.ve
+16/12/2025, 8:51 a. m. - +58 424-5690853: Mds
+16/12/2025, 8:52 a. m. - Carlos Salazar CLSI: Intenta nuevamente cerra e iniciar sesion
+16/12/2025, 8:53 a. m. - +58 412-5198501: 👍
+16/12/2025, 8:53 a. m. - Carlos Salazar CLSI: ok
+16/12/2025, 8:54 a. m. - +58 424-5690853: Listo!! Ya se están viendo, muchas gracias
+16/12/2025, 9:04 a. m. - +58 424-5690853: Me salen las facturas de ayer y anteriores a eso, las que acabo de generar no llegan
+16/12/2025, 9:05 a. m. - Carlos Salazar CLSI: @⁨Yorman Rodríguez⁩ @⁨Silvino Escalona Unidigital⁩
+16/12/2025, 9:06 a. m. - Yorman Rodríguez: Buenos dias... ya vamos a validar
+16/12/2025, 9:30 a. m. - +58 424-5690853: Una pregunta, para que mds cambie a la versión más nueva que Uds tienen qué procedimiento debemos seguir? @⁨Yorman Rodríguez⁩
+16/12/2025, 9:38 a. m. - Yorman Rodríguez: Buenos días... primero es cambiar la URL para que apunte a la API-Core igual como está en ambiente QA,  después con las nuevas credenciales realizar la conexión y envío de documentos... verificar que todo salga bien en producción y listo... nosotros iríamos de la mano con ustedes en este proceso... que no debería de ser traumático porque ya realizaron pruebas en QA... ojo además del cambio de la URL también se cambiara en ese momento el formato o plantilla que están usando en producción.
+16/12/2025, 9:40 a. m. - +58 424-5690853: Perfecto!! Tenemos alguna fecha límite para realizar ese cambio?
+16/12/2025, 9:43 a. m. - Yorman Rodríguez: No hay fecha límite porque ustedes ya están bajo facturación digital, lo que queremos es estandarizarlos y que cumplan con el formato y las reglas de negocio exigidas por el seniat... podemos realizar este cambio para la semana entrante... ya que tenemos pocas ventanas de mantenimiento de la plataforma.
+16/12/2025, 10:01 a. m. - Silvino Escalona Unidigital: Buenos dias, intenten de nuevo por favor
+16/12/2025, 10:03 a. m. - +58 424-5690853: Chevere
+16/12/2025, 10:03 a. m. - +58 424-5690853: Listo!! Ya revisé, todo ok
+16/12/2025, 10:03 a. m. - +58 424-5690853: Gracias
+17/12/2025, 9:56 a. m. - Carlos Salazar CLSI: Hola buenos dias
+17/12/2025, 9:56 a. m. - Carlos Salazar CLSI: @⁨~Ivan⁩ @⁨~Yuliana González⁩ como les fue con MDS?
+17/12/2025, 9:57 a. m. - Carlos Salazar CLSI: Para nosotros es importante que ya empiecen a trabajar con ustedes ya que ellos usan una version muy vieja del API de Imprenta Digital, espero que todo haya salido bien
+18/12/2025, 8:46 a. m. - +58 412-5198501: Hola, buenos dias
+18/12/2025, 8:47 a. m. - +58 412-5198501: Con respecto a esto, estamos listos
+18/12/2025, 8:50 a. m. - Carlos Salazar CLSI: Hola buenos dias! MDS ya tiene fecha para salir a produccion con ustedes?
+18/12/2025, 9:01 a. m. - +58 424-5690853: Buen día, se tiene pensado para el próximo martes pero hay que confirmar con ellos. Para el día de mañana tenemos unos cambios importantes, quisiéramos tener el cambio de versión para entonces.
+18/12/2025, 9:02 a. m. - Carlos Salazar CLSI: Entiendo!
+18/12/2025, 3:49 p. m. - +58 412-5198501: Hola buenas tardes
+18/12/2025, 3:49 p. m. - +58 412-5198501: Entonces por dónde podría comenzar?
+18/12/2025, 3:49 p. m. - +58 412-5198501: Con el cambio de versión?
+19/12/2025, 10:19 a. m. - +58 424-5690853: Buenos dias!! Como se encuentran? Quisieramos comenzar con el cambio de version. Por su parte se requiere de algo para que Ivan comience??
+19/12/2025, 10:19 a. m. - Carlos Salazar CLSI: Hola buenos dias
+19/12/2025, 10:21 a. m. - Carlos Salazar CLSI: Si estamos hablando de MDS, lo mejor seria que MDS nos envie un correo formal indicando que van a migrar a otro proveedor y version de Odoo para de nosotros proceder a realizar el bloqueo de las actuales credenciales del API y generar unas nuevas!
+19/12/2025, 10:25 a. m. - +58 424-5690853: Si, el cliente es MDS! Ok, les haré llegar la información para proceder
+22/12/2025, 8:48 a. m. - +58 412-5198501: Hola buenos dias
+22/12/2025, 8:48 a. m. - +58 412-5198501: Pueden revisar la plantilla para revisar si se ven las direcciones de entrega?
+22/12/2025, 8:49 a. m. - Carlos Salazar CLSI: Buenos dias! Esto lo valida @⁨Yonaiker Ocando⁩ 
+
+Eso seria para cual cliente?
+22/12/2025, 8:50 a. m. - +58 412-5198501: Mds
+22/12/2025, 8:50 a. m. - +58 412-5198501: Es para ver si el ajuste lo haremos por nuestra parte o solo es un tema de plantilla
+22/12/2025, 8:55 a. m. - Yonaiker Ocando: Buenos dias, @⁨~Ivan⁩ despéjame unas dudas, qué plantilla están utilizando?
+22/12/2025, 9:04 a. m. - +58 412-5198501: Voy reviso
+22/12/2025, 9:11 a. m. - +58 412-5198501: <Multimedia omitido>
+22/12/2025, 9:11 a. m. - +58 412-5198501: la que usamos para mds
+22/12/2025, 9:33 a. m. - Yonaiker Ocando: ok, veo que el formato esta bien
+22/12/2025, 9:33 a. m. - +58 412-5198501: La dirección es la que se supone debe ir en la entrega
+22/12/2025, 9:33 a. m. - +58 412-5198501: ?
+22/12/2025, 9:34 a. m. - +58 412-5198501: Vale haré el ajuste o revisaré yo
+22/12/2025, 9:34 a. m. - Yonaiker Ocando: la direccion te refieres a que campo? Sucursal?
+22/12/2025, 9:37 a. m. - +58 412-5198501: No dirrección de entrega
+22/12/2025, 9:38 a. m. - +58 412-5198501: Dónde dice domicilio fiscal
+22/12/2025, 9:39 a. m. - Yonaiker Ocando: Entiendo, bueno el Domicio fiscal, es la dirección de la persona a quien se le hace la factura, no necesariamente es la dirección de entrega.
+22/12/2025, 9:40 a. m. - Yonaiker Ocando: ¿Requieren que haya un nuevo campo para dirección de entrega?
+22/12/2025, 9:41 a. m. - +58 412-5198501: Si lo, necesitamos, por el siguiente formato
+22/12/2025, 9:41 a. m. - +58 412-5198501: Que me lo van a pasar en un momento
+22/12/2025, 9:47 a. m. - Yonaiker Ocando: ok, en lo que tengas el formato nos los pasas, ya que el formato que tenemos actualente esta certificado y aprobado por el SENIAT, entonces los cambios a nivel de formato son un poco complejos por decirlo asi.
+22/12/2025, 9:58 a. m. - +58 412-5198501: <Multimedia omitido>
+22/12/2025, 9:58 a. m. - +58 412-5198501: Asi
+22/12/2025, 10:02 a. m. - Yonaiker Ocando: ok este formato es viejo. El que esta actualmente es este.
+22/12/2025, 10:02 a. m. - Yonaiker Ocando: <Multimedia omitido>
+22/12/2025, 10:02 a. m. - Yonaiker Ocando: pero podemos agregarle los campos que requeiren como direccion de entrega.
+22/12/2025, 10:05 a. m. - +58 412-5198501: Si por favor, ellos no los solicitan
+22/12/2025, 10:11 a. m. - Yonaiker Ocando: ok ya lo agregamos y te avisamos, esta dirección de entrega ya la enviabas anteriormente?
+22/12/2025, 10:18 a. m. - +58 412-5198501: eso quiero saber con el ajuste
+22/12/2025, 10:18 a. m. - +58 412-5198501: porque envio siempre la direccion por defecto del contacto
+22/12/2025, 10:18 a. m. - +58 412-5198501: pero no se si es la fiscal o la de entrega quetoma
+22/12/2025, 10:22 a. m. - +58 412-5198501: Otra cosa, https://qa.unidigital.global/digitalinvoice-core esta url de api apunta a la nueva version?
+22/12/2025, 10:27 a. m. - Carlos Salazar CLSI: @⁨~Ivan⁩ vamos a bloquear por aca las credenciales antiguas de MDS para que no puedan transmitir, ya nos enviaron el correo
+22/12/2025, 10:27 a. m. - +58 412-5198501: Vale vale
+22/12/2025, 10:27 a. m. - +58 412-5198501: Pero el tema de la versión nueva, es correcto?
+22/12/2025, 10:27 a. m. - +58 412-5198501: Ese URL?
+22/12/2025, 10:30 a. m. - Yonaiker Ocando: es correcto.
+22/12/2025, 10:31 a. m. - Yonaiker Ocando: puedes enviarla en ShippingAddress en al raiz que era el campo que se usaba anteriormente así mantenemos la misma estructura. <Se editó este mensaje.>
+22/12/2025, 10:32 a. m. - +58 412-5198501: Vale entonces voy
+22/12/2025, 10:32 a. m. - Yonaiker Ocando: ya va, dejame agregar esto al formato y te aviso para la prueba
+22/12/2025, 10:33 a. m. - +58 412-5198501: Esperen
+22/12/2025, 10:33 a. m. - +58 412-5198501: Por favor antes de inhabilitar
+22/12/2025, 10:33 a. m. - +58 412-5198501: Que ando haciendo unas pruebas
+22/12/2025, 10:33 a. m. - Yonaiker Ocando: @⁨Carlos Salazar CLSI⁩
+22/12/2025, 10:34 a. m. - Carlos Salazar CLSI: Vamos inhabilitar las credenciales del API Standard (viejo), no QA <Se editó este mensaje.>
+22/12/2025, 10:35 a. m. - +58 412-5198501: No, porque mds
+22/12/2025, 10:35 a. m. - +58 412-5198501: aun esta facturando
+22/12/2025, 10:35 a. m. - +58 412-5198501: me indican por aca
+22/12/2025, 10:35 a. m. - +58 412-5198501: se pueden esperar a que mds
+22/12/2025, 10:36 a. m. - +58 412-5198501: nos confirme
+22/12/2025, 10:36 a. m. - +58 412-5198501: por favor
+22/12/2025, 10:36 a. m. - +58 412-5198501: si dejan de facturar se armara la grande
+22/12/2025, 10:39 a. m. - Carlos Salazar CLSI: Nos enviaron un correo
+22/12/2025, 10:39 a. m. - Carlos Salazar CLSI: <Multimedia omitido>
+22/12/2025, 10:39 a. m. - Carlos Salazar CLSI: Por eso fue que lo bloqueamos
+22/12/2025, 10:42 a. m. - +58 412-5198501: <Multimedia omitido>
+22/12/2025, 10:44 a. m. - Carlos Salazar CLSI: @⁨~Ivan⁩ entendido! coordienmos una hora, ya el usuario esta desbloqueado
+22/12/2025, 10:44 a. m. - Carlos Salazar CLSI: Por favor definan ustedes con MDS el momento exacto y nos avisan
+22/12/2025, 10:44 a. m. - +58 412-5198501: ufff
+22/12/2025, 10:44 a. m. - +58 412-5198501: gracias por comprender
+22/12/2025, 10:44 a. m. - +58 412-5198501: esa fue mi companera
+22/12/2025, 10:44 a. m. - +58 412-5198501: responsable de la integracion con mds de su lado
+22/12/2025, 10:44 a. m. - +58 412-5198501: pues
+22/12/2025, 10:45 a. m. - +58 412-5198501: de mds
+22/12/2025, 10:45 a. m. - +58 412-5198501: yo soy con el unidigital
+22/12/2025, 10:45 a. m. - Carlos Salazar CLSI: No hay problema! la idea es no afectar al cliente! quedamos a la espera!
+22/12/2025, 10:45 a. m. - +58 412-5198501: ocea ustedes
+22/12/2025, 11:52 a. m. - Yonaiker Ocando: @⁨~Ivan⁩ asi quedaria agregando la direccion de entrega.
+22/12/2025, 11:52 a. m. - Yonaiker Ocando: <Multimedia omitido>
+22/12/2025, 12:00 p. m. - +58 412-5198501: Perfecto, ya haré el cambio
+22/12/2025, 12:02 p. m. - Yonaiker Ocando: ok, ya subimos el cambio, ya te aviso para que envies una prueba.
+22/12/2025, 12:04 p. m. - +58 412-5198501: Va va
+22/12/2025, 1:55 p. m. - Yonaiker Ocando: @⁨~Ivan⁩ ya puedes enviar una prueba en QA enviando ShippingAddress.
+22/12/2025, 1:57 p. m. - +58 412-5198501: Perfecto, voy!
+22/12/2025, 3:09 p. m. - +58 412-5198501: Listo por mi parte
+22/12/2025, 3:09 p. m. - +58 412-5198501: Ya se ven en el portal, muchas gracias
+22/12/2025, 3:12 p. m. - Yonaiker Ocando: Perfecto, cuál otra consulta nos comentas
+22/12/2025, 4:16 p. m. - Carlos Salazar CLSI: @⁨~Ivan⁩ que sabes de MDS?
+22/12/2025, 4:17 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+22/12/2025, 4:19 p. m. - +58 412-5198501: Hmmm hasta el momento no mucho, solo que están en conversaciones con mis compañeras encargadas
+22/12/2025, 4:19 p. m. - +58 412-5198501: What?
+22/12/2025, 4:37 p. m. - Carlos Salazar CLSI: Falsa alarma
+22/12/2025, 4:40 p. m. - +58 412-5198501: Me asusté
+22/12/2025, 4:42 p. m. - Carlos Salazar CLSI: Yo tambien
+29/12/2025, 3:32 p. m. - Carlos Salazar CLSI: Buenas tardes!
+29/12/2025, 3:33 p. m. - Carlos Salazar CLSI: @⁨~Ivan⁩ cuando van a salir por fin a produccion con MDS?
+9/1/2026, 11:03 a. m. - Carlos Salazar CLSI: Buenos dias
+12/1/2026, 4:04 p. m. - +58 424-5690853: <Multimedia omitido>
+12/1/2026, 4:06 p. m. - Carlos Salazar CLSI: Estamos haciendo un mantenimiento a QA
+12/1/2026, 4:07 p. m. - +58 424-5690853: okkk, nos avisan al terminar para hacer las pruebas porfa
+12/1/2026, 7:08 p. m. - Carlos Salazar CLSI: Listo
+12/1/2026, 7:13 p. m. - +58 424-5690853: Chévere, gracias!!
+26/1/2026, 4:31 p. m. - Yonaiker Ocando: Buenas tardes, la señorita Zaida de la compañia de MDS nos comenta que no se esta mostrando la direccion de la sucursal, para este caso, los pasos son los siguientes 
+
+1. El cliente final debe agregar desde nuestro portal de Unidigital las direcciones de las diferentes sucursales. 
+2. al momento de crear el documento en el campo SucursalStrongId aqui deben enviar el GUID de la sucursal en cuestion, de igual forma estos datos se obtienen al hacer login en la compañia.
+
+de igual forma les comentamos que fueron activadas algunas reglas de negocio que debe cumplir el documento, si no encuentran respuesta en la documentación, pueden escribir por aqui y solventamos dudas.
+26/1/2026, 4:36 p. m. - +58 424-5690853: Buenas tardes! Ya estamos al tanto, se estará planificación el desarrollo con sucursales. Cualquier duda, le escribimos
+27/1/2026, 4:06 p. m. - ‎~ Yuliana González añadió a ~ 《Albert Hamm》.
+28/1/2026, 10:21 a. m. - Stephany Camacho Unidigital: Hola buenos días . Saludos
+28/1/2026, 10:22 a. m. - Stephany Camacho Unidigital: Ustedes son el proveedor de Choppi Developments?
+28/1/2026, 10:25 a. m. - +58 424-5690853: Buen día, si
+28/1/2026, 10:36 a. m. - Stephany Camacho Unidigital: Necesitamos que envíen pruebas de facturas, notas de crédito y débito
+29/1/2026, 9:51 a. m. - Stephany Camacho Unidigital: Buenos dias @⁨~Yuliana González⁩
+29/1/2026, 10:27 a. m. - +58 424-5690853: Buenos días! Como están? 
+Hoy se harán esas pruebas, podrían facilitarnos las credenciales del ambiente de prueba del cliente choppi por favor
+2/2/2026, 2:43 p. m. - +58 412-5198501: Buenas tardes
+2/2/2026, 2:44 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 2:44 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 2:44 p. m. - +58 412-5198501: en las siguientes imagenes tenemos problemas con el cuadro de pagos
+2/2/2026, 2:44 p. m. - +58 412-5198501: esta haciendo mal las conversiones
+2/2/2026, 2:44 p. m. - +58 412-5198501: pueden revisar y notificarnos?
+2/2/2026, 2:44 p. m. - +58 412-5198501: esto es con caracter de urgencia, ya que el cliente MDs esta esperando para terminar sus pruebas
+2/2/2026, 2:45 p. m. - Yonaiker Ocando: Buenas
+2/2/2026, 2:46 p. m. - Yonaiker Ocando: puedes madnar la url de este doucmento o el numero del documento
+2/2/2026, 2:48 p. m. - +58 412-5198501: https://qa.unidigital.global/digitalinvoice-core/documents/view/b7cc759f-647f-4399-a511-bbe083a25450
+2/2/2026, 2:50 p. m. - Carlos Salazar CLSI: Que ves mal? Los calculos estan correctos. Envia esa parte del JSON
+2/2/2026, 2:50 p. m. - +58 412-5198501: mira los dolares
+2/2/2026, 2:51 p. m. - Carlos Salazar CLSI: Ayudame
+2/2/2026, 2:53 p. m. - Yonaiker Ocando: la info esta llegando correcta, precio en bolviares:  1936.43 por  tasa de cambio que es: 370.2544 total: 716971.73 esta correcto todo.
+2/2/2026, 2:53 p. m. - Carlos Salazar CLSI: Los calculos los veo bien
+2/2/2026, 2:54 p. m. - Carlos Salazar CLSI: Alli pareciera que te pagaron algo en dolares y otra parte en bolivares
+2/2/2026, 2:57 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 2:57 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 2:58 p. m. - Carlos Salazar CLSI: Por favor comparte el JSON que estas enviando de la parte del pago
+2/2/2026, 2:58 p. m. - Carlos Salazar CLSI: @⁨~Ivan⁩
+2/2/2026, 2:59 p. m. - Carlos Salazar CLSI: Validemos primero si lo estas enviando correctamente
+2/2/2026, 3:03 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 3:03 p. m. - +58 412-5198501: aca
+2/2/2026, 3:11 p. m. - +58 412-5198501: me avisan si ven algo raro
+2/2/2026, 3:30 p. m. - Carlos Salazar CLSI: Ivan envia el JSON de este documento exacto por favor,
+2/2/2026, 3:31 p. m. - +58 412-5198501: El problema es que ese documento está digitalizado
+2/2/2026, 3:31 p. m. - +58 412-5198501: En el ambiente del cliente
+2/2/2026, 3:31 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 3:32 p. m. - Carlos Salazar CLSI: Puedes ubicar algun documento que te pago mixto?
+2/2/2026, 3:32 p. m. - +58 412-5198501: el que les mande es un pago mixto
+2/2/2026, 3:32 p. m. - +58 412-5198501: es de 5 dolares y abajo 300 bolivares
+2/2/2026, 3:34 p. m. - +58 412-5198501: pueden usar unos de sus endpoints
+2/2/2026, 3:34 p. m. - +58 412-5198501: b7cc759f-647f-4399-a511-bbe083a25450
+2/2/2026, 3:34 p. m. - +58 412-5198501: para este strong id que seria el
+2/2/2026, 3:34 p. m. - +58 412-5198501: de su documento
+2/2/2026, 3:37 p. m. - +58 412-5198501: tengo una idea
+2/2/2026, 3:40 p. m. - +58 412-5198501: no, nada
+2/2/2026, 3:43 p. m. - +58 412-5198501: subire unos cambios
+2/2/2026, 4:03 p. m. - Silvino Escalona Unidigital: Buenas tardes
+2/2/2026, 4:03 p. m. - Silvino Escalona Unidigital: Que cambios estas realizando?
+2/2/2026, 4:04 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 4:04 p. m. - +58 412-5198501: <Multimedia omitido>
+2/2/2026, 4:04 p. m. - Silvino Escalona Unidigital: Perfecto, vamos a revisar la regla de negocio para ver porque no te devolvió ningún error
+2/2/2026, 4:05 p. m. - +58 412-5198501: <Multimedia omitido>
+4/2/2026, 3:16 p. m. - +58 424-5690853: Holaaa, como estan? Estamos comenzando a desarrollar la parte descuentos, vemos que si colocamos descuentos por linea los toma bien pero cuando nos vamos al cuadro de totales, me aparece en cero el descuento. Eso se debe a que? no funciona de la mano? Albert enviara la factura de ejemplo
+4/2/2026, 3:18 p. m. - +58 424-5848445: Hola buenas tardes
+4/2/2026, 3:18 p. m. - +58 424-5848445: <Multimedia omitido>
+4/2/2026, 3:19 p. m. - Yonaiker Ocando: Buenas tardes, recomendamos usar el descuento por items, primero porque es algo que ya tenemos implementado en nuestra API y segundo porque no hay una claridad exacta de parte del SENIAT de como manejar los descuentos globales.
+4/2/2026, 3:21 p. m. - +58 424-5848445: Ok, entonces no se van a manejar los descuentos globales, solo los de ítems?
+4/2/2026, 3:22 p. m. - Carlos Salazar CLSI: @⁨~Yuliana González⁩ existen dos tipos de descuento, por linea y global.
+4/2/2026, 3:22 p. m. - Carlos Salazar CLSI: El que aparece abajo es descuento global..
+4/2/2026, 3:22 p. m. - Carlos Salazar CLSI: pero ese no se esta usando por los momentos solo el descuento por lineas
+4/2/2026, 3:41 p. m. - +58 424-5690853: Ok, entiendo! Pero en ese caso, como se hace para que en la totalizacion se pueda visualizar el descuento que se ve en la linea? porque resulta un poco confuso para el cliente que se muestre un descuento arriba de 10 y en la totalizacion este en 0.00
+4/2/2026, 4:41 p. m. - +58 424-5690853: En caso de que no puedan colocar el 10 en la parte de totales, es posible quitar la parte de descuento en la totalizacion? que no se muestre esa linea? @⁨Carlos Salazar CLSI⁩
+4/2/2026, 4:42 p. m. - Carlos Salazar CLSI: si se puede quitar
+4/2/2026, 4:43 p. m. - Carlos Salazar CLSI: Lo que se recomienda en este caso quizas es generar un mensaje como “Usted se ha ahorrado XX bs”
+4/2/2026, 4:43 p. m. - Carlos Salazar CLSI: De ese manera el usuario puede ver globalmente cuando le fue descontado
+4/2/2026, 5:00 p. m. - +58 424-5690853: Podemos hacer esto, quitar la visibilidad de la linea de descuento. Eso lo hacen uds cierto? modifican la plantilla
+4/2/2026, 5:07 p. m. - Carlos Salazar CLSI: Si, podemos quitar esa linea
+4/2/2026, 5:07 p. m. - +58 424-5690853: perfecto, gracias!!
+4/2/2026, 5:08 p. m. - +58 424-5690853: Porfa, avisame cuando hagan ese cambio para hacer pruebas con descuentos. Luego de esto comenzaremos con sucursales, para esto te iba a pedir que porfa nos creen unas tres sucursales de prueba en nuestro ambiente de binaural y asi hacer nuestras pruebas.
+5/2/2026, 3:06 p. m. - +58 424-5690853: Buenas tardes!
+5/2/2026, 3:06 p. m. - +58 424-5690853: Como estan?
+5/2/2026, 3:07 p. m. - +58 424-5690853: Quisiera saber si hicieron ya el cambio en la factura con respecto al descuento y lo de las sucursales de prueba?
+6/2/2026, 10:11 a. m. - +58 424-5848445: Hola, buenos dias
+6/2/2026, 10:13 a. m. - +58 424-5848445: Para poder agregar sucursales a nuestras credenciales como se puede hacer?
+6/2/2026, 10:14 a. m. - +58 424-5848445: Y para habilitar la regla de negocio que verifica la sucursal enviada
+6/2/2026, 10:56 a. m. - Juan Blanco Unidigital: Saludos, feliz viernes.
+6/2/2026, 11:09 a. m. - Juan Blanco Unidigital: Se ha habilitado la creación de sucursales para el usuario, integrando las reglas de negocio correspondientes y asignándole el rol necesario para esta gestión
+6/2/2026, 11:13 a. m. - +58 424-5848445: En qué parte se pueden crear las sucursales?
+6/2/2026, 11:16 a. m. - Yorman Rodríguez: <Multimedia omitido>
+6/2/2026, 11:22 a. m. - +58 424-5848445: <Multimedia omitido>
+6/2/2026, 11:23 a. m. - +58 424-5848445: Creo que el usuario que estoy usando no tiene los permisos
+6/2/2026, 11:24 a. m. - Yorman Rodríguez: revisando
+6/2/2026, 11:25 a. m. - Yorman Rodríguez: Disculpa... Puedes salir e ingresar nuevamente y me comentas
+6/2/2026, 11:26 a. m. - +58 424-5848445: Listo, ahora sí me sale
+6/2/2026, 11:27 a. m. - +58 424-5848445: Gracias
+6/2/2026, 12:38 p. m. - +58 424-5848445: <Multimedia omitido>
+6/2/2026, 1:07 p. m. - Yorman Rodríguez: ok ahora en el JSON que nos envias, NO vas a colocar estas dos etiquetas
+6/2/2026, 1:08 p. m. - Yorman Rodríguez: <Multimedia omitido>
+6/2/2026, 1:08 p. m. - Yorman Rodríguez: Sino solo una que es "SucursalStrongId":
+6/2/2026, 1:09 p. m. - Yorman Rodríguez: esto lo puedes ver mejor en la documentacion
+6/2/2026, 1:09 p. m. - Yorman Rodríguez: <Multimedia omitido>
+6/2/2026, 1:32 p. m. - +58 424-5848445: Ok, ya intento de nuevo a ver
+6/2/2026, 2:32 p. m. - +58 424-5848445: Volví a intentar mandando solo el campo de "SucursalStrongId" pero sigue sin mostrar la sucursal en el documento
+6/2/2026, 2:33 p. m. - Yorman Rodríguez: que numero de documento ????
+6/2/2026, 2:36 p. m. - Yorman Rodríguez: En el JSON que nos llega,  no está enviando la etiqueta SucursalStrongId   con el strongId de la sucursal  que esta creada en  el módulo de sucursales
+6/2/2026, 2:36 p. m. - +58 424-5848445: 105
+6/2/2026, 2:38 p. m. - Yorman Rodríguez: Exactamente... En ese documento, en el JSON de ese documento no esta llegando la etiqueta SucursalStrongId
+6/2/2026, 2:40 p. m. - +58 424-5848445: <Multimedia omitido>
+6/2/2026, 2:44 p. m. - Yorman Rodríguez: Eso es en el portal... pero en la transmisión del documento es otra cosa
+6/2/2026, 2:46 p. m. - Yorman Rodríguez: Vamos a revisar... pero si estas enviando el SucursalStrongId  en el JSON
+25/2/2026, 9:33 a. m. - +58 412-5198501: <Multimedia omitido>
+25/2/2026, 9:51 a. m. - Stefan Castillo Unidigital: Eso es a la hora de generar una factura o que tipo de documento?
+25/2/2026, 9:55 a. m. - +58 412-5198501: Al consultar la serie
+25/2/2026, 9:55 a. m. - +58 412-5198501: Para generar la factura
+25/2/2026, 10:00 a. m. - Stefan Castillo Unidigital: Que strongid estás poniendo en el JSON de la factura?
+25/2/2026, 10:00 a. m. - Stefan Castillo Unidigital: Para validar de nuestro lado
+25/2/2026, 10:05 a. m. - Stefan Castillo Unidigital: O pasarme las credenciales para verificar de nuestro lado via Postman
+25/2/2026, 10:06 a. m. - +58 412-5198501: Vale vale
+25/2/2026, 10:06 a. m. - +58 412-5198501: Si el strongid tengo que montar un ambiente e ir viendo mejor las credenciales
+25/2/2026, 10:06 a. m. - +58 412-5198501: Son las de choppi
+26/2/2026, 9:10 a. m. - +58 412-5198501: <Multimedia omitido>
+26/2/2026, 9:10 a. m. - +58 412-5198501: anteriormente habiamos tenido este problema en los inicios de mds <Se editó este mensaje.>
+26/2/2026, 9:10 a. m. - +58 412-5198501: y recuerdo que fue cuestion de ajustar y ya
+26/2/2026, 9:11 a. m. - Yonaiker Ocando: Buenos días
+26/2/2026, 9:11 a. m. - Yonaiker Ocando: Me podrías enviar la ulr de este documento
+26/2/2026, 9:13 a. m. - +58 412-5198501: https://qa.unidigital.global/digitalinvoice-core/documents/view/ac4cba93-7fe9-46f5-884c-6143a843cd4b
+26/2/2026, 9:17 a. m. - Yonaiker Ocando: el tema es que estas mandando el valor de 1.22 en el amount por eso muestra el 1.22. <Se editó este mensaje.>
+26/2/2026, 9:17 a. m. - Yonaiker Ocando: <Multimedia omitido>
+2/3/2026, 2:43 p. m. - +58 412-5198501: <Multimedia omitido>
+2/3/2026, 2:43 p. m. - +58 412-5198501: surcursales
+2/3/2026, 2:43 p. m. - +58 412-5198501: supongo que es parte de lo nuevo de surcursales
+2/3/2026, 2:45 p. m. - Yonaiker Ocando: Buenas, que valor estas enviando en la sucursal?
+2/3/2026, 2:46 p. m. - +58 412-5198501: ninguno, estaba haciendo una prueba sin surcursalaes ni nada
+2/3/2026, 2:46 p. m. - +58 412-5198501: solo una factura
+2/3/2026, 2:46 p. m. - +58 412-5198501: y ya
+2/3/2026, 2:51 p. m. - Yonaiker Ocando: ese es el problema, tienes que enviar el GUID de la sucursal.
+2/3/2026, 3:03 p. m. - +58 412-5198501: Está bien, ya me explicaron es que
+2/3/2026, 3:03 p. m. - +58 412-5198501: El dev de las sucursales estuve algo ocupado
+11/3/2026, 3:56 p. m. - ‎~ Yuliana González añadió a ~ David Mendoza.
+11/3/2026, 3:57 p. m. - ‎~ Yuliana González añadió a ~ Jahir Saldivia.
+11/3/2026, 4:02 p. m. - +58 424-5690853: Hola, buenas tardes!! Acabo de agregar a @⁨~Jahir Saldivia⁩ consultor de producto y a @⁨~David Mendoza⁩ programador. Ellos estarán a cargo del desarrollo de facturación a terceros para unidigital, teniendo primeramente este producto para el cliente Choppi
+12/3/2026, 2:12 p. m. - +58 414-9052006: Hola buenas tardes, una consulta. Cómo es el procedimiento para solicitar una credencial para hacer pruebas de facturación a terceros y no interferir con las pruebas de Yuliana?
+12/3/2026, 2:26 p. m. - +58 424-5690853: Adicional a lo que dice Jahir, hay forma de desactivar sucursales en nuestro ambiente de pruebas (el de Binaural) para hacer unas que no requiere sucursal?
+12/3/2026, 4:50 p. m. - +58 424-5690853: Unidigital tiene desarrollado retenciones municipales?
+12/3/2026, 5:02 p. m. - +58 424-5690853: Como es el proceso para anular una factura ya digitalizada?
+13/3/2026, 10:19 a. m. - +58 424-5690853: Buenos días
+13/3/2026, 10:20 a. m. - Carlos Salazar CLSI: Buenos dias
+13/3/2026, 10:20 a. m. - +58 424-5690853: Espero estén bien! Requiero información de las credenciales solicitadas por Jahir, adicional a eso información sobre retenciones, entre esas las municipales y el proceso de anule facturas. 
+
+Espero su respuesta
+13/3/2026, 10:22 a. m. - Carlos Salazar CLSI: @⁨~Yuliana González⁩ 
+
+Actualmente solo tenemos desarrollado retenciones IVA e ISLR, el como crear las retenciones lo puedes encontrar en este enlace https://docs.unidigital.global/#8a281d16-60b6-48ae-bdc7-58bc07ff6e6b
+
+En cuando anular los documentos, en teoria el Sistema Homologado, en este caso Odoo no debe permitir anulaciones y por ende nosotros tampoco. Si existe un proceso de anulacion de nuestro lado pero su eso es excepcional.
+13/3/2026, 11:18 a. m. - +58 424-5690853: Ok, entiendo entonces que retenciones municipales aún no ha sido desarrollado. Gracias por la respuesta. 
+
+Con respecto a la anulación, cuáles son los casos excepcionales? Esto para tenerlo en nuestra documentación en caso de que se presente la situación. De anular, debería ser primero por su parte y luego nosotros desde odoo? 
+
+Si yo genero una factura ejemplo: 28 de febrero y el cliente requiere anularla y ya estamos a un 5 de marzo, se puede anular la factura? Ya habiendo terminado el periodo fiscal
+13/3/2026, 11:33 a. m. - Carlos Salazar CLSI: La recomendacion es no implementar anulacion de su lado, ni habilitarla de nuestro lado.
+
+Que casos excepcionales hemos tenido?
+
+Realmente el caso que ha requerido anulacion es cuando un integrador como Binaural que comparte un cliente con nosotros, supongamos Daleplay, por un error involuntario, configura en el ambiente QA del Odoo las credenciales de PROD, lo que termina pasando es que transmiten a Produccion Unidigital Documentos que son de Prueba.
+13/3/2026, 11:34 a. m. - Carlos Salazar CLSI: Nosotros al no poder eliminar nada, solo quedaria la opcion de anular, pero no pudieras anualar de tu lado (Odoo PROD) porque realmente no existen los documentos de tu lado.
+13/3/2026, 11:43 a. m. - +58 424-5690853: Y en caso de que el cliente en prod se equivoque? Debería generar una nota de crédito? Para no anular
+13/3/2026, 11:45 a. m. - Carlos Salazar CLSI: Si
+13/3/2026, 11:45 a. m. - Carlos Salazar CLSI: Tu sistema cuando paso por la Homologacion debio recibir las instrucciones estrictas por parte del Seniat de que no debe anularse.
+13/3/2026, 2:45 p. m. - +58 424-5690853: Ok, entiendo!!
+13/3/2026, 2:46 p. m. - +58 424-5690853: Cómo podemos hacer con el tema de credenciales? Requerimos nuevas credenciales, @⁨~Jahir Saldivia⁩ está empezando a trabajar con fact a terceros. Y si usamos los mismas, nos van a chocar las pruebas. 
+
+Se está trabajando a la par, sucursales-descuentos-retenciones y facturación q terceros.
+13/3/2026, 5:13 p. m. - +58 414-9052006: Buenas tardes, cuando podré contar con las credenciales para digitalixar facturación a terceros
+16/3/2026, 9:52 a. m. - +58 414-9052006: Buenos días, cuando podré contar con las credenciales para digitalizar facturación a terceros
+16/3/2026, 10:04 a. m. - Silvino Escalona Unidigital: Buenos dias. Estas credenciales serian para el ambiente de choppi o binaural?
+16/3/2026, 10:34 a. m. - +58 424-5690853: Para Binaural! Porque estamos desarrollando en paralelo, retenciones y fact a terceros, quisiéramos tener un ambiente de pruebas para retenciones (el que ya venimos manejando) y otro para fact a terceros y así no mezclar las pruebas
+16/3/2026, 10:36 a. m. - Silvino Escalona Unidigital: Ok, lo que vamos a hacer es crearles una nueva serie para que no haya conflictos en los números de documentos que envíen. Ya les vamos a enviar las credenciales e indicar cual es la serie
+16/3/2026, 10:37 a. m. - +58 424-5690853: Pero se maneja el mismo ambiente?
+16/3/2026, 10:40 a. m. - Silvino Escalona Unidigital: Seria en el mismo ambiente de Binaural, pero como van a estar en series diferentes no deberian haber problemas entre las integraciones
+16/3/2026, 10:55 a. m. - +58 424-5690853: Perfecto!! Para cuando podrían enviarnos esa info, la serie para fact a terceros me refiero
+16/3/2026, 11:16 a. m. - Yorman Rodríguez: Buenos días, pueden compartirme  un correo para enviar estas credenciales?
+16/3/2026, 11:18 a. m. - +58 424-5690853: Jahir@binaural.com.ve 
+Por favor copiar a mariuska@binaural.com.ve
+16/3/2026, 11:24 a. m. - Yorman Rodríguez: correo enviado
+16/3/2026, 11:38 a. m. - +58 424-5690853: Muchas gracias
+16/3/2026, 12:27 p. m. - Silvino Escalona Unidigital: Estamos creando la plantilla de terceros porque vimos que no tienen una creada, si intentan enviar una prueba ahorita les va a dar error por esta razón. Les avisamos cuando este creada
+16/3/2026, 12:30 p. m. - +58 414-9052006: Ok
+17/3/2026, 2:12 p. m. - ‎~ Yuliana González añadió a ~ Pastor Jimenez.
+17/3/2026, 2:33 p. m. - +58 412-3543994: <Multimedia omitido>
+17/3/2026, 2:40 p. m. - Silvino Escalona Unidigital: Buenas tardes. Si, en el comprobante se muestra un logo, sello humedo y firma que tienen que cargar por el portal. Ya les comparto un video de como se cargan
+17/3/2026, 2:41 p. m. - Silvino Escalona Unidigital: <Multimedia omitido>
+17/3/2026, 2:53 p. m. - +58 412-3543994: <Multimedia omitido>
+17/3/2026, 2:55 p. m. - +58 414-9052006: Hola buenas tardes, tienes información de la plantilla de facturación a terceros
+17/3/2026, 3:07 p. m. - Silvino Escalona Unidigital: Cierra e inicia sesión, por favor. Faltaba agregarte un rol
+17/3/2026, 3:07 p. m. - Silvino Escalona Unidigital: Ya esta creada la plantilla
+17/3/2026, 3:12 p. m. - +58 414-9052006: Gracias
+17/3/2026, 3:54 p. m. - +58 424-5690853: Hola, como estas? Ya pastor subio y paso a estatus revisión, cuanto tiempo tomas o menos esa aprobación? para empezar a generar documentos
+17/3/2026, 4:00 p. m. - Silvino Escalona Unidigital: Hola. Falta que carguen el sello y la firma
+17/3/2026, 5:09 p. m. - +58 424-5690853: Listo, cargado✅
+17/3/2026, 5:33 p. m. - +58 424-5690853: Queria comentarles que la próxima semana arrancamos las pruebas con el cliente Choppi, el lunes 23/03, ese dia tenemos presentación de lfacturación a terceros y retenciones de IVA/ISLR.
+
+La idea es poder apoyarnos en ustedes estos días para que, en la medida de lo posible, podamos contar con su respuesta rápida si surge cualquier duda o necesitamos algún ajuste. Nos encantaría empezar las pruebas ese mismo lunes con todo en orden para llegar tranquilos a la salida de producción el 01/04.
+
+Realmente su ayuda es muy valiosa para nosotros en este proceso.
+¡Muchísimas gracias por su buena disposición y disculpen las molestias!
+17/3/2026, 7:46 p. m. - Carlos Salazar CLSI: Estaremos activos y disponibles.
+18/3/2026, 8:34 a. m. - +58 412-3543994: <Multimedia omitido>
+18/3/2026, 8:39 a. m. - Yorman Rodríguez: Buenos días, se tardó en revisarlo porque subieron una imagen que no corresponde a  el sello húmedo... y en cuanto a la firma, debe de ser con fondo transparente.
+18/3/2026, 9:01 a. m. - +58 412-3543994: Listo, se subieron nuevas imagenes, quedamos atento!
+18/3/2026, 9:02 a. m. - Yorman Rodríguez: Ok, vamos a correr el servicio que hace la revisión.
+18/3/2026, 9:08 a. m. - +58 412-3543994: El sello fue rechazado, lo volvi a subir sin fondo
+18/3/2026, 9:10 a. m. - +58 412-3543994: Por fa nos avisan en lo que vuelvan a ejecutar el servicio.
+18/3/2026, 3:33 p. m. - +58 424-5690853: Holaaa, una duda! Si ya yo tengo activo sucursales en en ambiente en Unidigital, si envío una factura o algún documento sin sucursal, me va a arrojar un error? O me dejaría pasar?
+18/3/2026, 3:35 p. m. - Stefan Castillo Unidigital: Buenas tardes, le dará error
+18/3/2026, 3:38 p. m. - +58 414-9052006: Buenas tardes, como haría entonces para enviar a digitalizar una factura de un cliente que no tiene sucursal?
+18/3/2026, 3:39 p. m. - +58 414-9052006: Porque estoy usando las credenciales que me dieron pero para otro cliente que no tiene sucursal para hacer la prueba de digitalizar la factura
+18/3/2026, 3:40 p. m. - Stefan Castillo Unidigital: Si no tiene sucursales, entonces debe crear una sucursal con la dirección fiscal del RIF y ponerlo como una sucursal por defecto
+18/3/2026, 3:40 p. m. - Stefan Castillo Unidigital: Y usar esa
+18/3/2026, 3:55 p. m. - +58 414-9052006: Es decir que es obligatorio que la empresa tenga creada una sucursal? Así en la práctica no tenga? Es así
+18/3/2026, 3:57 p. m. - +58 424-5690853: <Multimedia omitido>
+18/3/2026, 3:57 p. m. - +58 424-5690853: <Multimedia omitido>
+18/3/2026, 3:57 p. m. - +58 424-5690853: <Multimedia omitido>
+18/3/2026, 3:58 p. m. - +58 424-5690853: Otra cosa, por qye la serie 0 al digitalizar no la veo en la informacion de la factura, pero para la serie B si se muestra
+18/3/2026, 4:06 p. m. - Yorman Rodríguez: Buenas tardes, la serie cero (0) no se muestra porque es la serie por defecto... Es por ello que no se muestra.... a partir de las siguientes series, sí sale plasmada en la factura.
+18/3/2026, 4:12 p. m. - +58 424-5690853: Perfecto!! Gracias
+18/3/2026, 4:15 p. m. - Yorman Rodríguez: Una observación... revisando las facturas y las sucursales creadas... Deben verificar que el nombre de la sucursal concuerde... no colocar sucursal1  sino el nombre que corresponda para que así se plasme en la factura... Entiendo que son pruebas, pero estas pruebas van a ser auditadas por el SENIAT y deberían estar correctas...
+18/3/2026, 4:16 p. m. - +58 424-5690853: Ok, no tenía conocimiento de eso, ya lo acomodo
+18/3/2026, 4:17 p. m. - Yorman Rodríguez: No se preocupe... Se entiende que son pruebas... pero para que lo tenga en cuenta a la hora de la auditoría.
+18/3/2026, 4:18 p. m. - +58 424-5690853: Listo, modificado!!
+19/3/2026, 12:52 p. m. - +58 414-9052006: Hola buenas tardes, acabo de digitalizar una factura a terceros y en el PDF no muestra el desglose ni la coletilla, hay algún procedimiento adicional para que esto suceda? @⁨Yorman Rodríguez⁩
+19/3/2026, 12:53 p. m. - Yonaiker Ocando: Buenas, vamos a revisar
+19/3/2026, 1:05 p. m. - Yorman Rodríguez: Buenas tardes, revisando en el portal de Unidigital, no veo ninguna factura de terceros, puede indicarme el número de documento, por favor
+19/3/2026, 1:08 p. m. - Yorman Rodríguez: @⁨~Jahir Saldivia⁩
+19/3/2026, 1:17 p. m. - +58 414-9052006: <Multimedia omitido>
+19/3/2026, 1:18 p. m. - +58 414-9052006: <Multimedia omitido>
+19/3/2026, 1:25 p. m. - Yorman Rodríguez: ok... ya valido... dame unos min
+19/3/2026, 1:35 p. m. - Yorman Rodríguez: <Multimedia omitido>
+19/3/2026, 1:35 p. m. - Yorman Rodríguez: Los datos los está enviando en una plantilla de ventas propias.
+19/3/2026, 2:08 p. m. - +58 414-9052006: Ok reviso gracias
+20/3/2026, 5:40 p. m. - +58 412-4421493: Buenas tardes, disculpen la hora.
+Estoy intentando digitalizar una factura en el ambiente choppi, tal cual como la enviada ayer, sin embargo, al momento de darle al botón de digitalizar aparece el siguiente error
+20/3/2026, 5:40 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 5:43 p. m. - +58 412-4421493: también se intentó recrear la factura desde postman, con el siguiente resultado:
+20/3/2026, 5:44 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 6:51 p. m. - Carlos Salazar CLSI: Esto es porque se te vencio el token, debes pedir uno nuevo
+20/3/2026, 6:52 p. m. - +58 412-4421493: Intenté pedir uno nuevo tanto desde odoo como desde el endpoint y la respuesta me retorna el mismo que ya estaba
+20/3/2026, 6:58 p. m. - Carlos Salazar CLSI: Cada token es diferente
+20/3/2026, 6:58 p. m. - Carlos Salazar CLSI: No te devolvera el mismo porque usa el datetime del instante
+20/3/2026, 6:59 p. m. - Carlos Salazar CLSI: Verifica que no tengas una variable de postman seteada con un valor viejo
+20/3/2026, 7:42 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 7:43 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 7:44 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 8:07 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 8:17 p. m. - Carlos Salazar CLSI: Pero ejecuta esto en postman
+20/3/2026, 8:29 p. m. - +58 412-4421493: 
+20/3/2026, 8:29 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 8:29 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 8:51 p. m. - Carlos Salazar CLSI: Solo por probar porque no me acuerdo ahorita quita la palabra bearer del token
+20/3/2026, 9:02 p. m. - +58 412-4421493: <Multimedia omitido>
+20/3/2026, 9:12 p. m. - Carlos Salazar CLSI: Ya cambio la cosa
+20/3/2026, 9:12 p. m. - Carlos Salazar CLSI: Ahora si haces el request..
+20/3/2026, 9:34 p. m. - +58 412-4421493: Desde odoo siempre se ha enviado con el bearer
+20/3/2026, 9:35 p. m. - Carlos Salazar CLSI: Postman lo agrega por ti
+20/3/2026, 9:39 p. m. - +58 412-4421493: Ahhh, vale
+20/3/2026, 9:39 p. m. - +58 412-4421493: aunque aún no retorna nada
+23/3/2026, 2:19 p. m. - +58 412-4421493: 
+23/3/2026, 2:19 p. m. - +58 412-4421493: <Multimedia omitido>
+23/3/2026, 2:19 p. m. - +58 412-4421493: <Multimedia omitido>
+23/3/2026, 2:37 p. m. - Silvino Escalona Unidigital: Buenas tardes. Comparte el JSON que estas enviando por favor
+23/3/2026, 2:42 p. m. - +58 412-4421493: {
+  "SerieStrongId": "50577a2e-e6f0-47b3-ae53-b22ac2702b5f",
+  "DocumentType": "FA",
+  "Number": "23",
+  "EmissionDateAndTime": "2026-03-20T16:20:29",
+  "Name": "MERCATO MARKET C.A.",
+  "FiscalRegistryCode": "J",
+  "FiscalRegistry": "501025290",
+  "Address": "MERCATO MARKET C.A.\nAv. Circunvalación del Sol, Edificio Santa Paula III, Sector F, Piso 1, Local C-101, Urb. Santa Paula, El Cafetal, Caracas\n\nCaracas MR 1080\nVenezuela",
+  "ShippingAddress": "MERCATO MARKET C.A. Av. Circunvalación del Sol, Edificio Santa Paula III, Sector F, Piso 1, Local C-101, Urb. Santa Paula, El Cafetal, Caracas  Caracas Miranda 1080 Venezuela",
+  "Phone": "2123310585",
+  "EmailTo": "michel@binauraldev.com",
+  "PaymentType": "2026-03-20T16:20:29",
+  "Currency": "VES",
+  "TaxPercentReduced": 8,
+  "IGTFPercentage": 3,
+  "TaxPercentSumptuary": 31,
+  "ConversionCurrency": "USD",
+  "ExchangeRate": 411.09,
+  "Details": [
+    {
+      "Description": "[COM-3P] Comisión por Venta a Terceros",
+      "Quantity": 3000,
+      "UnitPrice": 411.09,
+      "Amount": 1233270.0,
+      "taxPercent": 16.0,
+      "taxCode": "G",
+      "TaxAmount": 197323.2,
+      "IsExempt": false,
+      "OperationCode": "C4833",
+      "UnitPriceDiscount": 0.0,
+      "Discount": 0.0,
+      "AmountPlusDiscount": 1233270.0,
+      "TotalAmount": 1430593.2,
+      "ProductType": 1
+    }
+  ],
+  "PreviousBalance": 0,
+  "Tip": 0,
+  "TipVES": 0,
+  "GrandTotal": 1430593.2,
+  "GrandTotalVES": 3480.0,
+  "total": 1430593.2,
+  "totalVES": 3480.0,
+  "IGTFAmount": 0,
+  "IGTFAmountVES": 0,
+  "TaxBase": 1233270.0,
+  "TaxBaseReduced": 0.0,
+  "TaxBaseSumptuary": 0.0,
+  "SubTotal": 1233270.0,
+  "ExemptAmount": 0.0,
+  "TaxPercent": 16,
+  "TaxAmount": 197323.19999999998,
+  "TaxAmountReduced": 0.0,
+  "TaxAmountSumptuary": 0.0,
+  "ExemptAmountVES": 0.0,
+  "TaxBaseVES": 3000.0,
+  "TaxBaseReducedVES": 0.0,
+  "TaxBaseSumptuaryVES": 0.0,
+  "TaxAmountVES": 480.0,
+  "TaxAmountReducedVES": 0.0,
+  "TaxAmountSumptuaryVES": 0.0,
+  "SubTotalVES": 3000.0,
+  "Payments": [{"PaymentMethod": "tdd", "Currency": "VES", "ConversionCurrency": "USD", "Amount": 1160.0, "AmountVES": 2.8217665231457834, "PaymentDate": "2026-03-23T08:55:28", "ExchangeRate": 411.09, "Description": "DEBIN/2026/0003 (00000023)"}]
+}
+23/3/2026, 5:02 p. m. - Silvino Escalona Unidigital: Intenten de nuevo por favor
+23/3/2026, 5:11 p. m. - +58 412-4421493: Probamos digitalizando dos facturas y las dos se procesaron satisfactoriamente.
+Muchas gracias
+23/3/2026, 5:12 p. m. - +58 412-4421493: Adicionalmente, podrían indicarnos a que se debía el error anterior?
+Para poder identificarlo la próxima vez más rápido en caso de que ocurra
+24/3/2026, 9:59 a. m. - +58 424-5690853: <Multimedia omitido>
+24/3/2026, 9:59 a. m. - +58 424-5690853: <Multimedia omitido>
+24/3/2026, 10:04 a. m. - Silvino Escalona Unidigital: Buenos dias. Si, hay un error en la validacion ya lo vamos a corregir
+24/3/2026, 10:04 a. m. - +58 424-5690853: okk, gracias!
+24/3/2026, 10:22 a. m. - Silvino Escalona Unidigital: @⁨~Yuliana González⁩ una pregunta. Ustedes siempre envian un comprobante separado para la nota de credito? O es posible que envien en un mismo comprobante la factura y la nota de credito?
+24/3/2026, 10:23 a. m. - +58 424-5690853: Lo enviamos por separado, factura, luego nota de crédito. En este caso que estamos haciendo retenciones, hacemos la nota de crédito y se hacen dos comprobantes por separado, el de ret IVA y el otro de ret ISLR
+24/3/2026, 10:25 a. m. - Silvino Escalona Unidigital: Ok perfecto
+24/3/2026, 11:05 a. m. - Silvino Escalona Unidigital: Intenta de nuevo por favor, enviando los montos en positivo
+24/3/2026, 11:53 a. m. - +58 412-4421493: 
+24/3/2026, 11:53 a. m. - +58 412-4421493: <Multimedia omitido>
+24/3/2026, 11:53 a. m. - +58 412-4421493: <Multimedia omitido>
+24/3/2026, 11:53 a. m. - +58 412-4421493: <Multimedia omitido>
+24/3/2026, 12:04 p. m. - Silvino Escalona Unidigital: Intenta visualizar el pdf otra vez por favor
+24/3/2026, 12:10 p. m. - +58 412-4421493: <Multimedia omitido>
+24/3/2026, 12:22 p. m. - +58 424-5690853: Gracias, ya valide!!
+1/4/2026, 3:09 p. m. - +58 424-5690853: Buenas tardes!! Necesito el usuario y contraseña para el ambiente de prueba en Unidigital del cliente GNO y UNO, tengo las credenciales pero como tal su ambiente de Unidigital no, por lo que veo no tienen creado el usuario, eso debe crearlo el cliente o uds?
+1/4/2026, 3:23 p. m. - Yorman Rodríguez: Buenas tardes @⁨~Yuliana González⁩  vamos a revisar porque si tienes las credenciales de conexion a nuestro API  para el ambiente QA.. debes de tener los usuarios creados....
+1/4/2026, 3:23 p. m. - Yorman Rodríguez: Indícame con que usuario intentas ingresar.
+1/4/2026, 3:25 p. m. - Yorman Rodríguez: Eliminaste este mensaje.
+1/4/2026, 3:30 p. m. - Yorman Rodríguez: en espera
+1/4/2026, 3:30 p. m. - +58 424-5690853: Ya te indico que no lo tengo a la mano
+6/4/2026, 4:10 p. m. - +58 424-5690853: Buenas tardes! Ya logré ingresar al ambiente del cliente de GNO, requiero configurarle sucursales a la empresa Urgencias nueve once y serie A, serie B y serie C.
+6/4/2026, 4:35 p. m. - +58 424-5690853: el usuario es: mgarcia@gruponueveonce.com
+6/4/2026, 4:43 p. m. - Silvino Escalona Unidigital: Buenas tardes. Puede enviar esta solicitud al correo tecnologia@unidigital.global 
+
+Por favor indicar las series que necesitan y en el caso de las sucursales, el codigo, nombre y direccion
+7/4/2026, 4:26 p. m. - +58 424-5690853: Buenas tardes!! Ya estoy por enviar la información que me hicieron llegar, pero tengo una duda, ellos lo tienen de la siguiente manera: 
+
+Para *GNO* tienen sucursal 001 principal con serie A
+
+Para *UNO* tienen sucursal 001 principal con serie A 
+
+No hay problema?
+7/4/2026, 4:33 p. m. - +58 424-5690853: @⁨Silvino Escalona Unidigital⁩
+7/4/2026, 4:35 p. m. - Silvino Escalona Unidigital: Buenas tardes. No, no hay problema
+9/4/2026, 3:52 p. m. - +58 424-5690853: <Multimedia omitido>
+9/4/2026, 3:56 p. m. - Yonaiker Ocando: Buenas este es un valor que ustedes envian, pueder ser el codigo del producto si lo decian, se envia en el campo OperationCode dentro del detalle del documento.
+9/4/2026, 4:04 p. m. - +58 424-5690853: Mmmm okkkk, a que hace referencia OperationCode en la factura? que proposito tiene?
+9/4/2026, 4:11 p. m. - Yonaiker Ocando: deberia ser como tu mencionaste, un identificador o código de un producto o item.
+10/4/2026, 4:13 p. m. - +58 424-5690853: <Multimedia omitido>
+10/4/2026, 4:15 p. m. - Yorman Rodríguez: validando
+10/4/2026, 4:17 p. m. - +58 424-5690853: Urgencias nueve once: 
+*Sucursales:* 
+ 001 General - Dirección Fiscal: Calle Herrera Toro, Qta. Celmira, Las Mercedes, Sección Los Naranjos. *(Usara serie A)*
+002 El Rosal - Dirección Sucursal El Rosal: Av. Francisco de Miranda, entre Av.  Los Cortijos y segunda avenida, Torre Europa, Piso PB, Local 3, Urb. Campo Alegre, Chacao. *(Usara serie B)*
+003 La Candelaria - Dirección Sucursal La Candelaria: Calle Sur 21, entre esquina de Cervecería y Av. Este, Terreno y Casa S/N, La Candelaria, municipio Libertador. *(Usara serie C)*
+
+Para grupo nueve once: Usaran serie 0, sin sucursal.
+10/4/2026, 4:20 p. m. - Yorman Rodríguez: puede validar nuevamente
+10/4/2026, 4:21 p. m. - +58 424-5690853: no me sale nada, estoy ingresando con el usuario mgarcia@gruponueveonce.com
+10/4/2026, 4:23 p. m. - Yorman Rodríguez: Puede salir e ingresar nuevamente.
+10/4/2026, 4:25 p. m. - +58 424-5690853: <Multimedia omitido>
+10/4/2026, 4:29 p. m. - Silvino Escalona Unidigital: Buenas tardes, cierra e inicia sesion otra vez por favor
+10/4/2026, 4:34 p. m. - +58 424-5690853: <Multimedia omitido>
+10/4/2026, 4:38 p. m. - Silvino Escalona Unidigital: Ah si tambien faltaba agregarle ese rol. Por favor cierra e inicia sesion nuevamente
+10/4/2026, 4:56 p. m. - +58 424-5690853: Listo sucursales, muchas gracias. Ahora bien, pueden colocar las series como A B y C porfa, sin el resto del nombre
+10/4/2026, 4:56 p. m. - +58 424-5690853: <Multimedia omitido>
+10/4/2026, 5:03 p. m. - Yorman Rodríguez: puede validar nuevamente
+10/4/2026, 5:11 p. m. - +58 424-5690853: Listo✅
+10/4/2026, 5:11 p. m. - +58 424-5690853: Gracias!!
+14/4/2026, 2:25 p. m. - +58 424-5690853: Hola buenas tardes!!
+14/4/2026, 2:25 p. m. - +58 424-5690853: Estamos haciendo pruebas con el cliente GNO
+14/4/2026, 2:25 p. m. - +58 424-5690853: Para urgencias nueve once, digitalizamos factura y en odoo nos muestra el ID
+14/4/2026, 2:25 p. m. - +58 424-5690853: pero cuando la buscamos en el ambiente de unidigital no se ve, ni en UNO ni en GNO
+14/4/2026, 2:26 p. m. - +58 424-5690853: <Multimedia omitido>
+14/4/2026, 2:26 p. m. - +58 424-5690853: pueden ayudarnos con eso porda
+14/4/2026, 2:27 p. m. - Carlos Salazar CLSI: Hola es un tema de configuracion en la seguridad, @⁨Yorman Rodríguez⁩ revisa.
+14/4/2026, 2:28 p. m. - Yorman Rodríguez: Buenas tardes... con que usuario está ingresando al portal de QA ????
+14/4/2026, 2:32 p. m. - Yorman Rodríguez: Puede salir e ingresar nuevamente... ya fueron otorgados los roles.
+14/4/2026, 2:32 p. m. - +58 424-5690853: usuario mgarcia@gruponueveonce.com
+14/4/2026, 2:34 p. m. - +58 424-5690853: Listo!! Ya se ven
+15/4/2026, 4:08 p. m. - +58 424-5690853: Buenass!! Como están?
+15/4/2026, 4:10 p. m. - +58 424-5690853: Acabo de enviar un correo a tecnologia@unidigital.global con las imágenes de firma, sello y logo que se necesitan para que GNO pueda digitalizar retenciones
+15/4/2026, 4:12 p. m. - Yorman Rodríguez: Buenas tardes.. Estas imágenes las puede subir usted directamente por el portal sin ningún problema... Después de subirlas, pasan por un proceso de revisión y cuando estén activas, logrará enviar las retenciones.
+15/4/2026, 4:13 p. m. - Yorman Rodríguez: indiqueme el usuario que va a efectuar esta carga de imagenes para darle el rol y enviarle un pequeño video de como realizarlo
+15/4/2026, 4:14 p. m. - +58 424-5690853: Buenísimo!! usuario mgarcia@gruponueveonce.com
+15/4/2026, 4:14 p. m. - Yorman Rodríguez: ok... debe salir e ingresar nuevamente
+15/4/2026, 4:15 p. m. - Yorman Rodríguez: por aqui le dejo el video de como realizarlo
+15/4/2026, 4:15 p. m. - Yorman Rodríguez: <Multimedia omitido>
+15/4/2026, 4:55 p. m. - Yorman Rodríguez: NOTA: La firma debe ir aparte en fondo transparente y legible, y el sello debe ir aparte con fondo transparente.
+15/4/2026, 4:56 p. m. - +58 424-5690853: Si, ya me fije jaja, ya se les pidio por separado
+22/4/2026, 9:08 a. m. - +58 424-5690853: Buenos dias! Como estan?
+22/4/2026, 9:09 a. m. - +58 424-5690853: Ayer haciendo pruebas de retenciones IVA/ISLR para el cliente GNO me di cuenta que odoo esta enviando la retencion y muesta que esta digitalizado
+22/4/2026, 9:09 a. m. - +58 424-5690853: pero al ingresar al ambiente de prueba de GNO
+22/4/2026, 9:09 a. m. - +58 424-5690853: no me aparece la opcion de retenciones, en urgencias si me aparece pero en GNO no
+22/4/2026, 9:14 a. m. - Yorman Rodríguez: Buenos dias revisando
+22/4/2026, 9:17 a. m. - Yorman Rodríguez: Debe salir e ingresar nuevamente... ya le debería salir para la búsqueda.
+22/4/2026, 9:37 a. m. - +58 424-5690853: Correcto, listo!! Gracias
+27/4/2026, 9:47 a. m. - +58 424-5690853: Buen dia, como estan?
+27/4/2026, 9:48 a. m. - +58 424-5690853: <Multimedia omitido>
+27/4/2026, 9:57 a. m. - Yonaiker Ocando: Buenos dias
+27/4/2026, 9:58 a. m. - Yonaiker Ocando: nos puedes enviar el error que da da al enviar el documento?
+27/4/2026, 9:59 a. m. - +58 424-5690853: <Multimedia omitido>
+27/4/2026, 10:02 a. m. - Yonaiker Ocando: Efectivamente, ese mensaje indica que falta que envie la sucursal, es decir el campo SucursalStrongId, aqui deben enviar el GUID de dicha sucursal.
+27/4/2026, 10:02 a. m. - Yonaiker Ocando: puedes confirmar lo que estan enviando en el campo de SucursalStrongId
+27/4/2026, 10:03 a. m. - +58 424-5690853: Si entiendo, pero Grupo nueve once no tiene sucursales, Urgencias nueve once si y son las que se ven en el ambiente de GNO
+27/4/2026, 10:04 a. m. - +58 424-5690853: okk
+27/4/2026, 10:14 a. m. - Yonaiker Ocando: <Multimedia omitido>
+27/4/2026, 10:14 a. m. - Yonaiker Ocando: <Multimedia omitido>
+27/4/2026, 10:25 a. m. - +58 424-5690853: Exacto! Las sucursales se mandaron a crear con Uds en urgencias, pero veo que me salen en grupo nueve once.
+
+Se va a revisar que se está enviando en SucursalStrongId, aunque en nuestro ambiente de odoo no está activo sucursales, les aviso.
+27/4/2026, 10:29 a. m. - Yonaiker Ocando: ok,  requieres que desactivemos esta regla por ahora?
+
+de igual forma tienen que implementarla para las pruebas y el pase a producción.
+27/4/2026, 10:37 a. m. - +58 424-5690853: No desactiven, mandaré a revisar y confirmo
+27/4/2026, 10:40 a. m. - Yonaiker Ocando: vale, igual lo que debes enviar para que el documento pase es el SucursalStrongId que es un GUID de la Sucursal, esto lo obtienes de este endpoint: https://qa.unidigital.global/digitalinvoice-core/commercialOffice
+27/4/2026, 10:41 a. m. - Yonaiker Ocando: SI tienes alguna duda de la documentación, nos comentas.
+28/4/2026, 11:53 a. m. - +58 412-3543994: Muy buenos dias, espero se encuentren bien, tengo una consulta  ¿Para la digitalizacion de retenciones de Iva y de Islr se toma en cuenta el campo "SucursalStrongId"? o siempre las retenciones toman la sucursal principal de la empresa?
+28/4/2026, 11:54 a. m. - Yonaiker Ocando: Buenos días. Para el caso de las retenciones no envíes este campo
+28/4/2026, 4:49 p. m. - +58 424-5690853: Hola, para el caso de retenciones se requiere enviar con serie?
+28/4/2026, 4:51 p. m. - Yonaiker Ocando: Buenas tardes, si es necesario enviar la serie, lo que se recomienda es utilizar una solo seria para manejar las retenciones, podrian usar la serie 0.
+7/5/2026, 10:48 a. m. - +58 424-5690853: Buen día! Como están? Tengo un consulta, para el tema de retenciones se requiere ajuro mandar el nro de control? El cliente GNO me comenta que ellos normalmente solo muestran en sus retenciones el nro de comprobante, mas no el de control. 
+
+Quisiera saber si por tema legal de factura es mejor mostrarlo o si no habría problema es no mandar ese campo al digitalizar.
+7/5/2026, 10:52 a. m. - Silvino Escalona Unidigital: Buenos dias. Deberian enviar el numero de control
+7/5/2026, 10:54 a. m. - +58 424-5690853: Okkk!! Les informaré, gracias
+7/5/2026, 12:03 p. m. - +58 412-3543994: <Multimedia omitido>
+7/5/2026, 12:05 p. m. - Stefan Castillo Unidigital: Buenas tardes
+7/5/2026, 12:05 p. m. - Stefan Castillo Unidigital: Estamos presentando una intermitencia en estos momentos
+7/5/2026, 12:06 p. m. - Stefan Castillo Unidigital: Estamos trabajando para reestablecer el servicio
+7/5/2026, 12:11 p. m. - +58 412-3543994: ok, gracias
+15/5/2026, 10:00 a. m. - +58 424-5690853: hola, buen dia
+15/5/2026, 10:02 a. m. - Silvino Escalona Unidigital: Buenos dias
+15/5/2026, 10:05 a. m. - +58 424-5690853: <Multimedia omitido>
+15/5/2026, 10:13 a. m. - Silvino Escalona Unidigital: Vuelvan a intentar por favor
+15/5/2026, 10:17 a. m. - +58 424-5690853: <Multimedia omitido>
+15/5/2026, 10:26 a. m. - Silvino Escalona Unidigital: Puedes compartir el json que estan enviando?
+15/5/2026, 10:28 a. m. - +58 424-5690853: Voy
+15/5/2026, 10:47 a. m. - +58 424-5690853: {
+  "SerieStrongId": "39938b51-2faa-4291-b3fb-518e5e8ef984",
+  "DocumentType": "FA",
+  "Number": "8",
+  "EmissionDateAndTime": "2026-05-15T10:44:56",
+  "Name": "YULIANA 1",
+  "FiscalRegistryCode": "V",
+  "FiscalRegistry": "100000031",
+  "Address": "YULIANA 1\n11\n\nCARACAS 1041 1\nVenezuela",
+  "ShippingAddress": "YULIANA 1 11  CARACAS CARACAS 1 Venezuela",
+  "Phone": "+58 424-5690853",
+  "EmailTo": "yuliana@binaural.com.ve",
+  "PaymentType": "2026-05-15T10:44:56",
+  "Currency": "VES",
+  "TaxPercentReduced": 8,
+  "IGTFPercentage": 3,
+  "TaxPercentSumptuary": 31,
+  "ConversionCurrency": "VES",
+  "Details": [
+    {
+      "Description": "17 OH PROGESTERONA",
+      "Quantity": 1,
+      "UnitPrice": 477625.9,
+      "Amount": 477625.9,
+      "taxPercent": 0,
+      "taxCode": "E",
+      "TaxAmount": 0.0,
+      "IsExempt": true,
+      "OperationCode": "C963571",
+      "AmountPlusDiscount": 477625.9,
+      "TotalAmount": 477625.9,
+      "ProductType": 1
+    },
+    {
+      "Description": "AC ANTI GLIADINA IGA",
+      "Quantity": 1,
+      "UnitPrice": 248365.468,
+      "Amount": 248365.468,
+      "taxPercent": 0,
+      "taxCode": "E",
+      "TaxAmount": 0.0,
+      "IsExempt": true,
+      "OperationCode": "C963572",
+      "AmountPlusDiscount": 248365.468,
+      "TotalAmount": 248365.468,
+      "ProductType": 1
+    }
+  ],
+  "PreviousBalance": 0,
+  "Tip": 0,
+  "TipVES": 0,
+  "GrandTotal": 725991.368,
+  "GrandTotalVES": 725991.368,
+  "total": 725991.368,
+  "totalVES": 725991.368,
+  "IGTFAmount": 0,
+  "IGTFAmountVES": 0,
+  "TaxBase": 0.0,
+  "TaxBaseReduced": 0.0,
+  "TaxBaseSumptuary": 0.0,
+  "SubTotal": 725991.368,
+  "ExemptAmount": 725991.368,
+  "TaxPercent": 16,
+  "TaxAmount": 0.0,
+  "TaxAmountReduced": 0.0,
+  "TaxAmountSumptuary": 0.0,
+  "ExemptAmountVES": 725991.368,
+  "TaxBaseVES": 0.0,
+  "TaxBaseReducedVES": 0.0,
+  "TaxBaseSumptuaryVES": 0.0,
+  "TaxAmountVES": 0.0,
+  "TaxAmountReducedVES": 0.0,
+  "TaxAmountSumptuaryVES": 0.0,
+  "SubTotalVES": 725991.368,
+  "Payments": []
+}
+15/5/2026, 11:10 a. m. - Silvino Escalona Unidigital: Intenta de nuevo por favor
+15/5/2026, 11:15 a. m. - +58 424-5690853: Listo!! Gracias
+19/5/2026, 10:30 a. m. - +58 424-5690853: <Multimedia omitido>
+19/5/2026, 10:48 a. m. - Yonaiker Ocando: Buenos dias, respondiendo tus consults.
+
+1. Actualmente Unidigital acepta todas estas monedas que comentas, puedes seguir haciendo pruebas en el ambiente QA, bajo que empresa la estarias haciendo MDS?
+
+2. Para la tabla de los metodos de pago por parte del SENIAT no nos comentaron nada de que es obligatorio, ciertamente, si envian este array de Payments vacio la plantilla no muestra la tabla en el formato.
+19/5/2026, 10:55 a. m. - +58 424-5690853: Con respecto al punto 1, es algo interno de Binaural. Para próximas migraciones de versiones. 
+
+Con el punto 2, entonces podemos mandar la factura sin el método de pago aunque ya la factura esté paga no? <Se editó este mensaje.>
+19/5/2026, 10:59 a. m. - Yonaiker Ocando: 1. Ok, tienes el ambiente de Binaural en Qa para las pruebas que necesitas. 
+
+2. No no hay problema, mi recomendación es, si ya lo tienes envíalo, igual no pasa nada si no lo envían, si nunca has echo pruebas con esto te recomendaría enviar unas pruebas reales al ambiente de Qa de mds y visualizar que todo salga correcto.
+19/5/2026, 11:21 a. m. - +58 424-5690853: Si hemos probado con eso antes pero ahora el cliente no quiere que se visualicen… listo, gracias por el apoyo.
+19/5/2026, 11:22 a. m. - Yonaiker Ocando: igual te recomendaria que envies una en QA por si, cualquier consulta nos comentas.
+19/5/2026, 3:47 p. m. - +58 424-5690853: <Multimedia omitido>
+19/5/2026, 3:48 p. m. - Yonaiker Ocando: Buenas, el error indica que dejaste un Batch o Ciclo abierto, debe cerrarlo para poder enviar otro.
+19/5/2026, 5:08 p. m. - +58 424-5690853: Como se cierra el ciclo? Nunca hemos trabajado con eso
+19/5/2026, 5:16 p. m. - Yonaiker Ocando: Tenemos un endpoint para esto en la documentación. Tiendas acceso a ella?
+19/5/2026, 5:31 p. m. - +58 424-5690853: Si
+19/5/2026, 5:36 p. m. - +58 424-5690853: Tengo ciertas dudas al respecto... 
+1. Un ciclo es igual a lote?
+2. Se abre y se cierra ciclo en que momento? Depende de ustedes o de nosotros?
+3. Para que es utilizado?
+Hasta ahora no nos habiamos topado con eso, nosotros no estamos haciendo peticiones correspondientes a ciclos.
+20/5/2026, 8:24 a. m. - Yonaiker Ocando: Buenos dias, respondiendo tus consulta.
+20/5/2026, 8:26 a. m. - Yonaiker Ocando: 1. Un lote, ciclo o batch es el mismo concepto.
+2. Depende si tiene implementa la facturacion en linea que esto es automatico y transparente par ustedes o si tiene la de lote que cad proceso tiene su endpoint (abrir, agregar doc, cerrar, aprobar y cancelar)
+3.  aqui no entendi bien la consulta
+20/5/2026, 10:58 a. m. - +58 424-5690853: Gracias! Otra pregunta, las retenciones entran en la facturación por lote? O solo acepta documentos factura, nc, nd, guías de despacho?
+20/5/2026, 10:59 a. m. - Silvino Escalona Unidigital: Buenos dias, las retenciones solo se pueden enviar en linea (de una en una) en el endpoint /createretention. Los ciclos solo aceptan los otros tipos de documentos como mencionas <Se editó este mensaje.>
+20/5/2026, 11:33 a. m. - +58 424-5690853: Perfecto!! Para confirmar, cada serie maneja ciclos distintos? Es decir, al enviar las facturas por lotes, debo mandar por serie? 
+Un ciclo para serie A, un ciclo para serie B y así sucesivamente
+20/5/2026, 11:52 a. m. - Silvino Escalona Unidigital: Cuando abres un ciclo, le debes pasar el StrongId de una serie. Todos los documentos que agregues a ese ciclo estarán asociados a esa misma serie
+20/5/2026, 12:02 p. m. - +58 424-5690853: Gracias
+20/5/2026, 3:26 p. m. - +58 424-5690853: Hola, los datos del contacto: teléfono y correo siempre son obligatorios para enviar la factura a digitalizar?
+20/5/2026, 3:34 p. m. - Silvino Escalona Unidigital: Si, es necesario que envíes un valor en esos campos
+20/5/2026, 3:35 p. m. - +58 424-5690853: Ok! Quería confirmar, el cliente Gno me está preguntando si no es posible quitar esos campos obligatorios, que puedan o no mandarlos
+20/5/2026, 4:18 p. m. - +58 424-5690853: Es obligatorio mandar el nro de telf en la factura digitalizada? es decir,  mostrarla en la factura
+20/5/2026, 4:20 p. m. - +58 424-5690853: <Multimedia omitido>
+20/5/2026, 4:35 p. m. - Silvino Escalona Unidigital: Si, debe ser mostrada en la factura siguiendo el formato que nos indico el seniat
+21/5/2026, 10:01 a. m. - +58 424-5690853: <Multimedia omitido>
+21/5/2026, 10:17 a. m. - Silvino Escalona Unidigital: Buenos dias. Ese valor lo recibimos en el campo Extra.Period. Actualmente estamos recibiendo esto por ejemplo
+
+{
+  "SpecialTaxPayer": true,
+  "ClientNumber": "0",
+  "Period": "01/03/2026 AL 31/03/2026"
+}
+
+En cuanto a qué hace referencia y qué tasa se utiliza, creo que ya deberías consultarlo con MDS
+22/5/2026, 3:22 p. m. - +58 424-5690853: Buenas tardes!! Vengo a consultarles otra cosa, como se hace en caso de necesitar anular una retencion por equivocacion de datos? Se que para facturas, no se anulan, se crea una nota de credito pero para retenciones cual es el procedimiento?
+22/5/2026, 3:24 p. m. - Silvino Escalona Unidigital: Buenas tardes. Se debería anular y volver a transmitir, pero es importante que se comuniquen con el proveedor para que esté al tanto y no haga una declaración incorrecta
+22/5/2026, 3:27 p. m. - +58 424-5690853: ok, anulo desde el ambiente de unidigital y se transmite la retencion correcta, al momento de declaracion se deben mostrar ambas no? la anulada y la correcta?
+27/5/2026, 10:21 a. m. - +58 424-5690853: Buen día, quisiera saber si ustedes permiten contactos con correo o nro de telf duplicado. Es decir: contacto María contactos correo prueba@gmail.com y Jesús con correo prueba@gmail.com
+27/5/2026, 10:27 a. m. - Silvino Escalona Unidigital: Buenos dias. Si es permitido
+27/5/2026, 10:27 a. m. - +58 424-5690853: Okk, gracias
+29/5/2026, 12:54 p. m. - +58 424-5690853: Buenos días, tengo una consulta con respecto a su plantilla de documentos. Tenemos el caso de un cliente que requiere modificar múltiples cosas en su plantilla, ejemplo: 
+
+Todos los documentos:
+
+1 -  Ubicación de información de sucursales no esta bien. Se cofunde con la información del cliente. (Los datos del propietario y el cliente no tienen separación por tanto puede tender a confundir) 
+
+2- falta numero de telefono de Nueve Once y Urgencias en datos de factura
+
+3- Tasa de cambio no debería aparecer en ese lugar (membrete de la factura). Si en la coletilla. 
+
+6 - Campo moneda no debería aparecer. Esto lo resuelve la coletilla. 
+
+7 - Las lineas de articulos no deben incluir el campo de alicuota y descuento
+
+8 - el descuento y los impuestos deben estar en el total de la factura. 
+
+Notas de crédito: 
+
+1- No debería aparecer el campo condiciones de pago. 
+
+Cómo se procede en estos casos? Ustedes manejan múltiples plantillas o hacen personalizaciones por clientes? 
+
+En todo caso, esto lo manejan ustedes o nosotros?
+29/5/2026, 1:33 p. m. - Yorman Rodríguez: Buenas tardes Sra. @⁨~Yuliana González⁩  como esta... le indico... la plantilla que tiene actualmente es la estándar que está aprobada por el Seniat. Se pueden hacer ajustes en ella que no interrumpan o modifiquen la zona de los datos que ya  fue establecida por este ente... Si desea, puede enviarnos en una de nuestras plantillas cómo la requiere y evaluaremos su solicitud... Creo que todo lo podemos hacer en conjunto y llegar a un consenso... Primero vamos con el punto 1... Le parece.
+29/5/2026, 1:33 p. m. - Yorman Rodríguez: y vamos realizando pruebas en ambiente QA
+29/5/2026, 2:20 p. m. - +58 424-5690853: Ok! El cliente que lo requiere es GNO, pero quisiera estar segura si esto lo hacen ustedes directamente o nosotros? En caso afirmativo, lo hablan directo con ellos?
+29/5/2026, 2:41 p. m. - Yorman Rodríguez: Lo podemos hacer nosotros... con las sugerencias de ellos... indicándolas en las plantillas... Por supuesto, ustedes, como son los integradores, deben de hacer ajustes también por si hay que crear un campo o etiqueta nueva en la plantilla... Esperamos que GNO nos indique estas sugerencias.
+29/5/2026, 2:44 p. m. - +58 424-5690853: Perfecto! Ya les estoy haciendo solicitud de todos los requerimientos y como estan manejando los formatos ellos actualmente
+2/6/2026, 10:45 a. m. - Yorman Rodríguez: @⁨~Yuliana González⁩  buenos dias... disculpa .. como se llama el campo nuevo que afectará los totales de la factura ????
+2/6/2026, 10:45 a. m. - Yorman Rodríguez: Que no es descuento.
+2/6/2026, 10:51 a. m. - +58 424-5690853: Deducible
+2/6/2026, 10:53 a. m. - +58 424-5690853: Una pregunta que se me acaba presentar. Para el caso de enviar la factura con precios en USD (en las líneas de productos), se puede mostrar en esa línea precio unitario en USD y en VES? O solo se puede mostrar en USD y mostrar los bolívares en la totalizacion? @⁨Yorman Rodríguez⁩
+2/6/2026, 11:12 a. m. - Yorman Rodríguez: Solo en la moneda del documento
+2/6/2026, 11:34 a. m. - +58 424-5690853: Es decir, si la mando en USD las líneas solo en USD, y así igual en VES?
+2/6/2026, 11:39 a. m. - Yorman Rodríguez: si
+2/6/2026, 2:42 p. m. - +58 412-3543994: Buenas tardes, dentro de un lote puedo agregar retenciones? Veo que en la documentación dice que en un ciclo puedo agregar Facturas, notas de débito y crédito, pero no veo que se puedan agregar retenciones para poder digitalizar retenciones por lotes
+2/6/2026, 2:43 p. m. - +58 412-3543994: Por fa me confirman si es así o tienen habilitado un endpoint específico para ese caso
+2/6/2026, 2:45 p. m. - Silvino Escalona Unidigital: Buenas tardes. Las retenciones solo se pueden enviar una a una, no se pueden agregar a un ciclo
+2/6/2026, 2:49 p. m. - +58 412-3543994: Ok, gracias!
+2/6/2026, 5:17 p. m. - +58 424-5690853: <Multimedia omitido>
+5/6/2026, 9:05 a. m. - Stefan Castillo Unidigital: <Multimedia omitido>
+5/6/2026, 9:05 a. m. - Stefan Castillo Unidigital: La propiedad PaymentType no puede ir nula o vacia
+5/6/2026, 9:05 a. m. - Stefan Castillo Unidigital: Debe tener un valor
+5/6/2026, 9:05 a. m. - Stefan Castillo Unidigital: Tales como: 
+
+"CONTADO"
+"CRÉDITO"
+"PAGO A 5 CUOTAS"
+5/6/2026, 9:05 a. m. - Stefan Castillo Unidigital: Etc
+9/6/2026, 4:25 p. m. - +58 424-5690853: Buenas tardes! Como están? En la reunión con GNO quedamos en que agregarían el campo deducible en la factura y nos darían el JSON para enviar nosotros la información. Podrían enviarnos el JSON porfa @⁨Yorman Rodríguez⁩
+12/6/2026, 3:04 p. m. - +58 424-5690853: <Multimedia omitido>
+12/6/2026, 3:07 p. m. - Carlos Salazar CLSI: Hola @⁨~Yuliana González⁩ aun no tenemos claro el tema del Deducible
+12/6/2026, 3:09 p. m. - Carlos Salazar CLSI: @⁨Juan Blanco Unidigital⁩ por favor modifica la plantilla
+12/6/2026, 3:12 p. m. - +58 424-5690853: El deducible es un tipo de descuento que ellos manejan, en la reunion les comentaron que iban a agregar en la totalizacion de la factura, bajo la parte de descuento el campo deducible y que nos pasarian el json para poder enviar la info de odoo a undigital
+12/6/2026, 3:12 p. m. - +58 424-5690853: <Multimedia omitido>
+12/6/2026, 3:15 p. m. - Carlos Salazar CLSI: El tema del deducible hay que validarlo con mas profundidad.
+12/6/2026, 3:15 p. m. - Carlos Salazar CLSI: En el API solo manejamos dos tipos de descuentos
+12/6/2026, 3:15 p. m. - Carlos Salazar CLSI: Por item y global
+12/6/2026, 3:24 p. m. - Carlos Salazar CLSI: @⁨~Yuliana González⁩ nos puedes mostrar un caso real del deducible?
+12/6/2026, 3:27 p. m. - +58 424-5690853: <Multimedia omitido>
+12/6/2026, 3:28 p. m. - +58 424-5690853: <Multimedia omitido>
+12/6/2026, 3:30 p. m. - +58 424-5690853: <Multimedia omitido>
+12/6/2026, 4:08 p. m. - Carlos Salazar CLSI: No deberia estar debajo, porque interrumpiria el crecimiento de los metodos de pago
+19/6/2026, 9:23 a. m. - +58 424-5690853: Buenos días! Como están? Con respecto al cliente GNO y el tema del deducible. 
+
+Ese Custom que tienen ellos es un descuento global que usan con ciertos clientes, podría enviarse la información como un descuento global pero debe verse la palabra deducible en la totalizacion. 
+
+Creen necesario realizar una reunión para que Uds pidan más información por lo que me comentaron hace una semana? Quisiéramos saber para poder estimar un tiempo de entrega al cliente. 
+
+Gracias.
+22/6/2026, 9:09 a. m. - +58 424-5690853: Buen día, qué respuesta me tienen para el campo de deducible?
+23/6/2026, 4:04 p. m. - +58 424-5690853: Hola, como están? requerimos el JSON para el deducible @⁨Yorman Rodríguez⁩ @⁨Silvino Escalona Unidigital⁩
+23/6/2026, 4:57 p. m. - Carlos Salazar CLSI: @⁨~Yuliana González⁩ por favor haz una prueba enviando lo que en teoria es deducible pero en el campo Descuento en el encabezado del JSON
+23/6/2026, 4:57 p. m. - Carlos Salazar CLSI: Discount
+23/6/2026, 4:57 p. m. - Carlos Salazar CLSI: No en el descuento de los Details (items facturados) sino en Discount
+26/6/2026, 10:09 a. m. - +58 424-5690853: Buen día, podría hacer la prueba ahorita? @⁨Carlos Salazar CLSI⁩
+26/6/2026, 10:31 a. m. - Carlos Salazar CLSI: Hola..si
+8/7/2026, 9:31 a. m. - +58 424-5690853: Buen día, como están? Necesito activar en nuestro portal de binaural el envío por correo electrónico
+8/7/2026, 9:51 a. m. - Yorman Rodríguez: Buenos días, @⁨~Yuliana González⁩  como esta
+8/7/2026, 9:52 a. m. - +58 424-5690853: Chévere!!
+8/7/2026, 9:53 a. m. - Yorman Rodríguez: Necesita que las pruebas que están en nuestra plataforma de QA... se envíen por correo...???
+8/7/2026, 9:54 a. m. - +58 424-5690853: Si, que llegue al contacto de la factura
+8/7/2026, 9:55 a. m. - Yorman Rodríguez: ojo estos correos estan controlados por ustedes...verdad...
+8/7/2026, 9:55 a. m. - Yorman Rodríguez: es para que no le llegue al usuario final.... como son pruebas...
+8/7/2026, 9:55 a. m. - +58 424-5690853: Si, estamos usando correos internos corporativos
+8/7/2026, 9:56 a. m. - Yorman Rodríguez: actualmente hay 1100 correos para enviar... esta deacuerdo que se envien... <Se editó este mensaje.>
+8/7/2026, 9:56 a. m. - Yorman Rodríguez: mil cien correos
+8/7/2026, 9:59 a. m. - Yorman Rodríguez: @⁨~Yuliana González⁩, indíqueme si activamos este envío para estos 1100 documentos de todas las series que manejan en el ambiente QA
+8/7/2026, 10:00 a. m. - +58 424-5690853: No podrían enviarse a partir de la que vaya a hacer en este momento? O ajuro se mandan los 1100?
+8/7/2026, 10:00 a. m. - Yorman Rodríguez: dejeme validar...
+8/7/2026, 10:07 a. m. - +58 424-5690853: Ok
+8/7/2026, 10:20 a. m. - Yorman Rodríguez: ok... a todos estos documentos le cambiamos el estatus para que aparezca enviado y a partir de este momento, cada documento que envíe en el ambiente de pruebas se enviará por correo.
+8/7/2026, 10:39 a. m. - +58 424-5690853: Muchas gracias! Ya probamos
+8/7/2026, 11:41 a. m. - ‎~ Yuliana González añadió a Karem Castellanos 🛜 Binaural.
+8/7/2026, 11:42 a. m. - +58 424-5690853: Buen día, acabo de añadir a la Gerebte de Atención al Cliente @⁨Karem Castellanos 🛜 Binaural⁩
+8/7/2026, 11:43 a. m. - Karem Castellanos 🛜 Binaural: Hola feliz tarde! Gracias
+
+Saludos
+8/7/2026, 12:11 p. m. - +58 424-5690853: @⁨Yorman Rodríguez⁩ Este es el mensaje que me sale al enviar el deducible para el caso de GNO, en lo que este el programador disponible te enviamos como se esta mandando internamente 
+
+*Operación no válida*
+
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. La propiedad AmountPlusDiscount:2643326.55 no coincide con la resta de (Amount - Discount), que es 2937029.5
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. El TotalAmount (2643326.55), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (2937029.5)
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad AmountPlusDiscount:317199.186 no coincide con la resta de (Amount - Discount), que es 352443.54
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad TaxAmount (50751.86976), no coincide con el cálculo (AmountPlusDiscount: 352443.54 * TaxPercent: 16.0) / 100 que es (56390.9664)
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. El TotalAmount (367951.05575999996), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (408834.5064) <Se editó este mensaje.>
+8/7/2026, 12:12 p. m. - +58 424-5690853: <Multimedia omitido>
+8/7/2026, 12:12 p. m. - +58 424-5690853: <Multimedia omitido>
+8/7/2026, 12:27 p. m. - Silvino Escalona Unidigital: Buenas tardes. Por favor comparte el JSON que estan enviando
+8/7/2026, 3:06 p. m. - Silvino Escalona Unidigital: Quedamos atentos por el JSON para validar el error
+8/7/2026, 3:06 p. m. - +58 424-5690853: El programador está en el sistema, en un momento se los enviamos
+8/7/2026, 3:34 p. m. - +58 424-5690853: ok, al digitalizar me sale este mensaje: 
+Operación no válida
+
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. La propiedad AmountPlusDiscount:2643326.55 no coincide con la resta de (Amount - Discount), que es 2937029.5
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. El TotalAmount (2643326.55), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (2937029.5)
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad AmountPlusDiscount:317199.186 no coincide con la resta de (Amount - Discount), que es 352443.54
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad TaxAmount (50751.86976), no coincide con el cálculo (AmountPlusDiscount: 352443.54 * TaxPercent: 16.0) / 100 que es (56390.9664)
+[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. El TotalAmount (367951.05575999996), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (408834.5064)
+
+Lo que se manda es esto: 
+
+{"SerieStrongId": "f0752098-3b28-4722-9b56-4c3201c004b4", "DocumentType": "FA", "Number": "14484", "EmissionDateAndTime": "2026-07-08T15:27:08", "Name": "YULIANA G.", "FiscalRegistryCode": "V", "FiscalRegistry": "221811468", "Address": "YULIANA G.\n11\n\nBarquisimeto LR 1\nVenezuela", "ShippingAddress": "YULIANA G. 11  Barquisimeto Lara 1 Venezuela", "Phone": "+58 424-5690853", "EmailTo": "yuliana@binaural.com,ve", "PaymentType": "Contado", "Currency": "VES", "TaxPercentReduced": 8, "IGTFPercentage": 3.0, "TaxPercentSumptuary": 31, "ConversionCurrency": "USD", "ExchangeRate": 587.4059, "Details": [{"Description": "17 OH PROGESTERONA", "Quantity": 5, "UnitPrice": 587405.9, "Amount": 2937029.5, "taxPercent": 0, "taxCode": "E", "TaxAmount": 0.0, "IsExempt": true, "OperationCode": "C1273568", "AmountPlusDiscount": 2643326.55, "TotalAmount": 2643326.55, "ProductType": 1}, {"Description": "AC ANTI ENDOMISIALES", "Quantity": 1, "UnitPrice": 352443.54, "Amount": 352443.54, "taxPercent": 16.0, "taxCode": "G", "TaxAmount": 50751.86976, "IsExempt": false, "OperationCode": "C1273570", "AmountPlusDiscount": 317199.186, "TotalAmount": 367951.05575999996, "ProductType": 1}], "PreviousBalance": 0, "Note1": "prueba", "Note2": "El tipo de cambio referencial aplicado es de Bs 587,4059 de fecha 08/07/2026 según la regulación No 19-05-01 del BCV (Gaceta Oficial, 02/02/2019) y de conformidad con lo previsto en las normas generales de emisión de factura y otros documentos (Gaceta Oficial Nro 39.795 del 08/11/2011)", "Note3": "", "Tip": 0, "TipVES": 0, "GrandTotal": 3011277.60576, "GrandTotalVES": 5126.400000000001, "total": 3011277.60576, "totalVES": 5126.400000000001, "IGTFAmount": 0, "IGTFAmountVES": 0, "TaxBase": 317199.186, "TaxBaseReduced": 0.0, "TaxBaseSumptuary": 0.0, "SubTotal": 2960525.736, "ExemptAmount": 2643326.55, "TaxPercent": 16, "TaxAmount": 50751.86976, "TaxAmountReduced": 0.0, "TaxAmountSumptuary": 0.0, "ExemptAmountVES": 4500.0, "TaxBaseVES": 540.0, "TaxBaseReducedVES": 0, "TaxBaseSumptuaryVES": 0, "TaxAmountVES": 86.4, "TaxAmountReducedVES": 0.0, "TaxAmountSumptuaryVES": 0.0, "SubTotalVES": 5040.0, "Payments": [], "SucursalStrongId": "4afc4f6b-c6ba-4738-b01d-5a97d6a748ad"}
+
+y la respuesta es esta: 
+
+{"result": null, "errors": [{"internalPosition": 1, "documentType": "FA", "number": 14484, "fiscalRegistry": "221811468", "name": "YULIANA G.", "emissionDateAndTime": "2026-07-08T15:27:08", "address": "YULIANA G.\n11\n\nBarquisimeto LR 1\nVenezuela", "currency": "VES", "errors": [{"errorType": "BusinessRule", "whatIsEval": "DetailsMustBeValid", "errorMessage": "Analizando el detalle 17 OH PROGESTERONA del documento 14484. La propiedad AmountPlusDiscount:2643326.55 no coincide con la resta de (Amount - Discount), que es 2937029.5"}, {"errorType": "BusinessRule", "whatIsEval": "DetailsMustBeValid", "errorMessage": "Analizando el detalle 17 OH PROGESTERONA del documento 14484. El TotalAmount (2643326.55), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (2937029.5)"}, {"errorType": "BusinessRule", "whatIsEval": "DetailsMustBeValid", "errorMessage": "Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad AmountPlusDiscount:317199.186 no coincide con la resta de (Amount - Discount), que es 352443.54"}, {"errorType": "BusinessRule", "whatIsEval": "DetailsMustBeValid", "errorMessage": "Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad TaxAmount (50751.86976), no coincide con el cálculo (AmountPlusDiscount: 352443.54 * TaxPercent: 16.0) / 100 que es (56390.9664)"}, {"errorType": "BusinessRule", "whatIsEval": "DetailsMustBeValid", "errorMessage": "Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. El TotalAmount (367951.05575999996), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (408834.5064)"}], "message": "[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. La propiedad AmountPlusDiscount:2643326.55 no coincide con la resta de (Amount - Discount), que es 2937029.5\n[Error] BusinessRule DetailsMustBeValid Analizando el detalle 17 OH PROGESTERONA del documento 14484. El TotalAmount (2643326.55), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (2937029.5)\n[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad AmountPlusDiscount:317199.186 no coincide con la resta de (Amount - Discount), que es 352443.54\n[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. La propiedad TaxAmount (50751.86976), no coincide con el cálculo (AmountPlusDiscount: 352443.54 * TaxPercent: 16.0) / 100 que es (56390.9664)\n[Error] BusinessRule DetailsMustBeValid Analizando el detalle AC ANTI ENDOMISIALES del documento 14484. El TotalAmount (367951.05575999996), no coincide con el cálculo AmountPlusDiscount + TaxAmount que es (408834.5064)\n", "code": "000", "extra": "", "batch": "3a3e6bd8-3a9e-48c3-ada4-007301b5fc6b"}], "information": [], "success": [], "hasErrors": true}
+9/7/2026, 3:32 p. m. - Silvino Escalona Unidigital: Hola, Buenas tardes
+
+1) En los detalles estan enviando  AmountPlusDiscount diferente a Amount, como si se estuviera aplicando un descuento al nivel de items. Pero realmente el deducible se aplicaría a un nivel global. Ambos valores deberían ser iguales
+
+2) Para enviar el deducible como si fuera un descuento global. Tienen que enviar el campo Discount en la raíz del JSON y este deducible debería aplicarse proporcionalmente en todas las bases imponibles y la base exenta. Por ejemplo:
+
+Sin aplicar el deducible
+Base Imponible 16%: 75
+Base Exenta: 25
+Suma de las Bases: 100
+
+Aplicando un deducible de 10 Bs
+El cálculo sería: Base - ((Base/Suma Bases) * Deducible)
+
+Base Imponible 16%: 75 - ((75/100) * 10) => 75 - 7.5 => 67.5
+Base Exenta: 25 - ((25/100) * 10) => 25 - 2.5 => 22.5
+
+Entonces en la raiz del JSON tendrian
+
+Discount: 10
+TaxBase: 67.5
+ExemptAmount: 22.5
+
+Quedamos atentos si hay alguna duda con respecto a esto
+9/7/2026, 3:44 p. m. - +58 424-5690853: Hola, cómo estás? Ok, lo hablaré con el programador. Ahora bien, el cliente necesita que en la totalizacion se muestre la palabra deducible, bajo descuento
+10/7/2026, 9:44 a. m. - ‎Daniela Gomez Binaural fijó un mensaje.
+10/7/2026, 10:22 a. m. - Silvino Escalona Unidigital: Buenos dias
+10/7/2026, 10:23 a. m. - Silvino Escalona Unidigital: Pudieron hacer la prueba?
+10/7/2026, 10:42 a. m. - Stephany Camacho Unidigital: Hola @⁨~Yuliana González⁩
+10/7/2026, 2:44 p. m. - +58 424-5690853: Hola, como están? Ya el programador está en cuenta de esta metodología. Sin embargo, sigo teniendo la duda de cómo vamos a manejar la palabra deducible en la factura. Recuerden que el cliente requiere que bajo el descuento, en la totalizacion de la factura, se vea la palabra deducible. 
+
+Quisiera me den respuesta sobre eso, también tengo la duda, trabajándolo de esta forma, se estaría enviando la información hacia el campo de descuento? O van a colocar el campo deducible en su factura?
+10/7/2026, 2:50 p. m. - Silvino Escalona Unidigital: Hola. Estamos realizando los ajustes de nuestro lado para agregar este campo nuevo. Nos interesa que a la vez vayan haciendo pruebas usando el campo de Descuento, para que una vez tengamos el cambio listo, lo único que tendrían que hacer es enviar esa información en el campo nuevo que le vamos a indicar
+10/7/2026, 3:19 p. m. - +58 424-5690853: Nosotros hemos usado el campo de descuento desde las lineas del producto y se muestra bien en unidigital. Como hago cuando se use descuento y deducible a la vez? porque deducible y descuento son cosas diferentes
+10/7/2026, 3:20 p. m. - Carlos Salazar CLSI: @⁨~Yuliana González⁩ en aras de agilizar te pregunto
+
+Tienes actualmente un caso donde convivan tanto Descuento como Deducible?
+10/7/2026, 3:23 p. m. - +58 424-5690853: no, no hemos tenido ese caso, por eso les preguntaba para estar segura y le pregunte al cliente <Se editó este mensaje.>
+10/7/2026, 3:25 p. m. - Karem Castellanos 🛜 Binaural: Buenas tardes.
+
+En forma libre 
+De GNO manejamos el deducible sin incidencia en el proceso
+10/7/2026, 3:26 p. m. - Carlos Salazar CLSI: En forma libre hay mucha libertad, que no necesariamente es lo mejor.
+
+Entendemos el caso
+10/7/2026, 3:26 p. m. - Carlos Salazar CLSI: Tenicamente el deducible viene siendo igual que un descuento segun el analisis que vimos
+10/7/2026, 3:26 p. m. - Carlos Salazar CLSI: Ahora bien, el Cliente nos comento que podia darse el caso que en una misma factura existiera deducible y descuento, aunque nos parecio un caso borde porque la convidamos a ubicar un caso en produccion y nunca lo ubico.
+10/7/2026, 3:31 p. m. - +58 424-5690853: Le pregunte directamente a GNO para estar segura de si es posible y nos comentaron qjue son casos poco vistos pero si es posible que pase.
+10/7/2026, 3:32 p. m. - Daniela Gomez Binaural: Hola Carlos. Por aca Daniela Gómez. Entiendo que van a realizar los ajuste, tienen alguna fecha estimads de culminacion. Es para evaluar si nos vamos con GNO y los deducibles en descuento miestras tanto o si evaluamos esperarlos a ustedes.
+10/7/2026, 3:33 p. m. - Carlos Salazar CLSI: Si estamos haciendo el cambio, pero estamos de acuerdo que el Deducible tecnicamente es lo mismo que un descuento?
+10/7/2026, 3:33 p. m. - Karem Castellanos 🛜 Binaural: No
+10/7/2026, 3:34 p. m. - Carlos Salazar CLSI: Entonces no lo podemos hacer
+10/7/2026, 3:34 p. m. - Carlos Salazar CLSI: Tendrian que explicarnos con mas detalle @⁨Karem Castellanos 🛜 Binaural⁩
+10/7/2026, 3:35 p. m. - Karem Castellanos 🛜 Binaural: Dejame salir de la reunion en la que estoy y les clmento con gusto
+10/7/2026, 3:35 p. m. - Carlos Salazar CLSI: listo! resolvamos esto
+10/7/2026, 4:20 p. m. - Karem Castellanos 🛜 Binaural: Listo vamos al meet
+10/7/2026, 4:21 p. m. - Karem Castellanos 🛜 Binaural: Si?
+10/7/2026, 4:21 p. m. - Carlos Salazar CLSI: Si
+10/7/2026, 4:22 p. m. - Karem Castellanos 🛜 Binaural: https://meet.google.com/ixp-hxho-xox
+10/7/2026, 4:49 p. m. - Karem Castellanos 🛜 Binaural: <Multimedia omitido>
+10/7/2026, 4:49 p. m. - Karem Castellanos 🛜 Binaural: <Multimedia omitido>
+10/7/2026, 4:49 p. m. - Karem Castellanos 🛜 Binaural: <Multimedia omitido>
+10/7/2026, 4:50 p. m. - Karem Castellanos 🛜 Binaural: 1. El Sub-Total (Monto Original)
+Sub-Total $: 236,00 (Equivalente a Bs. 165.253,07)
+Conceptualización: Es la suma directa de los servicios prestados antes de cualquier ajuste, impuesto o penalización. Corresponde a la Consulta Médica ($66,00) + el Protocolo de Cervicalgia ($170,00).
+2. El Deducible (La clave de este ejercicio)
+Deducible: $9,80 (Equivalente a Bs. 6.862,20)
+Conceptualización: Aquí vemos el concepto de deducible de seguro médico en acción. La factura está emitida a una empresa administradora de riesgos (Humanitas). Este deducible de $9,80 es la porción del gasto médico que no cubre el seguro (ya sea porque le corresponde pagarla al paciente por contrato o porque es un ajuste administrativo).
+Efecto en la factura: En este formato, el deducible actúa como una resta al subtotal para determinar cuánto va a pagar realmente la aseguradora por los conceptos exentos.
+3. El Tratamiento Fiscal (Exento vs. Gravado)
+Monto gravado: 0,00 $ (Iva 16%: 0,00)
+Total Exento $: 226,20 (Equivalente a Bs. 158.390,87)
+Conceptualización:
+Monto Gravado e IVA: Están en cero porque en Venezuela los servicios de salud y de hospitalización están Exentos de IVA por ley.
+Total Exento ($226,20): Es el resultado matemático de restar el Sub-total ($236,00) menos el Deducible ($9,80). Como el servicio de salud no paga IVA, todo este remanente se declara en la casilla de "Exento".
+4. Los Totales y el IGTF
+Total $: 226,20 (Equivalente a Bs. 158.390,87)
+Total Pagado $: 0,00
+IGTF 3.0% Sobre: 0,00
+Total $ + IGTF: 226,20
+Conceptualización:
+Total: Es la deuda neta que queda registrada en la factura tras aplicar el deducible.
+Total Pagado (0,00): Significa que al momento de emitirse la factura, el monto aún no ha sido liquidado (lo cual coincide con la condición de pago indicada arriba de "45 días" de crédito).
+IGTF (Impuesto a las Grandes Transacciones Financieras): Está en 0,00 porque este impuesto del 3% solo se calcula y se cobra en el momento real en que se paga en divisas en efectivo o criptomonedas. Como el "Total Pagado" es cero (es una factura a crédito), no se genera el impuesto todavía.
+10/7/2026, 4:51 p. m. - Karem Castellanos 🛜 Binaural: 1. El Deducible en los Seguros Médicos (El más común)
+Si estás hablando de una aseguradora o una empresa de medicina prepagada, el deducible es la cantidad de dinero que tú, como cliente, debes pagar de tu propio bolsillo antes de que el seguro empiece a cubrir tus gastos.
+Es como una "barrera" o franquicia económica de entrada.
+¿Cómo funciona en la práctica?
+Imagina que contratas un seguro de salud con un deducible anual de $500.
+Escenario A (No superas el deducible): Te enfermas de una gripe y la consulta más los medicamentos te cuestan $150. Como no has llegado a los $500 de tu deducible, pagas los $150 tú mismo. El seguro no te reembolsa nada, pero esos $150 se acumulan ("restan") de tu límite de deducible anual. Ahora solo te faltan $350 por cubrir.
+Escenario B (Superas el deducible): Más adelante en el año, necesitas una cirugía menor que cuesta $2,000. Como ya habías acumulado $150, solo te faltaba pagar $350 para cumplir tu deducible de $500.
+Tú pagas esos $350 restantes.
+A partir de ese momento, el seguro médico "se activa" y cubre los $1,650 restantes (o la gran mayoría, según tu plan). Por el resto del año, ya no tendrás que pagar deducible para otros eventos médicos.
+Regla de oro de los seguros: A mayor deducible contratado, más barata será la mensualidad (prima) de tu seguro. A menor deducible (o deducible cero), la mensualidad será mucho más cara.
+11/7/2026, 2:21 p. m. - +58 424-5690853: Buenas tardes! Como están? El cliente MDS está próximo a salir a producción, el 15 de julio para ser exactos. 
+
+Me comentan que están enviando el campo periodo pero no llega a la factura digitalizada, podrían informarme a donde debe ser enviado ese campo y así nosotros hacer esa corrección.
+11/7/2026, 3:51 p. m. - Carlos Salazar CLSI: Hola Yuliana, ellos hacen uso del campo Extra en el encabezado..
+
+*"Extra"* (https://www.unidigital.global/digitalinvoice-core/documents/viewjson/7a4ab501-a973-4705-bb1d-8b3e2eb3577a): {
+
+* *"SpecialTaxPayer"*: true,
+* *"ClientNumber"*: "111437",
+* *"Period"*: "01/07/2026 AL 31/07/2026"
+
+}
+11/7/2026, 4:27 p. m. - +58 424-5690853: Muchas gracias!!
+13/7/2026, 1:38 p. m. - Stefan Castillo Unidigital: Buenos dias
+13/7/2026, 1:49 p. m. - Karem Castellanos 🛜 Binaural: <Multimedia omitido>
+13/7/2026, 2:34 p. m. - Stefan Castillo Unidigital: Se hizo la integración del campo Deducible y está actualmente está en ambiente QA, les adjunto la documentación del mismo:
+
+https://docs.unidigital.global/#5fcd9615-2a2d-4b72-96e6-50daa0050a14
+
+Adicional les envió los JSON de los diferentes casos que pudimos hacer de nuestro lado:
+
+* Factura con Deducible: https://qa.unidigital.global/digitalinvoice-core/json/200/FacturaConDeducible.json
+* Factura con Deducible y descuento global: https://qa.unidigital.global/digitalinvoice-core/json/200/FacturaConDeducibleYDescuentoGlobal.json
+* Factura con Deducible, descuento global y descuento por item: https://qa.unidigital.global/digitalinvoice-core/json/200/FacturaConDeducibleDescuentoPorItemYDescuentoGlobal.json
+* Factura con Deducicble y descuento por Item: https://qa.unidigital.global/digitalinvoice-core/json/200/FacturaConDeducibleYDescuentoPorItem.json
+
+
+Para mi, el JSON que va a resolver el tema de los Deducibles es: 
+
+* Factura con Deducible: https://qa.unidigital.global/digitalinvoice-core/json/200/FacturaConDeducible.json
+13/7/2026, 2:34 p. m. - Karem Castellanos 🛜 Binaural: Gracias!!! Porfa @⁨~Yuliana González⁩ @⁨Daniela Gomez Binaural⁩ validen
+13/7/2026, 2:34 p. m. - Karem Castellanos 🛜 Binaural: Atentos por aqui

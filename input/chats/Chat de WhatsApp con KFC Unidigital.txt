@@ -1,0 +1,581 @@
+23/1/2026, 10:10 a. m. - Los mensajes y las llamadas están cifrados de extremo a extremo. Solo las personas en este chat pueden leerlos, escucharlos o compartirlos. *Más información*
+23/1/2026, 10:10 a. m. - ‎Stephany Camacho Unidigital creó el grupo "KFC/ Unidigital".
+23/1/2026, 10:10 a. m. - ‎Stephany Camacho Unidigital te añadió
+23/1/2026, 10:11 a. m. - Ahora eres admin. del grupo.
+23/1/2026, 10:11 a. m. - Stephany Camacho Unidigital: Buenos días estimado @⁨~Jhustin V⁩
+23/1/2026, 10:12 a. m. - Stephany Camacho Unidigital: Unos de los puntos acordados en la reunión de ayer fue crear este grupo para que los desarrolladores hagan las consultas técnicas .
+23/1/2026, 10:13 a. m. - Stephany Camacho Unidigital: Puede incorporarlos por favor.
+23/1/2026, 10:17 a. m. - +58 424-2088349: Buen día Stephany. Muchas gracias
+23/1/2026, 10:46 a. m. - ‎~ Jhustin V añadió a ~ José.
+23/1/2026, 10:48 a. m. - +58 424-2088349: Buen día @⁨~José⁩. Por favor tu ayuda uniendo al grupo a los desarrolladores
+23/1/2026, 12:30 p. m. - ‎~ Jhustin V añadió a ~ Gabriel Medina.
+27/1/2026, 1:50 p. m. - Stephany Camacho Unidigital: Hola buenas tardes. Ya esta en el grupo el Sr. Daniel
+27/1/2026, 1:50 p. m. - Stephany Camacho Unidigital: ?
+27/1/2026, 1:51 p. m. - +58 424-2088349: Buenas tardes
+27/1/2026, 1:51 p. m. - +58 424-2088349: @⁨~José⁩
+27/1/2026, 1:51 p. m. - +58 424-2088349: ?
+27/1/2026, 1:51 p. m. - +593 99 758 5387: ‎SIPECOM Jacximir Salazar.vcf (archivo adjunto)
+27/1/2026, 1:51 p. m. - ‎Stephany Camacho Unidigital añadió a ~ Jacximir Salazar Echev.
+27/1/2026, 1:52 p. m. - +58 424-2088349: Es con Jacx que se estará llevando el desarrollo?
+27/1/2026, 1:52 p. m. - Stephany Camacho Unidigital: Ok .
+27/1/2026, 1:52 p. m. - Stephany Camacho Unidigital: Daniel nos iba a enviar el Rif y logo de KFC para crearles el ambiente de desarrollo
+27/1/2026, 1:55 p. m. - +58 424-2088349: <Multimedia omitido>
+27/1/2026, 1:56 p. m. - +58 424-2088349: Necesitan que el logo tenga alguna dimensión en particular?
+27/1/2026, 2:01 p. m. - +58 412-8203480: <Multimedia omitido>
+27/1/2026, 2:01 p. m. - +58 412-8203480: logo en png @⁨Stephany Camacho Unidigital⁩
+27/1/2026, 2:03 p. m. - Stephany Camacho Unidigital: Este está bien .
+27/1/2026, 2:03 p. m. - Stephany Camacho Unidigital: Gracias @⁨~Jhustin V⁩ @⁨~Gabriel Medina⁩
+27/1/2026, 2:06 p. m. - Juan Blanco Unidigital: Feliz tarde para todos.
+27/1/2026, 2:07 p. m. - Juan Blanco Unidigital: Por favor nos confirmas la dirección de coreo para hacerles el envío de las credenciales.
+27/1/2026, 2:09 p. m. - +58 412-8203480: gabriel.medina@kfc.com.ve
+jrsalazare@sipecom.com
+27/1/2026, 2:09 p. m. - +58 412-8203480: A esos por favor
+27/1/2026, 2:57 p. m. - Juan Blanco Unidigital: Las credenciales ya fueron enviadas. Por favor, confírmame cuando las recibas.
+27/1/2026, 3:01 p. m. - +58 412-8203480: <Multimedia omitido>
+4/2/2026, 10:50 a. m. - +593 99 758 5387: Hola equipo buen día
+4/2/2026, 10:50 a. m. - ‎~ Jacximir Salazar Echev añadió a ~ Jeimar Diaz.
+4/2/2026, 10:50 a. m. - +593 99 758 5387: estamos preparando todo para iniciar la ejecución de la integración desde nuestro punto de venta
+4/2/2026, 10:50 a. m. - +593 99 758 5387: requerimos de alguna información para aquello
+4/2/2026, 10:52 a. m. - +593 99 758 5387: @⁨~Jacximir Salazar Echev⁩ @⁨~Jeimar Diaz⁩ indiquen por favor la información que se requiere
+4/2/2026, 11:19 a. m. - +58 412-0163315: Hola, buen día equipo.
+
+Como mencionó José, estamos iniciando el proceso de integración con su servicio. Para avanzar, agradeceríamos que nos proporcionen las credenciales del ambiente de QA necesarias para iniciar las pruebas de envío, procesamiento de facturas y notas de crédito.
+
+Adicionalmente, quisiéramos aclarar los siguientes puntos técnicos para asegurar una implementación correcta:
+
+1- Actualmente operamos como una sola empresa pero con múltiples tiendas físicas. Cada tienda maneja su propio numero secuencial en los documentos (facturas, notas de crédito) (ej. Tienda 1: factura #450; Tienda 2: factura #100). 
+
+-¿Debemos manejar credenciales únicas por tienda o una sola credencial a nivel de empresa?
+-¿Cómo se realiza la diferenciación de tiendas en su sistema? ¿Existe algún campo específico para identificar el origen de la transacción a nivel de tiendas?
+
+2- Sobre los campos de tipo UID, requerimos confirmar su origen
+
+- SerieStrongId: ¿Es un valor generado por nuestros sistemas o es un ID provisto por su plataforma?
+- SucursalStrongId: ¿Debemos generarlo nosotros o es un código asignado previamente por ustedes para cada sucursal?
+
+3- Tasas de cambio: En el caso de una factura multimoneda (ej. pagos combinados en USD y EUR), ¿cómo debe reportarse el campo ExchangeRate?
+
+4- Nodo Payments: ¿Es obligatorio el uso de ConversionCurrency para montos en divisas, o es posible declarar todos los pagos exclusivamente en Bolívares sin afectar la validación?
+
+5- OperationCode del nodo "Details": ¿Este campo a que corresponde?
+
+6- ¿Contamos con algún campo específico para el número de línea (índice incremental por producto)?
+4/2/2026, 11:41 a. m. - +593 99 758 5387: ‎KFC Charlie Segovia.vcf (archivo adjunto)
+4/2/2026, 11:41 a. m. - +593 99 758 5387: Equipo sumo a Charly quien es nuestro scrum master
+4/2/2026, 11:41 a. m. - ‎~ José añadió a +593 99 418 4309.
+4/2/2026, 11:47 a. m. - Yorman Rodríguez: Buenos días ya le vamos a dar las respuestas a todas estas interrogantes.
+4/2/2026, 11:49 a. m. - Silvino Escalona Unidigital: Buenos dias
+4/2/2026, 12:15 p. m. - +58 412-0163315: De igual manera también podríamos tener una reunión hoy para aclarar esas dudas más rápido si tienen disponibilidad
+4/2/2026, 12:34 p. m. - Silvino Escalona Unidigital: 1- Actualmente operamos como una sola empresa pero con múltiples tiendas físicas. Cada tienda maneja su propio numero secuencial en los documentos (facturas, notas de crédito) (ej. Tienda 1: factura #450; Tienda 2: factura #100). 
+-¿Debemos manejar credenciales únicas por tienda o una sola credencial a nivel de empresa?
+A nivel del API van a tener solo una credencial . Al nivel del portal pueden manejar diferentes credenciales con acceso a las series que se especifiquen, estas serían las tiendas.
+
+-¿Cómo se realiza la diferenciación de tiendas en su sistema? ¿Existe algún campo específico para identificar el origen de la transacción a nivel de tiendas?
+Cada tienda puede tener su propia serie, la cual va a tener su propio correlativo para cada tipo de documento. Adicionalmente, hay un campo de Sucursal donde pueden indicar la sucursal del documento para que se refleje información como el nombre y la dirección en la factura. 
+
+2- Sobre los campos de tipo UID, requerimos confirmar su origen
+- SerieStrongId: ¿Es un valor generado por nuestros sistemas o es un ID provisto por su plataforma?
+Cada serie tiene un StrongId (UID) asociado que es generado por nosotros al momento de crearse la serie. 
+- SucursalStrongId: ¿Debemos generarlo nosotros o es un código asignado previamente por ustedes para cada sucursal?
+Al igual que en las series, cuando se cree una sucursal, nosotros le asignamos un StrongId la cual deben enviar en el JSON para que se muestre en el documento
+3- Tasas de cambio: En el caso de una factura multimoneda (ej. pagos combinados en USD y EUR), ¿cómo debe reportarse el campo ExchangeRate?
+Las facturas pueden manejar 2 monedas. La moneda principal y una moneda conversión que se usa como referencia. La forma en que se paga no tiene relevancia con las monedas de la factura. La factura puede ser solo en Bolívares, pero puede ser pagada en Dolares. Por ejemplo, si la factura tiene Currency=USD y ConversionCurrency=VES, el campo ExchangeRate debería tener la tasa oficial del Dólar y en el campo Payments pueden indicar los pagos recibidos para dicha factura, los cuales pueden ser en Bolívares, Dolares, Euros, etc
+
+4- Nodo Payments: ¿Es obligatorio el uso de ConversionCurrency para montos en divisas, o es posible declarar todos los pagos exclusivamente en Bolívares sin afectar la validación?
+Lo ideal sería que Currency sea igual a la moneda de pago. Si la moneda es diferente a Bolívares, ConversionCurrency debería ser VES y AmountVES debería ser la conversión en bolívares.
+
+5- OperationCode del nodo "Details": ¿Este campo a que corresponde?
+El OperationCode es un código asociado al producto reflejado en esa línea, puede ser un código manejado por su sistema. Importante que no supere 30 caracteres
+
+6- ¿Contamos con algún campo específico para el número de línea (índice incremental por producto)?
+No, los detalles serán mostrados en la factura en el orden que se envíen en el array Details. Que uso tendría este campo?  Esto para ver si les podemos ofrecer otra solución
+4/2/2026, 12:37 p. m. - Silvino Escalona Unidigital: Si lo ven necesario podemos agendar una reunión. Tienen disponibilidad para las 3?
+4/2/2026, 12:39 p. m. - +58 412-0163315: Listo, si tenemos disponibilidad a las 3 de la tarde
+4/2/2026, 1:57 p. m. - +51 980 806 534: nos confirman por favor la reunión para las 3 de la tarde, quedamos al pendiente.
+4/2/2026, 1:59 p. m. - +58 424-2088349: Jacx esto es hora Ecuador?
+4/2/2026, 2:00 p. m. - Silvino Escalona Unidigital: Disculpa, nosotros nos referimos a las 3 hora de Venezuela
+4/2/2026, 2:01 p. m. - +51 980 806 534: no hay ningun problema, sería para nosotros 2 pm hora Ecuador, si no me equivoco sería dentro de 1 hora cierto?
+4/2/2026, 2:01 p. m. - Silvino Escalona Unidigital: Correcto
+4/2/2026, 2:02 p. m. - +51 980 806 534: Genial, les agendamos?
+4/2/2026, 2:03 p. m. - +51 980 806 534: me apoyan con sus correos por favor.
+4/2/2026, 2:20 p. m. - Silvino Escalona Unidigital: silvino.escalona@unidigital.global
+
+yorman.rodriguez@unidigital.global
+4/2/2026, 2:24 p. m. - +58 412-0163315: https://teams.microsoft.com/meet/27490699693054?p=fyLLbhPQKMMmDQnhOG
+4/2/2026, 2:24 p. m. - +58 412-0163315: A las 3pm amigos
+4/2/2026, 2:27 p. m. - +51 980 806 534: Genial, ahí está el enlace. Saludos amigos.
+5/2/2026, 3:35 p. m. - +58 412-0163315: Saludos @⁨Silvino Escalona Unidigital⁩ se envió un correo solicitando tanto las credenciales de QA como la habilitacion de las series para 3 tiendas, es el último correo que se envió, agradecería respuesta por ese mismo medio, muchas gracias, estamos atentos a la respuesta
+5/2/2026, 3:50 p. m. - Juan Blanco Unidigital: Saludos, feliz jueves para todos.
+5/2/2026, 3:51 p. m. - Juan Blanco Unidigital: Recibimos el correo, lo estamos revisando.
+3/3/2026, 3:15 p. m. - +58 412-0163315: Hola equipo buenas tardes, queria comentar que ya el proceso de desarrollo finalizó, por lo tanto estaremos avanzando con las pruebas QA, para esto me gustaría consultar cuando tienen disponibilidad para hacer una reunióen conjunto para hacer esas pruebas? Que días y horarios? Muchas gracias
+3/3/2026, 3:54 p. m. - Silvino Escalona Unidigital: Buenas tardes Jeimar. Una pregunta, tu no vas a manejar la parte de retenciones? Eso seria en la otra integración?
+3/3/2026, 4:08 p. m. - +593 99 758 5387: Hola Silvino. Desde el punto de venta solo manejamos facturas y notas de crédito
+3/3/2026, 4:08 p. m. - +593 99 758 5387: Ese es nuestro alcance
+3/3/2026, 4:09 p. m. - +58 424-2088349: Buenas tardes. Correcto esto es otra integración con SAP que estamos en otro grupo
+3/3/2026, 4:14 p. m. - Silvino Escalona Unidigital: Ok perfecto
+3/3/2026, 4:24 p. m. - +593 99 758 5387: nos ayudas entonces con tu disponibilidad @⁨Silvino Escalona Unidigital⁩ para realizar estas pruebas
+3/3/2026, 4:26 p. m. - Silvino Escalona Unidigital: Puede ser el Jueves o Viernes
+3/3/2026, 4:28 p. m. - +58 412-0163315: Chevere amigo, en que horarios se podria tener esa disponibilidad?
+3/3/2026, 4:30 p. m. - Silvino Escalona Unidigital: Preferiblemente a las 10am o 2pm
+3/3/2026, 4:31 p. m. - +58 412-0163315: Listo, ya les confirmamos, muchas gracias
+5/3/2026, 12:25 p. m. - ‎~ José añadió a ~ Dario y ~ JB.
+5/3/2026, 12:27 p. m. - +57 316 6212947: buenos dias equipo, les confirmo que mañana quedó programada la reu de pruebas QA con el producto desarrollado para F.E. 11 am hora Ecuador
+5/3/2026, 12:29 p. m. - +57 316 6212947: mañana de acuerdo al feedback recibido por parte de UniDigital programamos para la proxima semana lunes la reunión de certificación con uds, gracias <Se editó este mensaje.>
+10/3/2026, 9:06 a. m. - +57 316 6212947: buenos dias Silvino/Yorman. Ayer al finalizar el dia les envié un email para que por favor implementen la regla de Tolerancia de Tasa de Cambio de acuerdo a lo que conversamos el pasado viernes en las pruebas QA. Ya obtuvimos aprobación por parte de la operación de VNZ. En el email hay mayor información. Tan pronto implementen dicha regla, nos confirman para coordinar la segunda reu de pruebas QA e ir cerrando dicha fase, gracias
+10/3/2026, 9:08 a. m. - +58 424-2088349: Efectivamente esto está aprobado
+10/3/2026, 9:23 a. m. - Silvino Escalona Unidigital: Buenos días, entendido
+10/3/2026, 11:33 a. m. - ‎~ JB añadió a ~ Michelle Molina.
+10/3/2026, 12:49 p. m. - +593 99 758 5387: Hola equipo
+10/3/2026, 12:50 p. m. - +593 99 758 5387: Se añadió a este chat a @⁨~Michelle Molina⁩ quien es nuestra nueva scrum
+10/3/2026, 12:52 p. m. - +57 316 6212947: hola @⁨Silvino Escalona Unidigital⁩ nos confirma por favor una hora tentativa en la que finalizan la nueva regla de tolerancia de tasa de cambio <Se editó este mensaje.>
+10/3/2026, 4:45 p. m. - +57 316 6212947: nos confirma por fa @⁨Silvino Escalona Unidigital⁩ una fecha tentativa?
+10/3/2026, 4:48 p. m. - Silvino Escalona Unidigital: Buenas tardes. Ya deberia estar configurado para mañana a las 9am
+10/3/2026, 4:58 p. m. - +57 316 6212947: gracias @⁨Silvino Escalona Unidigital⁩ voy a programar para mañana 11 am hora Ecuador (me confirma si a esa hora tienen disponibilidad ? para la segunda sesión de pruebas QA) <Se editó este mensaje.>
+10/3/2026, 5:00 p. m. - Silvino Escalona Unidigital: Puede ser a las 10am hora ecuador (11 am venezuela)?
+10/3/2026, 5:01 p. m. - +57 316 6212947: si perfecto ya la programo a esa hora, gracias 10 am hr Ecu
+10/3/2026, 6:05 p. m. - +57 316 6212947: <Multimedia omitido>
+10/3/2026, 6:37 p. m. - +57 316 6212947: Se eliminó este mensaje.
+11/3/2026, 10:44 a. m. - +57 316 6212947: equipo, buenos dias
+11/3/2026, 10:44 a. m. - +57 316 6212947: @⁨Silvino Escalona Unidigital⁩ podriamos correr la reu a las 10:30 am hr Ecu? de 10 30 am 11 am
+11/3/2026, 10:45 a. m. - +57 316 6212947: nos confirma @⁨Silvino Escalona Unidigital⁩
+11/3/2026, 10:46 a. m. - Silvino Escalona Unidigital: Ok no hay problema
+11/3/2026, 10:46 a. m. - +57 316 6212947: gracias
+11/3/2026, 11:20 a. m. - +57 316 6212947: les pido disculpas equipo, debemos correr la reu para las 11 am hr Ecuador, en estos momento está el equipo en otra reu importante
+11/3/2026, 11:22 a. m. - +593 98 381 8347: Buenos días, muchas gracias por la información. Estamos pendientes
+11/3/2026, 12:35 p. m. - +57 316 6212947: equipo unidigital (Sivino y/o Yorman) <Se editó este mensaje.>
+11/3/2026, 12:35 p. m. - +57 316 6212947: podrian regresar por fa <Se editó este mensaje.>
+11/3/2026, 12:35 p. m. - +57 316 6212947: 5 mins a la meet
+11/3/2026, 12:36 p. m. - +57 316 6212947: tenemos una ultima consulta adicional, gracias <Se editó este mensaje.>
+11/3/2026, 12:59 p. m. - Silvino Escalona Unidigital: Disculpa, ya nos habíamos ido a almorzar. Pueden preguntar por aqui o hacemos un meet rapido a las 2
+11/3/2026, 1:00 p. m. - +57 316 6212947: gracias Silvino, si mejor a las 2 pn hora VNZ, 1 pm hr Ecu? es una reu de 10 mins max <Se editó este mensaje.>
+11/3/2026, 1:02 p. m. - Silvino Escalona Unidigital: Ok
+11/3/2026, 1:38 p. m. - +57 316 6212947: <Multimedia omitido>
+11/3/2026, 2:41 p. m. - +57 316 6212947: hola @⁨Silvino Escalona Unidigital⁩ les compartí un email con la consulta que conversamos hace pocos mins, quedamos atentos a la respuesta, gracias
+11/3/2026, 2:41 p. m. - +57 316 6212947: <Multimedia omitido>
+11/3/2026, 2:48 p. m. - +58 424-2088349: Buenas tardes. Muy importante esta consulta. Igual se debe tener claro estos casos. Incluso qué pasa si una tienda se queda sin enlace de comunicaciones y se resuelve al día siguiente? Con que fecha salen las facturas?
+11/3/2026, 2:49 p. m. - +57 316 6212947: @⁨Silvino Escalona Unidigital⁩ ayudenos por fa tambien con esta respuesta en el mismo email que le envié, gracias <Se editó este mensaje.>
+12/3/2026, 9:18 a. m. - +57 316 6212947: buenos dias equipo. @⁨Silvino Escalona Unidigital⁩ nos confirma por favor en respuesta a este email y sobre la consulta realizada por Jhustin en el comentario anterior. Es importante finalizar la etapa de certificación de este proceso esta semana, gracias <Se editó este mensaje.>
+12/3/2026, 10:12 a. m. - Carlos Salazar CLSI: Buenos dias
+12/3/2026, 10:26 a. m. - Carlos Salazar CLSI: No estoy copiado en ese correo, pero les comento
+
+1. Si ya empezaste a facturar el 10 de Marzo, ya no puedes emitir facturas del 09 de Marzo
+2. Importante que logren transmitir todas las facturas del 09 de Marzo primeramente <Se editó este mensaje.>
+12/3/2026, 10:27 a. m. - Carlos Salazar CLSI: Lo que generalmente hacen los Emisores es resolver las facturas con problemas y transmitirlas durante el dia correcto, aunque es muy muy raro que existan facturas que no se puedan transmitir.
+12/3/2026, 10:28 a. m. - Carlos Salazar CLSI: Igual vamos a responder el correo
+12/3/2026, 10:28 a. m. - +57 316 6212947: hola Carlos, gracias por la respuesta me comparte su email para agregarlo?
+12/3/2026, 10:29 a. m. - Carlos Salazar CLSI: carlos.salazar@unidigital.global
+12/3/2026, 10:29 a. m. - +57 316 6212947: por favor
+12/3/2026, 10:31 a. m. - +57 316 6212947: ya le envié el email @⁨Carlos Salazar CLSI⁩ gracias. Y tener en cuenta esta consulta tambien para que nos respondan por email
+12/3/2026, 10:31 a. m. - +58 424-2088349: Buen día Carlos. Claro pero si es un tema de enlace de datos que no se puede resolver en el mismo día, al momento de solventarse las facturas que estén encoladas se enviarán con la fecha de la transacción?
+12/3/2026, 10:57 a. m. - +57 316 6212947: gracias @⁨Carlos Salazar CLSI⁩ por responder el email con la duda de facts. rechazadas y las siguientes facts. 
+
+Nos ayuda con esta consulta de @⁨~Jhustin V⁩, gracias
+12/3/2026, 10:58 a. m. - +58 424-2088349: En el correo que respondió @⁨Carlos Salazar CLSI⁩ me aclaró la duda
+12/3/2026, 10:58 a. m. - +58 424-2088349: @⁨~JB⁩ importante el manejo de la cola cuando por cualquier razón no se logre comunicación con Unidigital
+12/3/2026, 10:59 a. m. - +57 316 6212947: de acuerdo @⁨~Jhustin V⁩
+12/3/2026, 11:02 a. m. - +57 316 6212947: o también se podría manejar con un circuit breaker de modo que se garantice que hasta que no se acepte una fact no siga enviando y queden encoladas dado que en VNZ se maneja el envío de facts pendientes en lote.
+
+Lo revisaremos con el equipo de desarrollo @⁨~Jacximir Salazar Echev⁩ @⁨~José⁩ @⁨~Jeimar Diaz⁩  y le damos avances de la solución con este caso para UniDigital @⁨~Jhustin V⁩ <Se editó este mensaje.>
+12/3/2026, 11:04 a. m. - +58 424-2088349: Gracias
+12/3/2026, 11:05 a. m. - +57 316 6212947: se envíaría con la fecha de la factura/transaccion y no con la fecha de emision/aceptacion de Unidigital, correcto? <Se editó este mensaje.>
+13/3/2026, 2:24 p. m. - +58 424-2088349: Buenas tardes a todos. Solo para reconfirmar, si por alguna razón hoy un local se queda sin enlace y no logra enviar sus facturas a Unidigital, lo puede hacer mañana y las facturas saldrían con la fecha de hoy siempre y cuando estas se envíen primero antes de las que corresponden a mañana?
+13/3/2026, 2:27 p. m. - Silvino Escalona Unidigital: Buenas tardes. Correcto, asi mismo es
+13/3/2026, 2:31 p. m. - +58 424-2088349: Muchas gracias
+13/3/2026, 5:17 p. m. - +57 316 6212947: buenas tardes @⁨Silvino Escalona Unidigital⁩, ya de nuestro lado disponemos del ambiente QA y con el proceso de circuit braker para evitar enviar facturas en caso que detrás existan facts rechazadas
+13/3/2026, 5:17 p. m. - +57 316 6212947: la reunión de certificación podrían uds ahora o el lunes 16 marzo en horas de la mañana? me confirma por fa @⁨Silvino Escalona Unidigital⁩  gracias <Se editó este mensaje.>
+13/3/2026, 5:22 p. m. - Silvino Escalona Unidigital: Vale, puede ser el lunes a las 10-11am (hora de Venezuela)
+13/3/2026, 5:33 p. m. - +57 316 6212947: gracias @⁨Silvino Escalona Unidigital⁩ confirmo la reu lunes 16 marzo 9 am hr Ecu (10 am hr Vnz)
+13/3/2026, 5:33 p. m. - +57 316 6212947: <Multimedia omitido>
+16/3/2026, 10:06 a. m. - +57 316 6212947: buenos dias equipo
+16/3/2026, 10:06 a. m. - +57 316 6212947: @⁨Silvino Escalona Unidigital⁩
+16/3/2026, 10:06 a. m. - +57 316 6212947: Yorman
+16/3/2026, 10:06 a. m. - +57 316 6212947: ya estamos en la reu de certificación, por fa ingresar, gracias
+16/3/2026, 10:06 a. m. - Silvino Escalona Unidigital: Buenos dias, ya vamos a ingresar
+16/3/2026, 10:06 a. m. - Silvino Escalona Unidigital: Disculpa la demora
+16/3/2026, 4:28 p. m. - +57 316 6212947: <Multimedia omitido>
+1/4/2026, 11:37 a. m. - +58 412-8203480: Buenos dias equipo,  espero esten bien.
+
+Seria posible que nos reuniermos hoy en la tarde para unas pruebas ?
+1/4/2026, 12:06 p. m. - Carlos Salazar CLSI: @⁨Silvino Escalona Unidigital⁩
+1/4/2026, 12:06 p. m. - Carlos Salazar CLSI: @⁨Yorman Rodríguez⁩
+1/4/2026, 12:12 p. m. - Yorman Rodríguez: Buenas tardes... puede ser hoy a las 2:30 pm hora venezuela
+1/4/2026, 12:26 p. m. - +58 412-8203480: Si por favor
+1/4/2026, 2:29 p. m. - +58 412-8203480: https://teams.microsoft.com/meet/24860592650217?p=ZW2u6zbWEkV52nyCyN
+2/4/2026, 10:11 a. m. - +58 424-2088349: Buen día a todos. Disculpen escribir hoy. Solo quería aclarar una duda con relación a los números de control. Como nosotros estábamos trabajando con otro proveedor, se deben mantener una continuidad de los números de control que ellos llevaban? O con ustedes comenzamos de cero? Como es el proceso legal establecido?
+2/4/2026, 10:42 a. m. - Stefan Castillo Unidigital: Buenos días, 
+
+Se comienza desde cero al empezar con nosotros
+2/4/2026, 10:42 a. m. - Carlos Salazar CLSI: No no creo,
+2/4/2026, 10:43 a. m. - Carlos Salazar CLSI: Como ya vienen de imprenta digital, deben continuar con el ultimo numero que tenian en la otra imprenta
+2/4/2026, 10:43 a. m. - Carlos Salazar CLSI: Ya que ustedes ya estan en la nueva providencia
+2/4/2026, 10:43 a. m. - Carlos Salazar CLSI: Igual esperamos confirmacion de @⁨Stephany Camacho Unidigital⁩
+2/4/2026, 10:54 a. m. - +58 424-2088349: Muchas gracias
+2/4/2026, 10:54 a. m. - +58 424-2088349: Espero por favor la confirmación para solicitar al otro proveedor el último número de control
+2/4/2026, 10:54 a. m. - +58 424-2088349: Esto supongo es fácil de configurar de su lado para arrancar en el secuencial inmediatamente siguiente?
+2/4/2026, 10:57 a. m. - Carlos Salazar CLSI: Si es facil
+2/4/2026, 10:57 a. m. - +58 424-2088349: Chévere perfecto
+2/4/2026, 12:32 p. m. - Stephany Camacho Unidigital: Buenas tardes a todos. Es correcto lo q comenta @⁨Carlos Salazar CLSI⁩ se continúa el correlativo que tienen con el otro proveedor.
+2/4/2026, 12:33 p. m. - Stephany Camacho Unidigital: Cuando comiencen con nosotros debemos saber cuál es el último número utilizado para darle continuidad.
+2/4/2026, 12:33 p. m. - Stephany Camacho Unidigital: Saludos @⁨~Jhustin V⁩
+2/4/2026, 12:34 p. m. - +58 424-2088349: Gracias @⁨Stephany Camacho Unidigital⁩ . El lunes 06/04 que es el primer día hábil de la finalización del contrato estaríamos iniciando la emisión de facturas con Uds
+2/4/2026, 12:53 p. m. - Stephany Camacho Unidigital: @⁨~Jhustin V⁩ aún falta la autorización por parte del SENIAT. Es lamentable que se estén tardando tanto. La petición de ir en compañía de ustedes fue para agilizar el proceso
+2/4/2026, 12:54 p. m. - Stephany Camacho Unidigital: Pero este año están tardando mucho el tema de las autorizaciones por parte del SENIAT.
+2/4/2026, 12:56 p. m. - Stephany Camacho Unidigital: La respuesta de ellos es que  por motivos de salud del Intendente no se están tramitando los expedientes
+2/4/2026, 12:56 p. m. - Stephany Camacho Unidigital: De igual manera vamos a presionar nuevamente el lunes
+11/5/2026, 3:55 p. m. - Juan Blanco Unidigital: Feliz tarde para todos.
+11/5/2026, 3:55 p. m. - Juan Blanco Unidigital: Les comparto el arte final del modelo de factura.
+11/5/2026, 3:56 p. m. - Juan Blanco Unidigital: <Multimedia omitido>
+11/5/2026, 4:01 p. m. - +58 424-2088349: Buenas tardes Juan
+11/5/2026, 4:02 p. m. - +58 424-2088349: Déjame solo confirmar con el equipo de marketing porque me parece que el logo con fondo blanco debe tener un borde negro.
+11/5/2026, 4:02 p. m. - +58 424-2088349: Ya les confirmo
+11/5/2026, 4:19 p. m. - Juan Blanco Unidigital: De acuerdo, estamos atentos.
+11/5/2026, 5:06 p. m. - +58 424-2088349: Juan te pasé por correo el logo correcto
+11/5/2026, 5:07 p. m. - Juan Blanco Unidigital: Excelente, estaremos realizando el ajuste.
+11/5/2026, 5:07 p. m. - +58 424-2088349: Gracias
+12/5/2026, 8:43 a. m. - Juan Blanco Unidigital: <Multimedia omitido>
+12/5/2026, 8:43 a. m. - Juan Blanco Unidigital: Feliz martes para todos.
+12/5/2026, 8:43 a. m. - Juan Blanco Unidigital: Les envío el diseño de la factura con el logo actualizado. Quedo atento a su aprobación.
+12/5/2026, 8:54 a. m. - +58 424-2088349: Buen día
+12/5/2026, 8:54 a. m. - +58 424-2088349: Perfecto así está bien
+12/5/2026, 9:03 a. m. - Juan Blanco Unidigital: Excelente.
+12/5/2026, 4:01 p. m. - Juan Blanco Unidigital: Feliz tarde para todos. Se les informa que las credenciales y la URL de integración para Facturación Digital (Producción 2021) de Promotora Metropolitana de Restaurantes 25, C.A. han sido enviadas a sus correos:
+
+* jhustin.vergara@kfc.com.ve
+* agustin.cedeno@kfc.com.ve
+
+Por favor, confirmen la recepción. Asimismo, es indispensable que nos validen el número de control para mantener la secuencia del correlativo que entrará en vigor el próximo lunes 18 de mayo.
+12/5/2026, 4:02 p. m. - +58 424-2088349: Buenas tardes Juan. Recibido
+12/5/2026, 4:07 p. m. - Juan Blanco Unidigital: Excelente, estoy atento para cualquier duda o inquietud.
+13/5/2026, 12:09 p. m. - ‎~ Gabriel Medina añadió a ~ Virginia Paredes.
+13/5/2026, 12:09 p. m. - +58 412-8203480: Buenos días, Team sería posible facilitar un san box ??
+18/5/2026, 7:02 p. m. - ‎~ Virginia Paredes añadió a +593 98 261 7985.
+18/5/2026, 7:03 p. m. - ‎+593 98 261 7985 añadió a ~ Juan Estevéz.
+18/5/2026, 9:29 a. m. - +58 424-2088349: Hola buen día, los ultimos controles asignados fueron: 
+
+Serie: K001 Control:  00-00011978 y Serie: K039 Control: 00-00052086 ambos fueron facturas
+18/5/2026, 10:50 a. m. - +58 412-8203480: Equipo buenos dias, nos confirman por favor si se logo configurar el numero control ?
+18/5/2026, 11:01 a. m. - +58 424-2088349: Buen día
+18/5/2026, 11:01 a. m. - +58 424-2088349: Por favor tenemos confirmación de esto?
+18/5/2026, 11:02 a. m. - Juan Blanco Unidigital: Feliz lunes para todos.
+18/5/2026, 11:03 a. m. - Juan Blanco Unidigital: Por favor nos envían una copia de las facturas con estos números de control.
+18/5/2026, 11:14 a. m. - +58 412-8203480: Buenos dias @⁨Juan Blanco Unidigital⁩ se los envio por aca o por correo ?
+18/5/2026, 11:17 a. m. - Juan Blanco Unidigital: Si por favor al buzón de tecnologia@unidigital.global
+18/5/2026, 11:42 a. m. - +58 412-8203480: @⁨Juan Blanco Unidigital⁩ ya lo envió.
+
+Para solicitar las credenciales de esos locales se puede hacer en el mismo correo ?
+18/5/2026, 11:43 a. m. - Juan Blanco Unidigital: Si, puedes incluirlo
+18/5/2026, 11:43 a. m. - +58 412-8203480: Listo, enviado
+18/5/2026, 11:47 a. m. - Juan Blanco Unidigital: Recibido, ya nos encontramos gestionando.
+18/5/2026, 11:51 a. m. - +58 412-8203480: Gracias quedo atento
+18/5/2026, 12:46 p. m. - +58 424-2088349: Equipo, listo todo ya en producción con las dos tiendas para las facturas digitales?
+18/5/2026, 1:54 p. m. - +58 412-8203480: @⁨Juan Blanco Unidigital⁩ Nos confirmas por favor
+18/5/2026, 2:00 p. m. - +58 424-2088349: Equipo ya estamos en operación real y necesitamos revisar que el envío esté correcto. Por favor si nos dan información al respecto. @⁨Stephany Camacho Unidigital⁩ @⁨Juan Blanco Unidigital⁩
+18/5/2026, 2:00 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ estamos haciendo unas validaciones referentes a los numeros de control
+18/5/2026, 2:00 p. m. - +58 424-2088349: Ok gracias por la información. Estamos muy atentos
+18/5/2026, 2:02 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ por cada una de las series de facturacion cuanto seria el consumo mensual de numeros de control, en promedio?
+18/5/2026, 2:17 p. m. - +58 424-2088349: Serían en promedio unos 2000 números de control cada tienda
+18/5/2026, 2:17 p. m. - +58 424-2088349: Mensual
+18/5/2026, 2:17 p. m. - Carlos Salazar CLSI: Y son cuantas tiendas?
+18/5/2026, 2:20 p. m. - +58 424-2088349: En total son 27 tiendas pero hay algunas que tienen más transacciones mensuales promedio
+18/5/2026, 2:49 p. m. - Carlos Salazar CLSI: No van a salir con todas a Facturacion Digital, solo algunas tengo entendido
+18/5/2026, 3:04 p. m. - +58 412-8203480: Sí correcto. Primero con dos tiendas y luego aumentando paulatinamente
+18/5/2026, 3:57 p. m. - Juan Blanco Unidigital: Credenciales enviadas, por favor me confirmas la recepción.
+18/5/2026, 3:58 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ el unico paso que nos falta por aca es crear los talonarios de numeros de control para sus documentos.
+18/5/2026, 4:00 p. m. - Carlos Salazar CLSI: les cuento un poco, 
+
+la imprenta de donde vienen ustedes trabaja muy parecido a nosotros para el manejo de los numeros de control, ellos utilizan la figura o el concepto de talonarios.
+
+Si ustedes visualizan las ultima facturas que nos compartieron.. encontraran al final un rango “desde” y “hasta” de los numeros de control que esa Imprenta Digital creo y reservo para ustedes.
+18/5/2026, 4:01 p. m. - +58 412-8203480: @⁨Carlos Salazar CLSI⁩ recibimos la informacion de las credenciales. Las credenciales de ventas son iguales para todos los locales ?
+18/5/2026, 4:01 p. m. - Carlos Salazar CLSI: K001
+
+Nros de Control desde el N° 00-00000001 hasta el N° 00-00040000
+generados digitalmente en fecha 16/09/2025 10:03:16 AM
+
+K039
+
+Nros de Control desde el N° 00-00040001 hasta el N° 00-00070001
+generados digitalmente en fecha 19/09/2025 01:52:39 PM
+18/5/2026, 4:02 p. m. - +58 424-2088349: Confirmado. Gracias
+18/5/2026, 4:03 p. m. - +58 424-2088349: Entiendo
+18/5/2026, 4:03 p. m. - Carlos Salazar CLSI: Si se fijan el ultimo control generado por la otra imprenta para ustedes es la 00-00070001
+18/5/2026, 4:04 p. m. - Carlos Salazar CLSI: todas tus tiendas que usen la credencial kfc@unidigital.global
+18/5/2026, 4:04 p. m. - Carlos Salazar CLSI: y SAP que use kfc-sap@unidigital.global
+18/5/2026, 4:04 p. m. - Carlos Salazar CLSI: de manera que sepamos quien hace que.
+18/5/2026, 4:05 p. m. - Carlos Salazar CLSI: basado en lo anterior empezaremos a crear talonarios a partir del numero de control 00-00070002
+18/5/2026, 4:06 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ confirma que ustedes solo tenian dos series con la otra imprenta
+18/5/2026, 4:07 p. m. - +58 424-2088349: El último número de control no es el que aparece en la factura? El 52086?
+18/5/2026, 4:07 p. m. - Carlos Salazar CLSI: El tema es que la imprenta anterior aparto hasta el 70001 para ustedes
+18/5/2026, 4:07 p. m. - +58 424-2088349: Sí correcto confirmado
+18/5/2026, 4:08 p. m. - +58 424-2088349: Ahhh ya entiendo
+18/5/2026, 4:08 p. m. - +58 424-2088349: Pensé que se tenía que continuar el secuencial del último impreso
+18/5/2026, 4:10 p. m. - +58 424-2088349: Según le entendí a la parte legal, se tenía que continuar con el correlativo de la último número de factura impresa
+18/5/2026, 4:10 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+18/5/2026, 4:11 p. m. - Carlos Salazar CLSI: Ya esta en la calle, y dice que pertenece al Rango del 40.001 al 70.001
+18/5/2026, 4:11 p. m. - Carlos Salazar CLSI: Ya ella vive dentro de ese rango!
+18/5/2026, 4:11 p. m. - Carlos Salazar CLSI: El rango existe! no debemos nosotros “sobreescribirlo”, por asi decirlo, sino "continuarlo"..
+18/5/2026, 4:12 p. m. - +58 424-2088349: Ya entiendo. Entonces la primera factura que sea emitida por ustedes sería cual número de factura y cuál número de control?
+18/5/2026, 4:16 p. m. - Carlos Salazar CLSI: Crearemos los talonarios para cada una tus series de la siguiente manera, numeros de control
+
+k001 => 70.002 al 75.000
+k038 => 75.001 al 80.000
+k039 => 80.001 al 85.000
+k098 => 85.001 al 90.000
+k => 90.000 al 95.000 <Se editó este mensaje.>
+18/5/2026, 4:16 p. m. - Carlos Salazar CLSI: En la medida que vayas enviando documentos de esas series, el tomara el numero de control de la serie a la que pertenecezca
+18/5/2026, 4:18 p. m. - +58 424-2088349: Entiendo. Ahora te consulto. Si en la otra imprenta K001 estaba con el rango 00001 al 40000, esa tienda no debería continuar con el 40001? O en los secuénciales no importa el local?
+18/5/2026, 4:18 p. m. - Carlos Salazar CLSI: El numero de control es unico e irrepetible, asi lo manejamos nosotros y asi lo manejaba la otra imprenta.
+18/5/2026, 4:20 p. m. - Carlos Salazar CLSI: viendo los pdf que enviaste por correo ustedes iban asi
+
+k001 => 1 al 40.000 
+k039 => 40.001 al 70.001
+18/5/2026, 4:20 p. m. - Carlos Salazar CLSI: Por eso te digo que nosotros empezamos 70.002
+18/5/2026, 4:20 p. m. - Carlos Salazar CLSI: OJO, estoy hablando de numeros de control
+18/5/2026, 4:20 p. m. - Carlos Salazar CLSI: Si me sigues @⁨~Jhustin V⁩ ?
+18/5/2026, 4:24 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ adicional como nosotros llevamos el numero de documento, nosotros necesitamos por serie
+
+Ultimo numero de Factura, Nota de Credito y Nota de Debito para poder configurarlas de nuestro lado.
+18/5/2026, 4:45 p. m. - +58 412-8203480: <Multimedia omitido>
+18/5/2026, 4:45 p. m. - +58 412-8203480: <Multimedia omitido>
+18/5/2026, 4:45 p. m. - Carlos Salazar CLSI: eso es donde? PROD o QA?
+18/5/2026, 4:45 p. m. - +58 412-8203480: PROD
+18/5/2026, 4:45 p. m. - +58 412-8203480: <Multimedia omitido>
+18/5/2026, 4:47 p. m. - Carlos Salazar CLSI: Que sucursalstrongid estan enviando en el JSON?
+18/5/2026, 4:47 p. m. - +58 412-8203480: 63686856-8B9F-499F-AD03-E2F1E4066224
+18/5/2026, 4:51 p. m. - Carlos Salazar CLSI: Intenta nuevamente
+18/5/2026, 4:53 p. m. - +58 412-8203480: voy
+18/5/2026, 4:56 p. m. - Carlos Salazar CLSI: pasaron algunas
+18/5/2026, 4:56 p. m. - Carlos Salazar CLSI: [Error] BusinessRule TotalsMustBeValid Analizando los totales del documento 1, el GrandTotal (3165.44 VES) no coincide con la suma del Total, IGFT y Propina (Total + IGFTAmount + Tip = 3956.80 VES) [Error] BusinessRule TotalsMustBeValid Analizando los totales del documento 1, el GranTotalConversion (12.8 USD) y la suma del Total, IGTF y Propina (TotalVES + IGTFAmountVES + TipVES = 16.00 USD) no coinciden
+18/5/2026, 4:57 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+18/5/2026, 4:57 p. m. - Carlos Salazar CLSI: Aprobado = Bueno
+Cancelado = Malo
+18/5/2026, 5:08 p. m. - +58 412-8203480: <Multimedia omitido>
+18/5/2026, 5:08 p. m. - +58 412-8203480: <Multimedia omitido>
+18/5/2026, 5:08 p. m. - +58 412-8203480: @⁨Carlos Salazar CLSI⁩ acá las notas
+18/5/2026, 5:10 p. m. - Carlos Salazar CLSI: Ok dame unos mins
+18/5/2026, 5:31 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+18/5/2026, 5:36 p. m. - +58 424-2088349: Cuál es el total de documentos que hay @⁨~Gabriel Medina⁩ ?
+18/5/2026, 5:37 p. m. - +58 412-8203480: 28 señor, estoy viendo los que dieron error
+18/5/2026, 5:39 p. m. - +58 424-2088349: Ok copiado
+18/5/2026, 5:39 p. m. - +58 412-8203480: @⁨Carlos Salazar CLSI⁩ me confirmas por favor si ña sucursal de k039 está bien
+18/5/2026, 5:39 p. m. - +58 412-8203480: K039
+Sucursal 1310F802-8FF6-4C51-90AA-D7D2E42701E3
+18/5/2026, 5:40 p. m. - Carlos Salazar CLSI: Si correcto
+18/5/2026, 5:41 p. m. - Carlos Salazar CLSI: las tenemos por aca asi
+
+	
+63686856-8B9F-499F-AD03-E2F1E4066224  K001
+16EA69E5-5330-4B13-A51D-4B2E4C96BCB3  K038
+1310F802-8FF6-4C51-90AA-D7D2E42701E3	   K039
+A82BF6A8-CB94-44F3-89C8-95A2F211F1E0	   K098
+18/5/2026, 6:59 p. m. - Carlos Salazar CLSI: <Multimedia omitido>
+18/5/2026, 6:59 p. m. - Carlos Salazar CLSI: Talonarios creados
+18/5/2026, 7:02 p. m. - Carlos Salazar CLSI: hay un problema
+18/5/2026, 7:02 p. m. - Carlos Salazar CLSI: Primer documento asignado
+18/5/2026, 7:02 p. m. - Carlos Salazar CLSI: https://www.unidigital.global/digitalinvoice-core/documents/view/a9eff206-a799-4b3a-b7dd-f7a2d8afa00a
+18/5/2026, 7:02 p. m. - Carlos Salazar CLSI: Estan enviando en la fecha de emision 02/11/2025
+18/5/2026, 7:02 p. m. - +593 98 245 2009: Buenos días! Espero que estén bien. Tenemos una documentación, pero necesitamos unas credenciales que están expiradas. Podrían ayudarnos con ese acceso?
+18/5/2026, 7:03 p. m. - Carlos Salazar CLSI: @⁨~Jhustin V⁩ @⁨~Gabriel Medina⁩
+18/5/2026, 7:12 p. m. - +58 424-2088349: Carlos y esto no salió en las pruebas?
+18/5/2026, 7:12 p. m. - Carlos Salazar CLSI: La fecha de emision la ponen ustedes!
+18/5/2026, 7:12 p. m. - Carlos Salazar CLSI: Luego de enviado el primer documento, justo alli entonces no puedes enviar documentos previos.
+18/5/2026, 7:13 p. m. - +58 424-2088349: Ah ya entendi
+18/5/2026, 7:13 p. m. - +58 424-2088349: Pero si la fecha es 2025 no debería haber problema
+18/5/2026, 7:15 p. m. - Carlos Salazar CLSI: Podemos crear una restriccion!
+18/5/2026, 7:21 p. m. - +58 424-2088349: Este documento es 2026 o 2025?
+18/5/2026, 7:53 p. m. - Carlos Salazar CLSI: Todo lo enviado esta con 2025 noviembre
+18/5/2026, 8:00 p. m. - +58 424-2088349: @⁨~Gabriel Medina⁩ pudiste ver porque eso? Eso lo construye Maxpoint
+18/5/2026, 8:00 p. m. - +58 424-2088349: @⁨~José⁩
+19/5/2026, 8:09 a. m. - Carlos Salazar CLSI: Buenos dias, les cuento como estamos hasta ahorita
+
+- 5 documentos estan asignados
+- ⁠1 documento aprobado (pendiente por asignar)
+- ⁠29 documentos cancelados por error de reglas de negocio.
+
+Tenemos la asignacion de documentos en pausa mientras ustedes realizan las revisiones correspondientes.
+19/5/2026, 8:10 a. m. - +58 412-8203480: Buenos días, gracias por la información
+19/5/2026, 11:13 a. m. - +58 412-8203480: @⁨Carlos Salazar CLSI⁩ podemos reactivar la asignacion de documentos
+19/5/2026, 11:21 a. m. - Carlos Salazar CLSI: Ok, vamos con eso.
+19/5/2026, 1:36 p. m. - +58 412-8203480: Me confirman por favor
+19/5/2026, 1:39 p. m. - Carlos Salazar CLSI: Confirmado
+19/5/2026, 1:47 p. m. - +58 412-8203480: Gracias 
+
+Adicional me confirman en cual reporte puedo ver las facturas emitidas en Excel!
+19/5/2026, 1:48 p. m. - Carlos Salazar CLSI: @⁨Juan Blanco Unidigital⁩ comenta por aqui como pueden generar ese libro
+19/5/2026, 1:48 p. m. - Carlos Salazar CLSI: ese reporte
+19/5/2026, 1:59 p. m. - Juan Blanco Unidigital: Ingresa al portal de producción:
+
+*https://www.unidigital.global/digitalinvoice-portal
+*Inicia sesión con tu usuario y contraseña.
+*En el menú de opciones de la derecha, selecciona Solicitudes.
+*En Tipo de solicitud, ya puedes generar el Reporte de Documentos Recibidos o el Libro de Ventas.
+19/5/2026, 2:02 p. m. - +58 412-8203480: Me indica el equipo de finanzas que genera en blanco
+19/5/2026, 2:02 p. m. - +58 412-8203480: <Multimedia omitido>
+19/5/2026, 2:10 p. m. - Carlos Salazar CLSI: Lo esta revisando @⁨Stefan Castillo Unidigital⁩
+19/5/2026, 2:16 p. m. - Stefan Castillo Unidigital: Vuelve a hacer una solcitud de libro de ventas, por favor
+19/5/2026, 2:16 p. m. - Stefan Castillo Unidigital: <Multimedia omitido>
+19/5/2026, 2:16 p. m. - Carlos Salazar CLSI: El problema alli @⁨~Gabriel Medina⁩ es que las facturas iniciales no te saldran dependiendo el rango ya que la fecha de emision fue del año pasado
+19/5/2026, 2:22 p. m. - +58 412-8203480: Ok pero entiendo que hubo facturas de ayer. 
+
+Pero ya le indico al equipo
+19/5/2026, 2:22 p. m. - Carlos Salazar CLSI: Si, cuando creas la solicitud indicas una fecha desde y hasta
+19/5/2026, 2:22 p. m. - Carlos Salazar CLSI: El tema es que esa fecha desde y hasta es de Emision, por un error asumo involuntario enviaron documentos con fecha de 2025
+19/5/2026, 2:23 p. m. - Carlos Salazar CLSI: Como estamos empezando recomiendo que me digan la fecha para actualizarla
+19/5/2026, 3:41 p. m. - +58 412-8203480: otra cosa @⁨Carlos Salazar CLSI⁩ me ayudas validando por favor, "BusinessRule","whatIsEval":"SystemReferenceMustBeUniqueByDocument","errorMessage":" Tipo: FA Serie: K001  Tengo este error en las ordenes de k01
+19/5/2026, 4:05 p. m. - +58 424-2088349: Estimado. @⁨Carlos Salazar CLSI⁩  @⁨Juan Blanco Unidigital⁩  por favor su ayuda
+19/5/2026, 4:06 p. m. - Carlos Salazar CLSI: @⁨Stefan Castillo Unidigital⁩ atiende por aqui
+19/5/2026, 4:09 p. m. - Stefan Castillo Unidigital: Buenas tardes
+19/5/2026, 4:10 p. m. - Stefan Castillo Unidigital: Me puede enviar el JSON que esta enviando; El error especifica que está tratando de enviar un documento con un SystemReference que ya esta procesado
+19/5/2026, 4:21 p. m. - +58 412-8203480: Ya te lo comparto
+19/5/2026, 4:41 p. m. - +58 412-8203480: @⁨Stefan Castillo Unidigital⁩ si te indico un numero de transaccion podrias validarme si lo ves en tu sistema
+19/5/2026, 4:42 p. m. - Stefan Castillo Unidigital: Si claro
+19/5/2026, 4:42 p. m. - +58 412-8203480: K001F001152879
+19/5/2026, 4:42 p. m. - +58 412-8203480: por ejemplo esta
+19/5/2026, 4:45 p. m. - Stefan Castillo Unidigital: Eso es lo que envían en el systemReference, no?
+19/5/2026, 4:46 p. m. - Stefan Castillo Unidigital: Si existe en nuestro sistema, tiene el número de control 70011
+19/5/2026, 4:46 p. m. - +58 412-8203480: {"errorType":"BusinessRule","whatIsEval":"SystemReferenceMustBeUniqueByDocument","errorMessage":" Tipo: FA Serie: K001 Nro: 1 Rif: 504041637 StrongId: d0c67ab2-ef82-43b6-b616-e6d5fd75eaf9 ya esta registrado con el SystemReference en el siguiente documento a293d3f8-62b5-494b-94f8-77929f78d0c7"}],"message":"[Error] BusinessRule SystemReferenceMustBeUniqueByDocument  Tipo: FA Serie: K001 Nro: 1 Rif: 504041637 StrongId: d0c67ab2-ef82-43b6-b616-e6d5fd75eaf9 ya esta registrado con el SystemReference en el siguiente documento a293d3f8-62b5-494b-94f8-77929f78d0c7\n","code":"000","extra":"","batch":"00e79b20-10a8-4bd2-bf5c-b7ab8c4fede2"}],"information":[],"success":[],"hasErrors":true}
+
+Este es el mensaje que me devuelve
+19/5/2026, 4:47 p. m. - Stefan Castillo Unidigital: Esto
+19/5/2026, 4:48 p. m. - +58 412-8203480: <Multimedia omitido>
+19/5/2026, 4:50 p. m. - Stefan Castillo Unidigital: Tiene como fecha de emisión el día de ayer
+19/5/2026, 4:50 p. m. - Stefan Castillo Unidigital: 18/05
+19/5/2026, 4:53 p. m. - +58 412-8203480: ok voy a validar, gracias
+19/5/2026, 4:53 p. m. - Stefan Castillo Unidigital: Siempre a la orden
+19/5/2026, 4:54 p. m. - +58 412-8203480: Otra cosa, se podria gestionar un meet para el dia de mañana con el equipo de finanzas donde puedan aclarar dudas sobre el flujo de las facturación ?
+19/5/2026, 4:56 p. m. - Stefan Castillo Unidigital: No hay problema
+19/5/2026, 4:57 p. m. - +58 412-8203480: A que hora tendran disponibilidad
+19/5/2026, 4:57 p. m. - +58 412-8203480: ?
+19/5/2026, 4:57 p. m. - Stefan Castillo Unidigital: De 10-11am o de 2-3pm
+19/5/2026, 5:00 p. m. - +58 412-8203480: de 2 a 3 me parece
+19/5/2026, 5:50 p. m. - Stefan Castillo Unidigital: Perfecto, mañana le envío el meet
+19/5/2026, 5:51 p. m. - +58 412-8203480: Perfecto gracias
+20/5/2026, 10:20 a. m. - +58 412-8203480: Buenos dias equipo
+20/5/2026, 10:21 a. m. - Silvino Escalona Unidigital: Buenos dias
+20/5/2026, 10:38 a. m. - +58 412-8203480: Espero esten bien, equipo estamos validando los numeros de documentos ara los locales, 
+
+Para la serie k001 tenemos un salto de 8 facturas desde la ultima que manejábamos con el el otro proveedor y en la serie k039 tenemos una de diferencia
+20/5/2026, 10:49 a. m. - Carlos Salazar CLSI: Muestranos por favor
+20/5/2026, 10:52 a. m. - +58 412-8203480: <Multimedia omitido>
+20/5/2026, 10:53 a. m. - +58 412-8203480: <Multimedia omitido>
+20/5/2026, 10:53 a. m. - +58 412-8203480: <Multimedia omitido>
+20/5/2026, 11:02 a. m. - Carlos Salazar CLSI: Buscalo por la opcion de Busqueda Simple
+20/5/2026, 11:04 a. m. - +58 412-8203480: ok, ahora si lo veo. Cual es la diferencia de los buscadores para esos casos ?
+20/5/2026, 11:24 a. m. - Carlos Salazar CLSI: Hola.. aqui te comente..!!
+20/5/2026, 11:25 a. m. - +58 412-8203480: ok, gracias
+20/5/2026, 12:04 p. m. - Carlos Salazar CLSI: Actualicemos esa fecha
+20/5/2026, 12:04 p. m. - Carlos Salazar CLSI: Y anulemos
+20/5/2026, 1:54 p. m. - Stefan Castillo Unidigital: Buenas tardes
+20/5/2026, 1:54 p. m. - Stefan Castillo Unidigital: https://meet.google.com/nxw-eitr-uro
+20/5/2026, 1:54 p. m. - +58 412-8203480: Buenas tardes, gracias
+20/5/2026, 2:38 p. m. - Silvino Escalona Unidigital: SystemReference: K001F001154324
+Factura 131986 Serie K001
+20/5/2026, 2:50 p. m. - Silvino Escalona Unidigital: Por favor enviar las solicitudes a tecnologia@unidigital.global
+20/5/2026, 3:28 p. m. - +58 412-8203480: @⁨Silvino Escalona Unidigital⁩ @⁨Stefan Castillo Unidigital⁩ una consulta, las facturas que den error por envío de correo, igual se toman en el libro de venta ?
+20/5/2026, 3:32 p. m. - Stefan Castillo Unidigital: Si están en asignadas pero el correo no se envió porque está errado, si estará en el libro de ventas
+
+Si el documento no pasó las validaciones, y el API lo rechazó, no quedará en el libro de ventas
+20/5/2026, 3:59 p. m. - +58 412-8203480: Gracias team
+21/5/2026, 10:03 a. m. - Stefan Castillo Unidigital: Buenos dias
+21/5/2026, 10:11 a. m. - +58 412-8203480: Buenos días
+21/5/2026, 10:25 a. m. - Stefan Castillo Unidigital: Le respondí el correo de ayer con unas instrucciones para la anulación de los documentos.
+25/5/2026, 2:30 p. m. - +58 412-8203480: Buenas tardes team.
+
+Estoy validando con una factura de un cliente que reporta que del dia 23 no se ha enviado. Puse mi correo y aun cuando la plataforma me indica que ya se envio el documento no veo que llegue a mi correo
+25/5/2026, 2:37 p. m. - Silvino Escalona Unidigital: Buenas tardes, revisando
+25/5/2026, 2:46 p. m. - Silvino Escalona Unidigital: Estamos refrescando la cola de envío de correos, pronto deberían enviarse los documentos
+25/5/2026, 2:46 p. m. - +58 412-8203480: Si ya empezaron a llegar, esto por que ocurrio ?
+25/5/2026, 2:47 p. m. - +58 424-2088349: Buenas tardes equipo. Este tipo de eventos hay forma de predecirlos o que podamos darnos cuenta para tomar acciones?
+25/5/2026, 2:48 p. m. - Carlos Salazar CLSI: @⁨~Gabriel Medina⁩ @⁨~Jhustin V⁩ no es normal que ocurra, estamos revisando pero atribuyo el problema a que falto una activacion en los procesos de salida a produccion
+25/5/2026, 2:48 p. m. - Carlos Salazar CLSI: vamos a estar supervisando el proceso, mil disculpas por los inconvenientes.
+25/5/2026, 2:49 p. m. - +58 424-2088349: Entiendo. Gracias Carlos
+25/5/2026, 2:50 p. m. - +58 412-8203480: Gracias @⁨Carlos Salazar CLSI⁩
+28/5/2026, 12:27 p. m. - +593 99 758 5387: Buen día
+28/5/2026, 12:28 p. m. - +593 99 758 5387: Consulta, tenemos habilitado un ambiente de pruebas de unidigital?
+28/5/2026, 12:31 p. m. - Carlos Salazar CLSI: Buenas tardes, si siempre!
+28/5/2026, 12:32 p. m. - +593 99 758 5387: Gracias Carlos
+28/5/2026, 12:33 p. m. - +593 99 758 5387: Por favor @⁨~Gabriel Medina⁩ en el defecto que creaste del proceso de facturación electrónica l adjunta la información del ambiente de pruebas por favor
+28/5/2026, 12:33 p. m. - +58 412-8203480: Ya lo comparto amigo @⁨~José⁩
+28/5/2026, 12:33 p. m. - +593 99 758 5387: Muy amable Gabriel
+3/6/2026, 3:31 p. m. - +58 412-8203480: Buenos dias equipo, espero esten bien.
+
+Tengo una duda @⁨Carlos Salazar CLSI⁩ @⁨Stefan Castillo Unidigital⁩ me podrian ayudar por favor, en algunas ordenes estoy viendo el error:
+
+"Analizando los totales del documento 1, el igtf (IGTFAmount = 155.24 VES) no coincide con el calculo del igtf (IGTFBaseAmount * 3.00% = 158.0097 VES) segun la base y el porcentaje"}],"
+message":"[Error] BusinessRule TotalsMustBeValid Analizando los totales del documento 1, el igtf (IGTFAmount = 155.24 VES) no coincide con el calculo del igtf (IGTFBaseAmount * 3.00% = 158.0097 VES) segun la base y el porcentaje.
+
+Esto es en base al monto que se envia en de la factura y de su lado se realiza el calculo ?
+3/6/2026, 3:31 p. m. - Carlos Salazar CLSI: @⁨Silvino Escalona Unidigital⁩
+3/6/2026, 3:36 p. m. - Silvino Escalona Unidigital: Hola buenas tardes. La validación utiliza los campos IGTFBaseAmount (Base del IGTF) e IGTFAmount (Monto del IGTF)
+
+La regla indica que el cálculo de IGTFBaseAmount * 3% debe ser igual a IGTFAmount, sin embargo, estamos recibiendo un valor diferente (155.24)
+
+El campo IGTFBaseAmount, es la parte del pago que se le aplica IGTF y puede ser diferente al total de la factura
+11/6/2026, 10:32 a. m. - ‎~ JB añadió a +593 93 983 7295.
+11/6/2026, 12:34 p. m. - +58 412-8203480: Buenos días equipo. 
+@⁨Silvino Escalona Unidigital⁩ una pregunta, entendiendo que existe un circuito braker para el caso que una factura tenga algún tipo de error.
+
+Entiendo que eso inhibe el envío de las facturas siguientes, es posible que se reserve el número de control y número de documento? 
+
+Enviando las siguientes facturas que no se presenten error.
+11/6/2026, 2:04 p. m. - Silvino Escalona Unidigital: Buenas tardes @⁨~Gabriel Medina⁩
+11/6/2026, 2:10 p. m. - Silvino Escalona Unidigital: No es posible reservar esos números, ya que tenemos que garantizar que la transmisión de los documentos sea en orden. 
+
+En el caso de Farmatodo, que tiene un flujo parecido al de ustedes, ellos le asignan el número al documento en el momento que van a transmitir y en caso de que haya un error, los guardan en una cola y los vuelven a enviar ya corregidos antes de comenzar los documentos del día siguiente
+11/6/2026, 2:28 p. m. - +58 412-8203480: Algo similar hacemos nosotros, pero queria confirmar si habia forma de continuar el proceso
+11/6/2026, 2:39 p. m. - Silvino Escalona Unidigital: En este momento no podemos ofrecerle otra forma, por las validaciones que nos impone el seniat. Si llegamos a encontrar una mejor solución, les podríamos avisar
+11/6/2026, 2:46 p. m. - +58 412-8203480: Gracias por el apoyo
+12/6/2026, 10:33 a. m. - Stefan Castillo Unidigital: Buenas tardes, equipo:
+
+Les escribo para informarles sobre un cambio previsto en los libros de ventas, tanto en su visualización dentro del portal como en el Excel.
+
+¿En qué consiste el cambio?
+
+* Portal: Se incorporará un check con la opción "Mostrar solo Bolívares". Al activarlo, la solicitud se mostrará únicamente en bolívares. Si no está activado, se visualizará también la moneda de conversión.
+
+* Libro de Ventas: Si el check está activado, el libro de ventas mostrará únicamente las columnas en bolívares. Si no, se mostrarán ambas secciones: bolívares y moneda de conversión.
+
+Este cambio tiene como objetivo hacer más dinámicas las solicitudes en el portal y añadir diferentes funcionalidades.
+
+Es importante destacar que la estructura personalizada que ustedes tienen no se verá afectada en absoluto. Solo se agregarán nuevas columnas o propiedades para contar con más información.
+
+Para que queden claros los detalles y puedan ver un ejemplo de cómo quedará, proponemos agendar una reunión por Meet y validar estos cambios con ustedes.
+
+Quedamos atentos y reciban un cordial saludo.
+9/7/2026, 2:18 p. m. - +58 412-8203480: Buenas tardes equipo
+9/7/2026, 2:19 p. m. - +58 412-8203480: Espero esten bien y su familia igual.
+
+Su apoyo para validar este caso, junto a nuestro equipo de auditoria se ha detectado que existe un brinco en las notas de credito y facturas
+9/7/2026, 2:19 p. m. - +58 412-8203480: <Multimedia omitido>
+9/7/2026, 2:19 p. m. - Carlos Salazar CLSI: Buenas tardes
+9/7/2026, 2:19 p. m. - +58 412-8203480: <Multimedia omitido>
+9/7/2026, 2:21 p. m. - Carlos Salazar CLSI: @⁨Yorman Rodríguez⁩
+9/7/2026, 2:32 p. m. - Yorman Rodríguez: Buenas tardes, Sr. @⁨~Gabriel Medina⁩   vamos a revisar
+9/7/2026, 3:01 p. m. - Silvino Escalona Unidigital: Buenas tardes. En este caso, la factura 12133 pertenece a la serie K039 y la factura 132440 pertenece a la serie K001. Cada serie obtiene los números de control de talonarios diferentes y por eso pueden haber saltos a pesar de que se emitan seguidos.
+
+Por ejemplo, la Serie K039 estaba usando un talonario con números del 72002 al 73001 y la Serie K001 estaba usando el talonario del 70002 al 71001
+
+Otro detalle importante es que la factura 132440 se transmitió realmente el 27-05, con fecha de emisión 18-05 <Se editó este mensaje.>
+9/7/2026, 3:15 p. m. - +58 412-8203480: okok gracias
+11/7/2026, 8:54 p. m. - +58 412-8203480: Buenas noches equipo, espero esten bien.
+
+Se esta validando el envio de las facturas y estamos evidenciando  el siguiente error 
+errorType":"BusinessRule","whatIsEval":"ExchangeRateMustBeValid","errorMessage":"La tasa de cambio 721.3400 del documento 1 no concuerda con la tasa de cambio del día 11/07/2026: 709.693500"}],"message":"[Error] BusinessRule ExchangeRateMustBeValid La tasa de cambio 721.3400 del documento 1 no concuerda con la tasa de cambio del día 11/07/2026: 709.693500
+11/7/2026, 8:55 p. m. - +58 412-8203480: <Multimedia omitido>
+11/7/2026, 8:55 p. m. - +58 412-8203480: <Multimedia omitido>
+11/7/2026, 9:45 p. m. - Carlos Salazar CLSI: Buenas, Vamos a revisar!
+11/7/2026, 9:57 p. m. - +58 412-8203480: Perfecto, gracias
+11/7/2026, 10:05 p. m. - Carlos Salazar CLSI: Lo que puedo hacer es apagar la regla! al parece hay un problema con el proveedor de la tasa de cambio (un banco) <Se editó este mensaje.>
+11/7/2026, 10:06 p. m. - Carlos Salazar CLSI: La pusimos en Warning, ya deberia de pasar los documentos @⁨~Gabriel Medina⁩
+11/7/2026, 10:06 p. m. - +58 412-8203480: Muchas gracias. Ese warning es indefinido o cuánto tiempo durará ?
+11/7/2026, 10:08 p. m. - Carlos Salazar CLSI: El warning seria hasta el Lunes que cuando nos podamos validar con el Banco.
+11/7/2026, 10:08 p. m. - +58 412-8203480: Ok ok muchas gracias
+13/7/2026, 10:01 a. m. - Yorman Rodríguez: Buenos días... Le informo que ya la tasa de cambio fue actualizada y se activó la regla, actualmente estamos revisando en conjunto con el banco esta incidencia...
+13/7/2026, 2:47 p. m. - +58 412-8203480: Buenas tardes team.
+
+En relacion al incidente del sabado, han logrado validar que ocurrio '
+13/7/2026, 3:08 p. m. - Silvino Escalona Unidigital: Hola buenas tardes. Si, ya pudimos aclarar el problema. El banco nos devuelve la tasa publicada el jueves durante el fin de semana, causando esa diferencia con lo que ustedes envían. Ya estamos realizando la modificación para que tome la tasa publicada el viernes, que a pesar de tener fecha valor del lunes, es también usada durante el fin de semana como en el caso de ustedes
+13/7/2026, 3:13 p. m. - +58 412-8203480: Perfecto gracias
+13/7/2026, 3:20 p. m. - +58 412-8203480: Esos cambios tambien aplicarían a feriados, correcto ?
+13/7/2026, 3:52 p. m. - Silvino Escalona Unidigital: Si correcto, para los dias no habiles
+13/7/2026, 3:58 p. m. - +58 412-8203480: ok gracias
